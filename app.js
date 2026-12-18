@@ -20,7 +20,12 @@ const group=lists.filter(t=>t.game_slug===g.slug);
 const modes=(data.game_modes||[]).filter(m=>m.game_slug===g.slug).sort((a,b)=>a.sort_order-b.sort_order);
 const modeName=t=>modes.find(m=>m.slug===t.mode_slug)?.name||t.mode_slug||'General';
 if(!game)return `<article class="meta-game-directory"><div><div class="eyebrow">GAME INTELLIGENCE</div><h3>${esc(g.name)}</h3><p>${esc(g.tagline)}</p><small>${g.slug==='monopoly-go'?'Dice statistics · Multiplier strategy':group.length?group.length+' published tier lists':'Rankings awaiting review'}</small></div><button data-game="${esc(g.slug)}">Open hub →</button></article>`;
-if(g.slug==='monopoly-go')return monopolyMeta();const sections=[...new Set(group.map(t=>t.mode_slug||''))];
+if(g.slug==='monopoly-go')return monopolyMeta();
+if(g.slug==='war-thunder'){
+const categories=[['air','Air vehicles'],['ground','Land vehicles'],['naval','Water vehicles (Naval)']];
+return `<div class="meta-game-section"><div class="meta-game-heading"><div class="eyebrow">GAME INTELLIGENCE</div><h3>War Thunder</h3><p>Choose a vehicle category.</p></div>${categories.map(([key,label])=>{const ts=group.filter(t=>String(t.mode_slug||'').startsWith(key));return `<details class="meta-list"><summary><strong>${label}</strong><small>${ts.length} published lists</small></summary><div class="meta-mode-section">${ts.map(t=>`<h4 class="meta-mode-title">${esc(modeName(t))}</h4>${renderBoard(t)}`).join('')||empty('Rankings awaiting review.')}</div></details>`}).join('')}</div>`;
+}
+const sections=[...new Set(group.map(t=>t.mode_slug||''))];
 return `<div class="meta-game-section"><div class="meta-game-heading"><div class="eyebrow">GAME INTELLIGENCE</div><h3>${esc(g.name)}</h3><p>${esc(g.tagline)}</p></div>${sections.map(s=>{const ts=group.filter(t=>(t.mode_slug||'')===s).sort((a,b)=>Date.parse(b.reviewed_at||b.published_at||0)-Date.parse(a.reviewed_at||a.published_at||0));return `<div class="meta-mode-section"><h4 class="meta-mode-title">${esc(modeName(ts[0]))}</h4>${ts.map(t=>`<details class="meta-list" ${ts.length===1?'open':''}><summary><strong>${esc(t.role||t.title)}</strong><small>${esc(t.version_label||'Editorial rankings')} · ${(data.tier_entries||[]).filter(e=>e.tier_list_id===t.id).length} picks</small></summary>${renderBoard(t)}</details>`).join('')}</div>`}).join('')||empty('No published rankings for this selection yet.')}</div>`;
 }).join('')||empty('No game hubs available.');updateMetaDice();}
 
