@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frolicking-syrniki-ad92a2.netlify.app/sitemap.xml
