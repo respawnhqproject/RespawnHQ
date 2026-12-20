@@ -53,7 +53,7 @@ for(const {path,title,description,body} of pages){
 <meta property="og:title" content="${title}"><meta property="og:description" content="${description}">
 <meta property="og:type" content="${path===guide?'article':'website'}">
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
-<link rel="stylesheet" href="/style.css"><style>main{max-width:800px;line-height:1.65}main a{text-decoration:underline}label{display:inline-block;padding:8px}input[type=number]{width:9em}fieldset{min-width:0}td,th{padding:3px 12px;text-align:right}output{font-weight:bold}h1{font-size:clamp(32px,5vw,54px);line-height:1.1}</style></head>
+<link rel="stylesheet" href="/style.css"><style>main{max-width:800px;line-height:1.65}main a{text-decoration:underline}label{display:inline-block;padding:8px}input[type=number]{width:9em}fieldset{min-width:0}td,th{padding:3px 12px;text-align:right}output{font-weight:bold}h1{font-size:clamp(32px,5vw,54px);line-height:1.1}</style><script defer src="/analytics.js"></script></head>
 <body><header><a class="logo" href="/">GLITCH <span>QUARRY</span></a><a href="/#games">All games</a></header>
 <main><nav aria-label="Breadcrumb">${crumbs.map(([name,p])=>p===path?name:'<a href="/'+p+'">'+name+'</a>').join(' / ')}</nav>
 <article><h1>${title}</h1>${body}</article></main></body></html>`);
