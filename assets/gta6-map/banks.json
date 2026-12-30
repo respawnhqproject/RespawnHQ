@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "game": "gta-6",
+  "source_date": "2026-12-30",
+  "notice": "Fictional GTA VI story-mode jobs only. All take values are in-game estimates, not guaranteed rewards or fence prices. Locations and route details are source-reported, not personally play-tested.",
+  "source": "Open GTA 6 Map (fbritoferreira and contributors), CC BY 4.0; classified and cross-checked with PowerPyx.",
+  "source_url": "https://github.com/fbritoferreira/gta6",
+  "teller": {
+    "title": "Teller jobs (no vault)",
+    "unlock": "Chapter 3: complete Credit Check (Meet Raul’s Crew) to unlock the Dye Pack Jammer.",
+    "approach": "When the game gives the Snap Gun prompt, use it for the quieter entry instead of the loud break-open interaction. Read the branch safe clue in your own game; codes may differ.",
+    "wanted": "A quieter approach may delay a wanted level; no reliable zero-star guarantee for every branch. If alerted, the game asks you to clear the wanted level before selling marked bills to Yasmani.",
+    "completion": "Map > Robberies > Bank Jobs. Tick both Cash Drawer and Safe; the game’s icon turns bright green when complete.",
+    "sources": [
+      {
+        "label": "PowerPyx – all 22 in-game Bank Jobs",
+        "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+      },
+      {
+        "label": "PowerPyx – Yasmani’s Bank Jobs",
+        "url": "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough"
+      },
+      {
+        "label": "GTA6Smash – first bank recommendations",
+        "url": "https://gta6smash.com/guides/gta-6-easiest-robberies-bank-jewelry-store/"
+      }
+    ]
+  },
+  "vault": {
+    "title": "Large bank vault jobs",
+    "unlock": "Finish VCIA Takedown, then Yasmani’s optional That’s Where The Money Is… (Wait at the Cafe), near the Chapter 4 finale. Credit Check supplies the in-game jammer.",
+    "approach": "Use the mission’s Tail the Security Van objective. Wait for the in-game delivery to open the vault; the small-safe code is not a vault code. Use the marked-bill pickup prompts while the vault is open.",
+    "wanted": "Expect a four-star wanted level on a full vault job. Reports of quieter runs vary; no verified zero-star method for all eight. Follow the game’s wanted-level UI and objective until clear.",
+    "completion": "Vault + Cash Drawer + Safe; check each in the in-game map. Five completed vaults qualify for Maximum Withdrawal; all eight and fourteen teller jobs count for 100%.",
+    "sources": [
+      {
+        "label": "PowerPyx – all 22 in-game Bank Jobs",
+        "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+      },
+      {
+        "label": "PowerPyx – That’s Where The Money Is…",
+        "url": "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/"
+      },
+      {
+        "label": "GTA BOOM – bank vaults",
+        "url": "https://www.gtaboom.com/how-to-rob-bank-vaults-in-gta-6-and-escape-the-cops-easily-e237"
+      },
+      {
+        "label": "GTA6Mag – eight vault banks",
+        "url": "https://gta6mag.com/en/guides/gta-6-bank-vaults-how-to-open"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "bank-001",
+      "job_type": "teller",
+      "security": "Not listed",
+      "take_min": 10000,
+      "take_max": 30000,
+      "branch_note": "Credit Check first bank. Office safe near the copier; check the green door behind the counter.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-002",
+      "job_type": "vault",
+      "security": "Not listed",
+      "take_min": 75000,
+      "take_max": 135000,
+      "branch_note": "Thompson branch: green building, confirm Vault on the game map. Separate from Huevo branch.",
+      "sources": [
+        {
+          "label": "GTA6Smash – large Fleeca Ocean Beach",
+          "url": "https://gta6smash.com/guides/gta-6-fleeca-ocean-beach-safe-code-vault/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-006",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 5000,
+      "take_max": 20000,
+      "branch_note": "Safe in first office between shelving and filing cabinet; manager’s in-game computer supplies the clue.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-007",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 5000,
+      "take_max": 20000,
+      "branch_note": "First office beside green poster; staff dialogue may reveal the safe code.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-008",
+      "job_type": "teller",
+      "security": "High",
+      "take_min": 10000,
+      "take_max": 30000,
+      "branch_note": "Upstairs green corridor safe beside red desk; check conference-room laptop. Despite size, no vault.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-009",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 5000,
+      "take_max": 20000,
+      "branch_note": "Beginner option: game’s Snap Gun interaction on key-lock safe; no keypad.",
+      "sources": [
+        {
+          "label": "GTA6Smash – first bank recommendations",
+          "url": "https://gta6smash.com/guides/gta-6-easiest-robberies-bank-jewelry-store/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-010",
+      "job_type": "teller",
+      "security": "High",
+      "take_min": 5000,
+      "take_max": 20000,
+      "branch_note": "Use the left security monitor; read the code labelled Valid.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-011",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 5000,
+      "take_max": 15000,
+      "branch_note": "Shady Grove Mall branch; office safe beyond orange door. Check pinboard clue.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-012",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 5000,
+      "take_max": 20000,
+      "branch_note": "Cipher Mall branch; safe under the Shorefront picture, code clue in monitor room.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-013",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 15000,
+      "take_max": 45000,
+      "branch_note": "Blue office: green note below wall clock.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-014",
+      "job_type": "teller",
+      "security": "High",
+      "take_min": 15000,
+      "take_max": 45000,
+      "branch_note": "Small northern branch: security computer task list, blue office safe.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-015",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 5000,
+      "take_max": 15000,
+      "branch_note": "Huevo branch: filing cabinet in small office; unlike Thompson Fleeca, no vault.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-016",
+      "job_type": "teller",
+      "security": "Low",
+      "take_min": 5000,
+      "take_max": 15000,
+      "branch_note": "Inside Sixth & Harper mall, upstairs; back office safe, green note near monitors.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-017",
+      "job_type": "teller",
+      "security": "High",
+      "take_min": 15000,
+      "take_max": 45000,
+      "branch_note": "Conference-room note upstairs; office safe beside large gray box.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-018",
+      "job_type": "teller",
+      "security": "Medium",
+      "take_min": 5000,
+      "take_max": 15000,
+      "branch_note": "Corkboard green note; safe behind orange office door.",
+      "sources": [
+        {
+          "label": "GTA6Smash – 14 small bank jobs",
+          "url": "https://gta6smash.com/guides/gta-6-small-banks-locations-safe-codes/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-019",
+      "job_type": "vault",
+      "security": "High",
+      "take_min": 100000,
+      "take_max": 150000,
+      "branch_note": "Airport branch, VCIA. Check the delivery objective and in-game security-room safe clue.",
+      "sources": [
+        {
+          "label": "GTA BOOM – Fleeca VCIA",
+          "url": "https://www.gtaboom.com/gta-6-fleeca-vcia-security-van-1f24"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-020",
+      "job_type": "vault",
+      "security": "High",
+      "take_min": 65000,
+      "take_max": 110000,
+      "branch_note": "Tequesta map may say Small bank; its Vault checkbox confirms a big job. Office desk sticky-note clue.",
+      "sources": [
+        {
+          "label": "Rare Thief – in-game bank vaults",
+          "url": "https://rarethief.com/how-to-open-bank-vaults-in-gta-vi/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-021",
+      "job_type": "vault",
+      "security": "High",
+      "take_min": 135000,
+      "take_max": 205000,
+      "branch_note": "Downtown Lombank, high-tier payout. Use the in-game delivery objective and check Vault, Safe and Cash Drawer.",
+      "sources": [
+        {
+          "label": "PowerPyx – all 22 in-game Bank Jobs",
+          "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-022",
+      "job_type": "vault",
+      "security": "High",
+      "take_min": 100000,
+      "take_max": 150000,
+      "branch_note": "Downtown Fleeca: select the Big Bank Job marker, not the earlier teller job. Follow the delivery objective.",
+      "sources": [
+        {
+          "label": "GTA6Mag – eight vault banks",
+          "url": "https://gta6mag.com/en/guides/gta-6-bank-vaults-how-to-open"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-023",
+      "job_type": "vault",
+      "security": "High",
+      "take_min": 135000,
+      "take_max": 205000,
+      "branch_note": "High-tier Ocean Beach Lombank: choose $135k–205k Big Bank Job; the other vault branch is medium.",
+      "sources": [
+        {
+          "label": "GTA6Mag – eight vault banks",
+          "url": "https://gta6mag.com/en/guides/gta-6-bank-vaults-how-to-open"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-024",
+      "job_type": "vault",
+      "security": "Medium",
+      "take_min": 75000,
+      "take_max": 135000,
+      "branch_note": "Medium Ocean Beach branch: blue Restricted door on red lobby wall; whiteboard code, safe near yellow poster.",
+      "sources": [
+        {
+          "label": "GTA6Smash – medium Lombank",
+          "url": "https://gta6smash.com/guides/gta-6-lombank-ocean-beach-medium-safe-code-vault/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "bank-025",
+      "job_type": "vault",
+      "security": "High",
+      "take_min": 95000,
+      "take_max": 140000,
+      "branch_note": "Big Shorefront branch; check the security-room computer email for separate safe clue.",
+      "sources": [
+        {
+          "label": "Rare Thief – in-game bank vaults",
+          "url": "https://rarethief.com/how-to-open-bank-vaults-in-gta-vi/"
+        }
+      ],
+      "verified_on": "2026-12-30"
+    }
+  ]
+}

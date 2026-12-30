@@ -59,6 +59,14 @@
     "Monopoly GO dice odds and the 6, 7, 8 strategy | Glitch Quarry"
   ],
   [
+    "/guides/gta-6-bank-jobs-unlock-teller-robberies-complete-cash-drawers-and-safes-59b61449-e7e2-452c-92d0-5ca56d95c80e/",
+    "GTA 6 bank jobs: unlock teller robberies, complete cash drawers and safes | Glitch Quarry"
+  ],
+  [
+    "/guides/gta-6-vault-jobs-unlock-that-s-where-the-money-is-and-all-eight-big-banks-c84d6c26-b2cd-49b4-8a7d-50ca865e5d0a/",
+    "GTA 6 vault jobs: unlock That’s Where the Money Is and all eight big banks | Glitch Quarry"
+  ],
+  [
     "/news/marvel-rivals-season-12-the-emperor-returns-launches-8-january-20a9ef7f-c69c-49a1-a364-39654d5e74ad/",
     "Marvel Rivals Season 12: The Emperor Returns launches 8 January | Glitch Quarry"
   ],

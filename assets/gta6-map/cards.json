@@ -1,0 +1,4780 @@
+{
+  "version": 1,
+  "status": "community-reported",
+  "source": "Open GTA 6 Map (fbritoferreira and contributors)",
+  "source_url": "https://github.com/fbritoferreira/gta6",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_date": "2026-12-30",
+  "data_sha256": "d2c4350fc931bd5943ce7f65f6fba11b745ef250f764d2fb210cef547ff5a5f9",
+  "entries": [
+    {
+      "id": "hidden-package-001",
+      "set": "Los Santos Panic",
+      "card_name": "Marquise Bernard",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-001/"
+    },
+    {
+      "id": "hidden-package-004",
+      "set": "Unknown set",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "Inside the container",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-004/"
+    },
+    {
+      "id": "hidden-package-005",
+      "set": "Nine1Nine",
+      "card_name": "Serena",
+      "variant": "Silver",
+      "description": "Located on the La-Z-Boy chair",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-005/"
+    },
+    {
+      "id": "hidden-package-006",
+      "set": "Nine1Nine",
+      "card_name": "Lenora",
+      "variant": "Deep Red",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-006/"
+    },
+    {
+      "id": "hidden-package-007",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "On the first floor (climb the ladder), on the floor at the back in the middle. A yellow box here holds a second (random) card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-007/"
+    },
+    {
+      "id": "hidden-package-008",
+      "set": "Backyard Wrestling",
+      "card_name": "J.D. Wild",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-008/"
+    },
+    {
+      "id": "hidden-package-010",
+      "set": "Delights",
+      "card_name": "Cleo",
+      "variant": "Standard",
+      "description": "Found in a small warehouse besides a river in rural Leonida",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-010/"
+    },
+    {
+      "id": "hidden-package-013",
+      "set": "The Legends of Ratface",
+      "card_name": "Wokester",
+      "variant": "Blue",
+      "description": "On a bench on the patio at the side of the shop.",
+      "source_url": "https://gta6.fbritoferreira.com/l/hidden-package-013/"
+    },
+    {
+      "id": "collectible-card-093",
+      "set": "Los Santos Corkers",
+      "card_name": "Anthony Herndon",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-093/"
+    },
+    {
+      "id": "collectible-card-001",
+      "set": "Delights",
+      "card_name": "Nevaeh",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-001/"
+    },
+    {
+      "id": "collectible-card-002",
+      "set": "Jack of Hearts",
+      "card_name": "Brianna Blue",
+      "variant": "Pink",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-002/"
+    },
+    {
+      "id": "collectible-card-003",
+      "set": "Jack of Hearts",
+      "card_name": "MonaLi$a",
+      "variant": "Silver",
+      "description": "Go all the way to the top, above the cockpit.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-003/"
+    },
+    {
+      "id": "collectible-card-004",
+      "set": "Nine1Nine",
+      "card_name": "Chrissie",
+      "variant": "Deep Red",
+      "description": "Inside the cave, near the radio by the water, on the red carpet.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-004/"
+    },
+    {
+      "id": "collectible-card-005",
+      "set": "Jack of Hearts",
+      "card_name": "Pricilla Pace",
+      "variant": "Bronze",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-005/"
+    },
+    {
+      "id": "collectible-card-006",
+      "set": "Nine1Nine",
+      "card_name": "Lavinia",
+      "variant": "Purple",
+      "description": "In the red train car at the ecology shooting range; the way in is a hole on top.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-006/"
+    },
+    {
+      "id": "collectible-card-007",
+      "set": "Jack of Hearts",
+      "card_name": "Malena",
+      "variant": "Pink",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-007/"
+    },
+    {
+      "id": "collectible-card-008",
+      "set": "Nine1Nine",
+      "card_name": "Braelynn",
+      "variant": "Purple",
+      "description": "Climb onto the collapsed roof of the church.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-008/"
+    },
+    {
+      "id": "collectible-card-009",
+      "set": "Nine1Nine",
+      "card_name": "Serena",
+      "variant": "Bronze",
+      "description": "Left of the shed, by the sofa.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-009/"
+    },
+    {
+      "id": "collectible-card-010",
+      "set": "Nine1Nine",
+      "card_name": "Lavinia",
+      "variant": "Pink",
+      "description": "Enter the building from the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-010/"
+    },
+    {
+      "id": "collectible-card-011",
+      "set": "Nine1Nine",
+      "card_name": "Georgia",
+      "variant": "Deep Red",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-011/"
+    },
+    {
+      "id": "collectible-card-012",
+      "set": "Jack of Hearts",
+      "card_name": "Lexi Campbell",
+      "variant": "Bronze",
+      "description": "In an underground bunker next to the wooden treehouse/hunting stand: the door in the ground is on the north side, towards the water. The card is on a mattress.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-012/"
+    },
+    {
+      "id": "collectible-card-013",
+      "set": "Jack of Hearts",
+      "card_name": "Vanessa",
+      "variant": "Bronze",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-013/"
+    },
+    {
+      "id": "collectible-card-014",
+      "set": "Jack of Hearts",
+      "card_name": "Zaria RI RI Luckett",
+      "variant": "Gold",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-014/"
+    },
+    {
+      "id": "collectible-card-015",
+      "set": "Nine1Nine",
+      "card_name": "Lavinia",
+      "variant": "Deep Red",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-015/"
+    },
+    {
+      "id": "collectible-card-016",
+      "set": "Nine1Nine",
+      "card_name": "Braelynn",
+      "variant": "Deep Red",
+      "description": "Inside the observatory: jump on the broken truck to get on the scaffold, then jump in the hole in the dome.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-016/"
+    },
+    {
+      "id": "collectible-card-017",
+      "set": "Nine1Nine",
+      "card_name": "Chrissie",
+      "variant": "Purple",
+      "description": "In a cave, with a box of shrooms.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-017/"
+    },
+    {
+      "id": "collectible-card-018",
+      "set": "Jack of Hearts",
+      "card_name": "Kelly",
+      "variant": "Deep Red",
+      "description": "Inside the caravan, in a bedroom drawer.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-018/"
+    },
+    {
+      "id": "collectible-card-019",
+      "set": "Nine1Nine",
+      "card_name": "Louise",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-019/"
+    },
+    {
+      "id": "collectible-card-020",
+      "set": "Jack of Hearts",
+      "card_name": "Lexi Campbell",
+      "variant": "Gold",
+      "description": "Inside the small safe in the office of the abandoned building. Go around the back, unlock the door and go into the next room. Break the safe open. The building is alarmed.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-020/"
+    },
+    {
+      "id": "collectible-card-021",
+      "set": "Nine1Nine",
+      "card_name": "Chrissie",
+      "variant": "Pink",
+      "description": "Inside the abandoned caravan, on a chair.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-021/"
+    },
+    {
+      "id": "collectible-card-022",
+      "set": "Jack of Hearts",
+      "card_name": "Jada Watts",
+      "variant": "Bronze",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-022/"
+    },
+    {
+      "id": "collectible-card-023",
+      "set": "Delights",
+      "card_name": "Jason",
+      "variant": "Standard",
+      "description": "In the bathroom. A member reports it appears after Delights reopens.; Unlocked: Chapter 3",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-023/"
+    },
+    {
+      "id": "collectible-card-024",
+      "set": "Delights",
+      "card_name": "Harley",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-024/"
+    },
+    {
+      "id": "collectible-card-025",
+      "set": "Jack of Hearts",
+      "card_name": "Zaria RI RI Luckett",
+      "variant": "Silver",
+      "description": "Inside the abandoned yellow train carriage beside the tracks, on the floor in the back left corner next to a backpack. Hard to spot.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-025/"
+    },
+    {
+      "id": "collectible-card-026",
+      "set": "Nine1Nine",
+      "card_name": "Julia",
+      "variant": "Bronze",
+      "description": "In the shed at the base of the tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-026/"
+    },
+    {
+      "id": "collectible-card-027",
+      "set": "Nine1Nine",
+      "card_name": "Meghan",
+      "variant": "Silver",
+      "description": "On the beach by the pier, beside a dirty mattress.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-027/"
+    },
+    {
+      "id": "collectible-card-028",
+      "set": "Jack of Hearts",
+      "card_name": "Kadisha",
+      "variant": "Purple",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-028/"
+    },
+    {
+      "id": "collectible-card-029",
+      "set": "Jack of Hearts",
+      "card_name": "Jada Watts",
+      "variant": "Gold",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-029/"
+    },
+    {
+      "id": "collectible-card-030",
+      "set": "Jack of Hearts",
+      "card_name": "Malena",
+      "variant": "Deep Red",
+      "description": "In the rear-most room of the house, on top of a desk.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-030/"
+    },
+    {
+      "id": "collectible-card-031",
+      "set": "Jack of Hearts",
+      "card_name": "Kelly",
+      "variant": "Pink",
+      "description": "On the floor inside the toilet; you need to break in.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-031/"
+    },
+    {
+      "id": "collectible-card-032",
+      "set": "Delights",
+      "card_name": "Daisy",
+      "variant": "Standard",
+      "description": "In the back room of the Xero Food Mart in La Perle.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-032/"
+    },
+    {
+      "id": "collectible-card-033",
+      "set": "Jack of Hearts",
+      "card_name": "Malena",
+      "variant": "Purple",
+      "description": "At the top of the spiral staircase.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-033/"
+    },
+    {
+      "id": "collectible-card-034",
+      "set": "Nine1Nine",
+      "card_name": "Braelynn",
+      "variant": "Pink",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-034/"
+    },
+    {
+      "id": "collectible-card-035",
+      "set": "Delights",
+      "card_name": "Lucky",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-035/"
+    },
+    {
+      "id": "collectible-card-036",
+      "set": "Delights",
+      "card_name": "Amber",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-036/"
+    },
+    {
+      "id": "collectible-card-037",
+      "set": "Nine1Nine",
+      "card_name": "Jesenia",
+      "variant": "Bronze",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-037/"
+    },
+    {
+      "id": "collectible-card-038",
+      "set": "Delights",
+      "card_name": "Perla",
+      "variant": "Standard",
+      "description": "Up on the gantry crane.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-038/"
+    },
+    {
+      "id": "collectible-card-039",
+      "set": "Nine1Nine",
+      "card_name": "Jesenia",
+      "variant": "Gold",
+      "description": "Upstairs, in the bedroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-039/"
+    },
+    {
+      "id": "collectible-card-040",
+      "set": "Jack of Hearts",
+      "card_name": "Christel",
+      "variant": "Deep Red",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-040/"
+    },
+    {
+      "id": "collectible-card-041",
+      "set": "Nine1Nine",
+      "card_name": "Georgia",
+      "variant": "Pink",
+      "description": "In the abandoned house: enter from the top or from the south.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-041/"
+    },
+    {
+      "id": "collectible-card-042",
+      "set": "Jack of Hearts",
+      "card_name": "Vanessa",
+      "variant": "Gold",
+      "description": "Inside the safe at the liquor store. Two members report the safe code 7869. You can also ask the clerk for the code or blow the safe open.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-042/"
+    },
+    {
+      "id": "collectible-card-043",
+      "set": "Nine1Nine",
+      "card_name": "Amie",
+      "variant": "Deep Red",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-043/"
+    },
+    {
+      "id": "collectible-card-044",
+      "set": "Nine1Nine",
+      "card_name": "Meghan",
+      "variant": "Gold",
+      "description": "On top of the big three-sided sign in the middle of the road. A yellow box on the sign holds a second (random) card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-044/"
+    },
+    {
+      "id": "collectible-card-045",
+      "set": "Nine1Nine",
+      "card_name": "Meghan",
+      "variant": "Bronze",
+      "description": "On the second floor above Vice City Pawn. Take the yellow metal stairs outside, at the back of the building (east side), and break open the white door at the top. The card is on the shelf on the right in the storage room.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-045/"
+    },
+    {
+      "id": "collectible-card-046",
+      "set": "Nine1Nine",
+      "card_name": "Lenora",
+      "variant": "Pink",
+      "description": "Apartment 21, 3rd floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-046/"
+    },
+    {
+      "id": "collectible-card-047",
+      "set": "Jack of Hearts",
+      "card_name": "Jemila",
+      "variant": "Deep Red",
+      "description": "On the roof of the building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-047/"
+    },
+    {
+      "id": "collectible-card-048",
+      "set": "Jack of Hearts",
+      "card_name": "Jemila",
+      "variant": "Purple",
+      "description": "Take the stairs on the side of the wall. Two packs of pills lie next to it.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-048/"
+    },
+    {
+      "id": "collectible-card-049",
+      "set": "Jack of Hearts",
+      "card_name": "Lexi Campbell",
+      "variant": "Silver",
+      "description": "In the room behind the front counter, on the desk.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-049/"
+    },
+    {
+      "id": "collectible-card-050",
+      "set": "Jack of Hearts",
+      "card_name": "Zaria RI RI Luckett",
+      "variant": "Bronze",
+      "description": ". On top of the billboard to the left of the building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-050/"
+    },
+    {
+      "id": "collectible-card-051",
+      "set": "Nine1Nine",
+      "card_name": "Clarissa",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-051/"
+    },
+    {
+      "id": "collectible-card-052",
+      "set": "Nine1Nine",
+      "card_name": "Amie",
+      "variant": "Purple",
+      "description": "On the balcony behind the house: climb the bench, then the lower roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-052/"
+    },
+    {
+      "id": "collectible-card-053",
+      "set": "Nine1Nine",
+      "card_name": "Julia",
+      "variant": "Gold",
+      "description": "Climb the ladder in the alley to the roof, then drop down to the balcony.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-053/"
+    },
+    {
+      "id": "collectible-card-054",
+      "set": "Jack of Hearts",
+      "card_name": "Pricilla Pace",
+      "variant": "Gold",
+      "description": "On top of the water tower behind the building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-054/"
+    },
+    {
+      "id": "collectible-card-055",
+      "set": "Nine1Nine",
+      "card_name": "Louise",
+      "variant": "Gold",
+      "description": ". On the roof, on the left tower with the red flag when facing the water tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-055/"
+    },
+    {
+      "id": "collectible-card-056",
+      "set": "Jack of Hearts",
+      "card_name": "Christel",
+      "variant": "Purple",
+      "description": "Take the elevator to parking level 4, go out the doors and turn left: it's up the stairs on the left.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-056/"
+    },
+    {
+      "id": "collectible-card-057",
+      "set": "Jack of Hearts",
+      "card_name": "MonaLi$a",
+      "variant": "Bronze",
+      "description": "Inside the men's bathroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-057/"
+    },
+    {
+      "id": "collectible-card-058",
+      "set": "Jack of Hearts",
+      "card_name": "Christel",
+      "variant": "Pink",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-058/"
+    },
+    {
+      "id": "collectible-card-059",
+      "set": "Delights",
+      "card_name": "Kandi",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-059/"
+    },
+    {
+      "id": "collectible-card-060",
+      "set": "Delights",
+      "card_name": "Crystal",
+      "variant": "Standard",
+      "description": "Go through one of the office doors, take the stairs to the second floor and out onto the balcony.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-060/"
+    },
+    {
+      "id": "collectible-card-061",
+      "set": "Jack of Hearts",
+      "card_name": "Brianna Blue",
+      "variant": "Purple",
+      "description": "Inside the gas station’s break room.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-061/"
+    },
+    {
+      "id": "collectible-card-062",
+      "set": "Nine1Nine",
+      "card_name": "Clarissa",
+      "variant": "Bronze",
+      "description": "On the rooftop, in front of the lounge chairs. Take the lift in the ground-floor car park.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-062/"
+    },
+    {
+      "id": "collectible-card-063",
+      "set": "Delights",
+      "card_name": "Tracy",
+      "variant": "Standard",
+      "description": "You can reach the room directly from the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-063/"
+    },
+    {
+      "id": "collectible-card-064",
+      "set": "Delights",
+      "card_name": "Lance",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-064/"
+    },
+    {
+      "id": "collectible-card-065",
+      "set": "Delights",
+      "card_name": "Cyrus",
+      "variant": "Standard",
+      "description": "On the fridge in the purple apartment. A member reports it is on the fridge in the apartment. In the purple apartment, 4th floor on the right, stuck on the fridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-065/"
+    },
+    {
+      "id": "collectible-card-066",
+      "set": "Nine1Nine",
+      "card_name": "Louise",
+      "variant": "Bronze",
+      "description": "Climb the ladder to the roof of the Frayed Knot boat services building, then jump across the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-066/"
+    },
+    {
+      "id": "collectible-card-067",
+      "set": "Jack of Hearts",
+      "card_name": "Kadisha",
+      "variant": "Pink",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-067/"
+    },
+    {
+      "id": "collectible-card-068",
+      "set": "Nine1Nine",
+      "card_name": "Lenora",
+      "variant": "Purple",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-068/"
+    },
+    {
+      "id": "collectible-card-069",
+      "set": "Jack of Hearts",
+      "card_name": "Kelly",
+      "variant": "Purple",
+      "description": "On top of the red shipping container.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-069/"
+    },
+    {
+      "id": "collectible-card-070",
+      "set": "Jack of Hearts",
+      "card_name": "Vanessa",
+      "variant": "Silver",
+      "description": "Take an elevator to the roof, turn right twice and climb the ladder onto the roof above the elevator.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-070/"
+    },
+    {
+      "id": "collectible-card-071",
+      "set": "Nine1Nine",
+      "card_name": "Clarissa",
+      "variant": "Gold",
+      "description": "Climb to the very top of the building; the ladders are on the back of the tallest part.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-071/"
+    },
+    {
+      "id": "collectible-card-072",
+      "set": "Jack of Hearts",
+      "card_name": "Kadisha",
+      "variant": "Deep Red",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-072/"
+    },
+    {
+      "id": "collectible-card-073",
+      "set": "Nine1Nine",
+      "card_name": "Julia",
+      "variant": "Silver",
+      "description": "Run up the stairs next to the ice cream shop entrance, follow the balcony to the doors on your right and take the spiral stairs to the roof. A member found it another way: go to the back of the shopping mall, through the pair of open doors and up the stairs, then up a ladder to the highest point; the card is on a balcony railing.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-073/"
+    },
+    {
+      "id": "collectible-card-074",
+      "set": "Delights",
+      "card_name": "Mario",
+      "variant": "Standard",
+      "description": "On the roof of the small office: there is a ladder.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-074/"
+    },
+    {
+      "id": "collectible-card-075",
+      "set": "Jack of Hearts",
+      "card_name": "Jemila",
+      "variant": "Pink",
+      "description": "Follow the stairs up to a ladder at the top: climb it, the card is on the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-075/"
+    },
+    {
+      "id": "collectible-card-076",
+      "set": "Delights",
+      "card_name": "Vicki",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-076/"
+    },
+    {
+      "id": "collectible-card-077",
+      "set": "Nine1Nine",
+      "card_name": "Serena",
+      "variant": "Gold",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-077/"
+    },
+    {
+      "id": "collectible-card-078",
+      "set": "Delights",
+      "card_name": "Chip",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-078/"
+    },
+    {
+      "id": "collectible-card-079",
+      "set": "Jack of Hearts",
+      "card_name": "Jada Watts",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-079/"
+    },
+    {
+      "id": "collectible-card-080",
+      "set": "Delights",
+      "card_name": "Nicole",
+      "variant": "Standard",
+      "description": "Upstairs: of the four doors, the top-right room; the card is on the table on your left.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-080/"
+    },
+    {
+      "id": "collectible-card-081",
+      "set": "Jack of Hearts",
+      "card_name": "Brianna Blue",
+      "variant": "Deep Red",
+      "description": "Grab it during the Skunk Ape / Mr. Mangrove hunt (Chapter 1).",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-081/"
+    },
+    {
+      "id": "collectible-card-082",
+      "set": "Nine1Nine",
+      "card_name": "Amie",
+      "variant": "Pink",
+      "description": "In the men's toilet at the Rusty Anchor. Members found it both before and after the mission where Lucia gets out of prison.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-082/"
+    },
+    {
+      "id": "collectible-card-083",
+      "set": "Nine1Nine",
+      "card_name": "Jesenia",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-083/"
+    },
+    {
+      "id": "collectible-card-084",
+      "set": "Nine1Nine",
+      "card_name": "Georgia",
+      "variant": "Purple",
+      "description": "Inside the building: get in through the open door in the backyard. A yellow box at the same spot holds a second random item. A member reports it is in the building just north of the marker.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-084/"
+    },
+    {
+      "id": "collectible-card-085",
+      "set": "Delights",
+      "card_name": "Thelma",
+      "variant": "Standard",
+      "description": "In the control room at the top of the Badger R&D Tower, beside the small TV.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-085/"
+    },
+    {
+      "id": "collectible-card-086",
+      "set": "Jack of Hearts",
+      "card_name": "Pricilla Pace",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-086/"
+    },
+    {
+      "id": "collectible-card-087",
+      "set": "Jack of Hearts",
+      "card_name": "MonaLi$a",
+      "variant": "Gold",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-087/"
+    },
+    {
+      "id": "collectible-card-092",
+      "set": "Los Santos Corkers",
+      "card_name": "Victor Maravilla",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-092/"
+    },
+    {
+      "id": "collectible-card-090",
+      "set": "Vice City Narcos",
+      "card_name": "Carl Kasey",
+      "variant": "",
+      "description": "Narcos Vice City card on the ground next to shoes and bag by basketball court.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-090/"
+    },
+    {
+      "id": "collectible-card-091",
+      "set": "Vice City Manatees",
+      "card_name": "Georgie Macklerath",
+      "variant": "",
+      "description": "Georgie Macklerath card on fridge inside house",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-091/"
+    },
+    {
+      "id": "collectible-card-094",
+      "set": "Backyard Wrestling",
+      "card_name": "J.D. Wild",
+      "variant": "",
+      "description": "Next to the headless aligator in the wooden shed",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-094/"
+    },
+    {
+      "id": "comics-001",
+      "set": "Ed Comics",
+      "card_name": "The Fornicator",
+      "variant": "",
+      "description": "Found on the grey trashcan to the left of the gumball machine next to the petrol station entrance",
+      "source_url": "https://gta6.fbritoferreira.com/l/comics-001/"
+    },
+    {
+      "id": "collectible-card-095",
+      "set": "Los Santos Panic",
+      "card_name": "Carl Camp",
+      "variant": "",
+      "description": "Carl Camp card in yellow box on top of Red Snapper building",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-095/"
+    },
+    {
+      "id": "collectible-card-096",
+      "set": "Liberty City Swingers",
+      "card_name": "Seo-Jun Kim",
+      "variant": "",
+      "description": "Card found on the worktop in the back right of the half open garage",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-096/"
+    },
+    {
+      "id": "collectible-card-098",
+      "set": "Liberty City Penetrators",
+      "card_name": "Taylor Blanc",
+      "variant": "",
+      "description": "In yellow box",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-098/"
+    },
+    {
+      "id": "collectible-card-100",
+      "set": "Ed Comics",
+      "card_name": "Femi-Nemesis",
+      "variant": "",
+      "description": "Found on first raised platform / observation tower on road to Blimp.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-100/"
+    },
+    {
+      "id": "collectible-card-101",
+      "set": "Liberty City Penetrators",
+      "card_name": "Remy Herbert",
+      "variant": "",
+      "description": "Near a bag, inside the basketball court.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-101/"
+    },
+    {
+      "id": "collectible-card-103",
+      "set": "Liberty City Wrath",
+      "card_name": "Dartanyon Pearson",
+      "variant": "",
+      "description": "Liberty city wrath set Inside the upstairs of the house",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-103/"
+    },
+    {
+      "id": "collectible-card-104",
+      "set": "Ed Comics",
+      "card_name": "General Surgeon",
+      "variant": "",
+      "description": "In the trailer to far left",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-104/"
+    },
+    {
+      "id": "collectible-card-105",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Lupin de Juarez",
+      "variant": "",
+      "description": "In the living room",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-105/"
+    },
+    {
+      "id": "collectible-card-106",
+      "set": "Liberty City Penetrators",
+      "card_name": "Noah Marcus",
+      "variant": "",
+      "description": "At the top of the tower",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-106/"
+    },
+    {
+      "id": "collectible-card-107",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing vs Left Wing",
+      "variant": "Blue",
+      "description": "On a barrel next to a chair, on the back porch of the small saloon-style building. Go over the wooden fence to reach it.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-107/"
+    },
+    {
+      "id": "collectible-card-108",
+      "set": "The Legends of Ratface",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "Infront of the Inclosure next to the Leinida Panther Cage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-108/"
+    },
+    {
+      "id": "collectible-card-110",
+      "set": "Unknown set",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "Inside the house, on the bedroom floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-110/"
+    },
+    {
+      "id": "card-vice-city-flamingos-001",
+      "set": "Vice City Flamingos",
+      "card_name": "Bill Norton",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-001/"
+    },
+    {
+      "id": "card-los-santos-panic-001",
+      "set": "Los Santos Panic",
+      "card_name": "Santiago Lopez",
+      "variant": "Standard",
+      "description": "In a trailer house on the bedroom nightstand",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-001/"
+    },
+    {
+      "id": "card-los-santos-pounders-001",
+      "set": "Los Santos Pounders",
+      "card_name": "Laki Maivia",
+      "variant": "",
+      "description": "In the safe",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-001/"
+    },
+    {
+      "id": "card-vice-city-manatees-001",
+      "set": "Vice City Manatees",
+      "card_name": "Anthony Ross",
+      "variant": "",
+      "description": "On the little house where someone lives alone, nearby the tent. NPC is defensive and will try to kill you upon approach.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-001/"
+    },
+    {
+      "id": "card-vice-city-narcos-001",
+      "set": "Vice City Narcos",
+      "card_name": "Bryson Powers",
+      "variant": "",
+      "description": "A rookie card featuring Bryson Powers, a basketball player for the Vice City Narcos.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-001/"
+    },
+    {
+      "id": "card-vice-city-narcos-002",
+      "set": "Vice City Narcos",
+      "card_name": "Leroy Rook",
+      "variant": "",
+      "description": "Inside building, in office closest to main area of garage, in a safe.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-002/"
+    },
+    {
+      "id": "collectible-card-111",
+      "set": "Ed Comics",
+      "card_name": "Vaccerine",
+      "variant": "",
+      "description": "At the top of the Ammu-Nation Ad",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-111/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-001",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Bambi",
+      "variant": "",
+      "description": "In the only open storage unit: the box next to the locked door at the back.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-001/"
+    },
+    {
+      "id": "card-legends-of-ratface-001",
+      "set": "The Legends of Ratface",
+      "card_name": "Captain Kreuks",
+      "variant": "",
+      "description": "In the women's public bathroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-001/"
+    },
+    {
+      "id": "card-liberty-city-wrath-002",
+      "set": "Liberty City Wrath",
+      "card_name": "Alvin Orlowski",
+      "variant": "",
+      "description": "Inside the building, in front of the garage, in a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-002/"
+    },
+    {
+      "id": "card-los-santos-pounders-002",
+      "set": "Los Santos Pounders",
+      "card_name": "Benjamin Guintana",
+      "variant": "",
+      "description": "Up on the rocks: jump from a log across to another rock to reach the stash with the card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-002/"
+    },
+    {
+      "id": "card-right-wing-001",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing",
+      "variant": "",
+      "description": "At the top of the tower, in a corner.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-001/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-002",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Drake",
+      "variant": "",
+      "description": "Next to the chair by the campfire, near the tents.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-002/"
+    },
+    {
+      "id": "card-delights-001",
+      "set": "Delights",
+      "card_name": "Kandi",
+      "variant": "Standard",
+      "description": "In the lower-level garage, in a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-001/"
+    },
+    {
+      "id": "card-los-santos-corkers-001",
+      "set": "Los Santos Corkers",
+      "card_name": "Miguel Ayala",
+      "variant": "",
+      "description": "In the yellow box on the table next to the barbecue.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-001/"
+    },
+    {
+      "id": "card-right-wing-002",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Immigrantasma",
+      "variant": "Red",
+      "description": "In the women's side of the toilet block.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-002/"
+    },
+    {
+      "id": "card-right-wing-003",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "The Educated Woman",
+      "variant": "",
+      "description": "South side of the trailer home, next to the steps.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-003/"
+    },
+    {
+      "id": "card-ed-comics-001",
+      "set": "Ed Comics",
+      "card_name": "Funny Bones",
+      "variant": "",
+      "description": "At the top of the water tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-001/"
+    },
+    {
+      "id": "card-delights-002",
+      "set": "Delights",
+      "card_name": "Vicki",
+      "variant": "Standard",
+      "description": "On the floor of the office bathroom behind the Starlet Motel reception. Reported unreachable after Chapter 2.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-002/"
+    },
+    {
+      "id": "card-los-santos-corkers-002",
+      "set": "Los Santos Corkers",
+      "card_name": "Jesus De Fuente",
+      "variant": "",
+      "description": "On the second-floor balcony of the large yellow apartment complex on Galerina St, central Hamlet, at the end of the railing.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-002/"
+    },
+    {
+      "id": "card-backyard-wrestling-001",
+      "set": "Backyard Wrestling",
+      "card_name": "Chico Bonez",
+      "variant": "",
+      "description": "On the bleachers by the wrestling ring.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-001/"
+    },
+    {
+      "id": "card-vice-city-manatees-002",
+      "set": "Vice City Manatees",
+      "card_name": "Gouwan Marcus",
+      "variant": "",
+      "description": "Inside the white warehouse, in the box on the ground.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-002/"
+    },
+    {
+      "id": "card-legends-of-ratface-002",
+      "set": "The Legends of Ratface",
+      "card_name": "Illuminaughty",
+      "variant": "",
+      "description": "On the fridge in the kitchen, upstairs.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-002/"
+    },
+    {
+      "id": "card-liberty-city-wrath-001",
+      "set": "Liberty City Wrath",
+      "card_name": "Robbie Stine",
+      "variant": "",
+      "description": "Inside the house with the dog, in a safe (Code is 6961)",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-001/"
+    },
+    {
+      "id": "card-vice-city-manatees-003",
+      "set": "Vice City Manatees",
+      "card_name": "Georgie Macklerath",
+      "variant": "",
+      "description": "On the terrace deck of the big house on the water, by the boat dock.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-003/"
+    },
+    {
+      "id": "card-vice-city-flamingos-002",
+      "set": "Vice City Flamingos",
+      "card_name": "Angel Cienfuegos",
+      "variant": "",
+      "description": "Near the railing on the building, not on the beach.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-002/"
+    },
+    {
+      "id": "card-vice-city-manatees-004",
+      "set": "Vice City Manatees",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "In a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-004/"
+    },
+    {
+      "id": "card-ed-comics-002",
+      "set": "Ed Comics",
+      "card_name": "General Surgeon",
+      "variant": "",
+      "description": "In the office behind the service station.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-002/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-001",
+      "set": "Liberty City Penetrators",
+      "card_name": "Alexander Avain",
+      "variant": "",
+      "description": "In the service station's employee-only area.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-001/"
+    },
+    {
+      "id": "card-backyard-wrestling-002",
+      "set": "Backyard Wrestling",
+      "card_name": "Axel Hughes",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-002/"
+    },
+    {
+      "id": "card-right-wing-004",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing",
+      "variant": "Red",
+      "description": "In the service station's employee-only section.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-004/"
+    },
+    {
+      "id": "card-vice-city-narcos-003",
+      "set": "Vice City Narcos",
+      "card_name": "Kyle Lewicki",
+      "variant": "",
+      "description": "On the wooden bench by the fence at the basketball court.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-003/"
+    },
+    {
+      "id": "card-liberty-city-wrath-003",
+      "set": "Liberty City Wrath",
+      "card_name": "Armando Ibarra Jr.",
+      "variant": "",
+      "description": "On the desk in the lifeguard tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-003/"
+    },
+    {
+      "id": "card-vice-city-narcos-005",
+      "set": "Vice City Narcos",
+      "card_name": "Back R. Heffer",
+      "variant": "",
+      "description": "On top of the building",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-005/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-003",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Skyla",
+      "variant": "",
+      "description": "On top of the building, in a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-003/"
+    },
+    {
+      "id": "card-los-santos-pounders-003",
+      "set": "Los Santos Pounders",
+      "card_name": "Tyson Brooks",
+      "variant": "",
+      "description": "At the very top of the tower outside in a phone box beside the sniper rifle",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-003/"
+    },
+    {
+      "id": "card-ed-comics-003",
+      "set": "Ed Comics",
+      "card_name": "RatFace",
+      "variant": "Silver",
+      "description": "Next to the chair, on the roof in between Sara's Unisex Salon and Layin' Ink",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-003/"
+    },
+    {
+      "id": "card-delights-004",
+      "set": "Delights",
+      "card_name": "Thelma",
+      "variant": "",
+      "description": "in yellow box, back of building",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-004/"
+    },
+    {
+      "id": "card-backyard-wrestling-004",
+      "set": "Backyard Wrestling",
+      "card_name": "Danny McLean",
+      "variant": "",
+      "description": "In a box on the wall at the top of the tower",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-004/"
+    },
+    {
+      "id": "card-delights-005",
+      "set": "Delights",
+      "card_name": "Vicki",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-005/"
+    },
+    {
+      "id": "card-delights-006",
+      "set": "Delights",
+      "card_name": "Cleo",
+      "variant": "",
+      "description": "Random contents (a card, cash, jewelry...). A member found the Delights: Cleo card here.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-006/"
+    },
+    {
+      "id": "card-vice-city-narcos-006",
+      "set": "Vice City Narcos",
+      "card_name": "Nicky McVee",
+      "variant": "",
+      "description": "On rooftop basketball courts",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-006/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-002",
+      "set": "Liberty City Penetrators",
+      "card_name": "Lamont Berry",
+      "variant": "",
+      "description": "The card is at the top of the antenna inside a yellow toolbox",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-002/"
+    },
+    {
+      "id": "card-delights-007",
+      "set": "Delights",
+      "card_name": "Kandi",
+      "variant": "",
+      "description": "Up the stairs and all around behind the No access sign and inside a yellow toolbox",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-007/"
+    },
+    {
+      "id": "card-backyard-wrestling-003",
+      "set": "Backyard Wrestling",
+      "card_name": "BAM Shovel",
+      "variant": "",
+      "description": "BAM Shovel 8 of 12 - on second floor side away from water of Harpoon Saloon pink large building",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-003/"
+    },
+    {
+      "id": "card-delights-008",
+      "set": "Delights",
+      "card_name": "Amber",
+      "variant": "",
+      "description": "In the mailbox on the street outside the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-008/"
+    },
+    {
+      "id": "card-vice-city-flamingos-003",
+      "set": "Vice City Flamingos",
+      "card_name": "Jude Flores",
+      "variant": "",
+      "description": "At the far end of the parking lot, on the right.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-003/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-001",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "The Whizz-Kid",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-001/"
+    },
+    {
+      "id": "card-liberty-city-wrath-004",
+      "set": "Liberty City Wrath",
+      "card_name": "Armando Ibarra Jr.",
+      "variant": "",
+      "description": "Outside in the yellow phone box, next to the sniper",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-004/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-002",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Sue Prettyman",
+      "variant": "",
+      "description": "On the roof of the clinic in a yellow lockbox",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-002/"
+    },
+    {
+      "id": "card-vice-city-flamingos-004",
+      "set": "Vice City Flamingos",
+      "card_name": "Julian Cruz",
+      "variant": "Bronze",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-004/"
+    },
+    {
+      "id": "card-backyard-wrestling-005",
+      "set": "Backyard Wrestling",
+      "card_name": "BAM Shovel",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-005/"
+    },
+    {
+      "id": "card-vice-city-narcos-004",
+      "set": "Vice City Narcos",
+      "card_name": "Otis Adams",
+      "variant": "",
+      "description": "In a maintenance room in the alley, locker to the right",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-004/"
+    },
+    {
+      "id": "card-liberty-city-swingers-001",
+      "set": "Liberty City Swingers",
+      "card_name": "Ricardo Zamudio",
+      "variant": "",
+      "description": "In a box on top of the highest roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-001/"
+    },
+    {
+      "id": "card-delights-009",
+      "set": "Delights",
+      "card_name": "Thelma",
+      "variant": "Standard",
+      "description": "In front of the house, in the yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-009/"
+    },
+    {
+      "id": "card-los-santos-corkers-003",
+      "set": "Los Santos Corkers",
+      "card_name": "Jesus de Fuente",
+      "variant": "",
+      "description": "In a yellow box in the shack on the right as you enter",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-003/"
+    },
+    {
+      "id": "card-legends-of-ratface-003",
+      "set": "The Legends of Ratface",
+      "card_name": "Swallow",
+      "variant": "",
+      "description": "On the shelves in the living room",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-003/"
+    },
+    {
+      "id": "card-los-santos-pounders-004",
+      "set": "Los Santos Pounders",
+      "card_name": "Dravy Mease",
+      "variant": "",
+      "description": "A special red card featuering retired football legend Dravy Mease, a former player for the Los Santos Pounders",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-004/"
+    },
+    {
+      "id": "card-los-santos-panic-002",
+      "set": "Los Santos Panic",
+      "card_name": "Nikkander Orlov",
+      "variant": "Silver",
+      "description": "On a shelf in the back of the garage",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-002/"
+    },
+    {
+      "id": "collectible-card-112",
+      "set": "Liberty City Penetrators",
+      "card_name": "Demario Richardson (Signed)",
+      "variant": "",
+      "description": "Rob the Pawn shop will find it in the storage room in the back on the self",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-112/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-004",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Kalvyn",
+      "variant": "",
+      "description": "R&D tower yellow box naar sniper rifle",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-004/"
+    },
+    {
+      "id": "card-los-santos-panic-003",
+      "set": "Los Santos Panic",
+      "card_name": "Lloyd Robinson",
+      "variant": "",
+      "description": "Yellow box in the front left of the building",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-003/"
+    },
+    {
+      "id": "card-right-wing-005",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Red White & Boom",
+      "variant": "",
+      "description": "On top of the washing machine.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-005/"
+    },
+    {
+      "id": "card-delights-010",
+      "set": "Delights",
+      "card_name": "Perla",
+      "variant": "",
+      "description": "Inside building, yellow lock box",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-010/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-003",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Emma Groydon",
+      "variant": "",
+      "description": "At the back of the gym",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-003/"
+    },
+    {
+      "id": "card-los-santos-corkers-004",
+      "set": "Los Santos Corkers",
+      "card_name": "Victor Maravilla",
+      "variant": "",
+      "description": "In yellow box on the terrace",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-004/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-005",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Crystal",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-005/"
+    },
+    {
+      "id": "card-backyard-wrestling-006",
+      "set": "Backyard Wrestling",
+      "card_name": "Katie K",
+      "variant": "",
+      "description": "In a yellow box on the left as you enter.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-006/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-003",
+      "set": "Liberty City Penetrators",
+      "card_name": "Dimitri Petrov",
+      "variant": "",
+      "description": "In a yellow box on the left side of the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-003/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-006",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Sapphire",
+      "variant": "",
+      "description": "In the basement, next to the bed.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-006/"
+    },
+    {
+      "id": "card-legends-of-ratface-004",
+      "set": "The Legends of Ratface",
+      "card_name": "Ratster",
+      "variant": "",
+      "description": "Climb to the top of the watch tower: it is on the western side, next to a can and a rock.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-004/"
+    },
+    {
+      "id": "card-right-wing-006",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing vs Left Wing",
+      "variant": "",
+      "description": "Inside the car.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-006/"
+    },
+    {
+      "id": "card-ed-comics-004",
+      "set": "Ed Comics",
+      "card_name": "Side Effect",
+      "variant": "",
+      "description": "In the bedroom of the trailer.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-004/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-004",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Ellie Burke",
+      "variant": "",
+      "description": "Inside the American-themed house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-004/"
+    },
+    {
+      "id": "card-right-wing-007",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "President Quinn",
+      "variant": "",
+      "description": "On the roof, under the gnome.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-007/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-007",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Drake",
+      "variant": "Bronze",
+      "description": "In the bathroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-007/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-004",
+      "set": "Liberty City Penetrators",
+      "card_name": "Asher Rodriguez (Rookie)",
+      "variant": "",
+      "description": "At the top of the Badger R&D Tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-004/"
+    },
+    {
+      "id": "card-liberty-city-wrath-005",
+      "set": "Liberty City Wrath",
+      "card_name": "Thien Trinh",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-005/"
+    },
+    {
+      "id": "card-right-wing-008",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing",
+      "variant": "Bronze",
+      "description": "On the roof of the gas station: jump across to the roof with the giant cup logo. There is also some weed there.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-008/"
+    },
+    {
+      "id": "card-vice-city-manatees-005",
+      "set": "Vice City Manatees",
+      "card_name": "Jacob Schneeman",
+      "variant": "",
+      "description": "Top of the tower, in a yellow lockbox.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-005/"
+    },
+    {
+      "id": "card-vice-city-flamingos-005",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Gerry Northgate",
+      "variant": "",
+      "description": "On top of the chimney stack.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-005/"
+    },
+    {
+      "id": "card-backyard-wrestling-007",
+      "set": "Backyard Wrestling",
+      "card_name": "Chrissy Deangelo",
+      "variant": "",
+      "description": "Behind the store: go up to the balcony and open the small white box on the floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-007/"
+    },
+    {
+      "id": "card-vice-city-flamingos-006",
+      "set": "Vice City Flamingos",
+      "card_name": "Julian Hall",
+      "variant": "",
+      "description": "In a yellow box near an electrical box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-006/"
+    },
+    {
+      "id": "collectible-card-113",
+      "set": "Unknown set",
+      "card_name": "Quinton",
+      "variant": "",
+      "description": "Enter the deserted house through the roof. The card is in the safe (code 23554).",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-113/"
+    },
+    {
+      "id": "card-legends-of-ratface-005",
+      "set": "The Legends of Ratface",
+      "card_name": "Death of Swallow",
+      "variant": "",
+      "description": "On the floor of the living room, by a shelf.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-005/"
+    },
+    {
+      "id": "card-vice-city-flamingos-007",
+      "set": "Vice City Flamingos",
+      "card_name": "Elias Delgado",
+      "variant": "Silver",
+      "description": "Inside the shack/garage, at the bottom of the workbench, to the right of the car.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-007/"
+    },
+    {
+      "id": "card-vice-city-flamingos-008",
+      "set": "Vice City Flamingos",
+      "card_name": "Sammy Woodsworth",
+      "variant": "",
+      "description": "On the shelf in the garage that can be broken into.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-008/"
+    },
+    {
+      "id": "card-right-wing-009",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Immigrantasma",
+      "variant": "Blue",
+      "description": "On the roof of the tower in Ambrosia.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-009/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-008",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Kalisha",
+      "variant": "Bronze",
+      "description": "On a sleeping bag at a camp in the woods of Mount Kalaga National Park.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-008/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-009",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Kalvyn",
+      "variant": "Standard",
+      "description": "On the lower central roof of the Harmony Plaza building in Vice Beach.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-009/"
+    },
+    {
+      "id": "card-ed-comics-005",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Great Uncle Sam",
+      "variant": "Blue",
+      "description": "On the workbench next to the Albany DriveShaft Devanity.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-005/"
+    },
+    {
+      "id": "collectible-card-114",
+      "set": "Liberty City Penetrators",
+      "card_name": "D'Angelou Miles",
+      "variant": "",
+      "description": "In a box up top, near the other card (there are two cards here).",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-114/"
+    },
+    {
+      "id": "card-liberty-city-swingers-002",
+      "set": "Liberty City Swingers",
+      "card_name": "Garth Buxton",
+      "variant": "",
+      "description": "On top of the cell tower, inside the yellow phone box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-002/"
+    },
+    {
+      "id": "card-los-santos-panic-004",
+      "set": "Los Santos Panic",
+      "card_name": "Marquise Bernard",
+      "variant": "",
+      "description": "Found in a box on the second floor",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-004/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-010",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Chastity",
+      "variant": "",
+      "description": "In a yellow toolbox on some crates beside the jet ski.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-010/"
+    },
+    {
+      "id": "card-legends-of-ratface-006",
+      "set": "The Legends of Ratface",
+      "card_name": "Ratster",
+      "variant": "Blue",
+      "description": "In the staff-only area of the LTD Food Mart - Capri, on top of a microwave.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-006/"
+    },
+    {
+      "id": "card-backyard-wrestling-008",
+      "set": "Backyard Wrestling",
+      "card_name": "Judas Sterling",
+      "variant": "",
+      "description": "From the rusty walkway at the top of the stadium, go up the ladder next to the vagrants. The card sits next to a hammer and some lawn gnomes.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-008/"
+    },
+    {
+      "id": "card-legends-of-ratface-007",
+      "set": "The Legends of Ratface",
+      "card_name": "The Diddler",
+      "variant": "",
+      "description": "On the bottom level, behind the seating, there is a small dark alley. On the east side, the card is under a half-open metal garage door.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-007/"
+    },
+    {
+      "id": "card-los-santos-corkers-005",
+      "set": "Los Santos Corkers",
+      "card_name": "Carlos Larios",
+      "variant": "Gold",
+      "description": "On the roof of the building, next to a chair.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-005/"
+    },
+    {
+      "id": "card-backyard-wrestling-009",
+      "set": "Backyard Wrestling",
+      "card_name": "Katie K",
+      "variant": "",
+      "description": "In a yellow box inside the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-009/"
+    },
+    {
+      "id": "card-vice-city-narcos-007",
+      "set": "Vice City Narcos",
+      "card_name": "Antoine Bell",
+      "variant": "",
+      "description": "On the basketball court, next to a white backpack and a green bench.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-007/"
+    },
+    {
+      "id": "card-delights-011",
+      "set": "Delights",
+      "card_name": "Perla",
+      "variant": "",
+      "description": "In a lockbox beside the vagrant on the porch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-011/"
+    },
+    {
+      "id": "card-ed-comics-006",
+      "set": "Ed Comics",
+      "card_name": "Dr. Placebo",
+      "variant": "",
+      "description": "On the shelf inside the building, through the back entrance.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-006/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-005",
+      "set": "Liberty City Penetrators",
+      "card_name": "Wenyen Deng",
+      "variant": "",
+      "description": "In a yellow box next to the wrecked white pickup.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-005/"
+    },
+    {
+      "id": "card-vice-city-manatees-006",
+      "set": "Vice City Manatees",
+      "card_name": "Delord Nathan Alford",
+      "variant": "",
+      "description": "Enter from the roof (there is a barking dog).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-006/"
+    },
+    {
+      "id": "card-legends-of-ratface-008",
+      "set": "The Legends of Ratface",
+      "card_name": "Ratster",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-008/"
+    },
+    {
+      "id": "card-los-santos-pounders-005",
+      "set": "Los Santos Pounders",
+      "card_name": "Randolph Topolski",
+      "variant": "",
+      "description": "In the room at the top of the barn: climb the tractor to get in. Same room as the magazine.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-005/"
+    },
+    {
+      "id": "card-delights-012",
+      "set": "Delights",
+      "card_name": "Mario",
+      "variant": "",
+      "description": "In the phone box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-012/"
+    },
+    {
+      "id": "card-los-santos-panic-005",
+      "set": "Los Santos Panic",
+      "card_name": "Jackson Belton",
+      "variant": "",
+      "description": "Random contents (a card, cash, jewelry...). A member found the Jackson Belton card here.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-005/"
+    },
+    {
+      "id": "card-los-santos-corkers-006",
+      "set": "Los Santos Corkers",
+      "card_name": "Miguel Ayala",
+      "variant": "",
+      "description": "At the top of the tower, inside the yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-006/"
+    },
+    {
+      "id": "card-vice-city-flamingos-009",
+      "set": "Vice City Flamingos",
+      "card_name": "Jude Flores",
+      "variant": "",
+      "description": "On top of the building, inside a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-009/"
+    },
+    {
+      "id": "card-liberty-city-swingers-003",
+      "set": "Liberty City Swingers",
+      "card_name": "Garth Buxton",
+      "variant": "",
+      "description": "Up on the tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-003/"
+    },
+    {
+      "id": "card-backyard-wrestling-010",
+      "set": "Backyard Wrestling",
+      "card_name": "Katie K",
+      "variant": "",
+      "description": "Behind the purple house, inside a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-010/"
+    },
+    {
+      "id": "card-vice-city-narcos-008",
+      "set": "Vice City Narcos",
+      "card_name": "Andre Stevenson",
+      "variant": "",
+      "description": "Random contents (a card, cash, jewelry...). A member found the Andre Stevenson card here.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-008/"
+    },
+    {
+      "id": "card-vice-city-narcos-009",
+      "set": "Vice City Narcos",
+      "card_name": "Christoph Schulz",
+      "variant": "",
+      "description": "On top of the large chimney.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-009/"
+    },
+    {
+      "id": "card-los-santos-corkers-007",
+      "set": "Los Santos Corkers",
+      "card_name": "Si Woo Chod",
+      "variant": "",
+      "description": "In the yellow case in the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-007/"
+    },
+    {
+      "id": "card-los-santos-corkers-008",
+      "set": "Los Santos Corkers",
+      "card_name": "Xavier Gomez",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-008/"
+    },
+    {
+      "id": "card-vice-city-flamingos-010",
+      "set": "Vice City Flamingos",
+      "card_name": "Harold Toye",
+      "variant": "Silver",
+      "description": "In front of the house, close to the radio.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-010/"
+    },
+    {
+      "id": "card-vice-city-narcos-010",
+      "set": "Vice City Narcos",
+      "card_name": "Antoine Bello",
+      "variant": "",
+      "description": "On the rooftop, in a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-010/"
+    },
+    {
+      "id": "card-los-santos-pounders-006",
+      "set": "Los Santos Pounders",
+      "card_name": "Bingo Johnson",
+      "variant": "",
+      "description": "In the kitchen.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-006/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-006",
+      "set": "Liberty City Penetrators",
+      "card_name": "Taylor Blanc",
+      "variant": "Standard",
+      "description": "In a yellow case behind the car in the garage. The garage code is on signs inside the house next to it (2727 for one member).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-006/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-012",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Chastity",
+      "variant": "",
+      "description": "In the garage, in a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-012/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-005",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "In the stands, next to a bag at the top right.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-005/"
+    },
+    {
+      "id": "card-los-santos-panic-006",
+      "set": "Los Santos Panic",
+      "card_name": "Oluwa Mohammed",
+      "variant": "",
+      "description": "In the ground-floor apartment (room 2).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-006/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-007",
+      "set": "Liberty City Penetrators",
+      "card_name": "Taylor Blanc",
+      "variant": "",
+      "description": "In a case.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-007/"
+    },
+    {
+      "id": "collectible-card-116",
+      "set": "Unknown set",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "Hanging on the wall.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-116/"
+    },
+    {
+      "id": "card-ed-comics-007",
+      "set": "Ed Comics",
+      "card_name": "Vaccerine",
+      "variant": "",
+      "description": "In the shed.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-007/"
+    },
+    {
+      "id": "card-los-santos-pounders-007",
+      "set": "Los Santos Pounders",
+      "card_name": "Lionel Taber",
+      "variant": "",
+      "description": "On the toilet.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-007/"
+    },
+    {
+      "id": "card-liberty-city-wrath-006",
+      "set": "Liberty City Wrath",
+      "card_name": "Bruce Goosen",
+      "variant": "",
+      "description": "Inside the garage, in a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-006/"
+    },
+    {
+      "id": "card-los-santos-corkers-009",
+      "set": "Los Santos Corkers",
+      "card_name": "Miguel Ayala",
+      "variant": "",
+      "description": "In the yellow box inside the barn.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-009/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-008",
+      "set": "Liberty City Penetrators",
+      "card_name": "Taylor Blanc",
+      "variant": "",
+      "description": "In the gas station office.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-008/"
+    },
+    {
+      "id": "card-vice-city-flamingos-011",
+      "set": "Vice City Flamingos",
+      "card_name": "Ulysses Whitlock",
+      "variant": "Bronze",
+      "description": "Go in through the double white doors at the back: the card is straight ahead on a board.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-011/"
+    },
+    {
+      "id": "card-delights-013",
+      "set": "Delights",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "On the roof of the cabaret.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-013/"
+    },
+    {
+      "id": "card-delights-014",
+      "set": "Delights",
+      "card_name": "Nevaeh",
+      "variant": "",
+      "description": "Open the garage: yellow box on top of the cabinet on the right.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-014/"
+    },
+    {
+      "id": "card-vice-city-flamingos-012",
+      "set": "Vice City Flamingos",
+      "card_name": "Julian Hall",
+      "variant": "",
+      "description": "In a yellow box beside the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-012/"
+    },
+    {
+      "id": "card-vice-city-flamingos-013",
+      "set": "Vice City Flamingos",
+      "card_name": "Mateo Caballero",
+      "variant": "Bronze",
+      "description": "Right next to the baseball bat.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-013/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-006",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Ellie Burke",
+      "variant": "",
+      "description": "Inside the unlocked flat on the upper terrace, on the fridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-006/"
+    },
+    {
+      "id": "card-delights-015",
+      "set": "Delights",
+      "card_name": "Tracy",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-015/"
+    },
+    {
+      "id": "card-los-santos-pounders-008",
+      "set": "Los Santos Pounders",
+      "card_name": "Sione Apa",
+      "variant": "",
+      "description": "Apartment 23, 3rd floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-008/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-013",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Beverly",
+      "variant": "",
+      "description": "At the top of the tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-013/"
+    },
+    {
+      "id": "card-liberty-city-wrath-007",
+      "set": "Liberty City Wrath",
+      "card_name": "Armando Ibarra Jr.",
+      "variant": "",
+      "description": "Inside a yellow toolbox.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-007/"
+    },
+    {
+      "id": "card-los-santos-pounders-009",
+      "set": "Los Santos Pounders",
+      "card_name": "Laki Maivia",
+      "variant": "",
+      "description": "Inside the blue house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-009/"
+    },
+    {
+      "id": "card-liberty-city-wrath-008",
+      "set": "Liberty City Wrath",
+      "card_name": "Atonga Alaatatoa",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-008/"
+    },
+    {
+      "id": "collectible-card-117",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Sue Prettyman",
+      "variant": "Standard",
+      "description": "In a yellow box near the Nine1Nine Georgia card, in the same building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-117/"
+    },
+    {
+      "id": "card-los-santos-corkers-010",
+      "set": "Los Santos Corkers",
+      "card_name": "Xavier Gomez",
+      "variant": "",
+      "description": "Yellow box in the wooden auto repair building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-010/"
+    },
+    {
+      "id": "card-vice-city-manatees-007",
+      "set": "Vice City Manatees",
+      "card_name": "Gouwan Marcus",
+      "variant": "",
+      "description": "On top of the round roof, by the chairs.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-007/"
+    },
+    {
+      "id": "card-vice-city-narcos-011",
+      "set": "Vice City Narcos",
+      "card_name": "Kyle Lewicki",
+      "variant": "",
+      "description": "On the bench in front of the showers.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-011/"
+    },
+    {
+      "id": "card-delights-016",
+      "set": "Delights",
+      "card_name": "Mario",
+      "variant": "",
+      "description": "Upstairs, outdoors.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-016/"
+    },
+    {
+      "id": "card-ed-comics-008",
+      "set": "Ed Comics",
+      "card_name": "Mr. I",
+      "variant": "",
+      "description": "On top of the wooden scaffolding/staircase.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-008/"
+    },
+    {
+      "id": "card-backyard-wrestling-011",
+      "set": "Backyard Wrestling",
+      "card_name": "Blood Smith",
+      "variant": "",
+      "description": "On the top level of the roof of the Badger building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-011/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-009",
+      "set": "Liberty City Penetrators",
+      "card_name": "Noah Marcus",
+      "variant": "",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-009/"
+    },
+    {
+      "id": "card-los-santos-corkers-011",
+      "set": "Los Santos Corkers",
+      "card_name": "Si-Woo Choo",
+      "variant": "",
+      "description": "In the building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-011/"
+    },
+    {
+      "id": "card-backyard-wrestling-012",
+      "set": "Backyard Wrestling",
+      "card_name": "Judas Sterling",
+      "variant": "",
+      "description": "In the yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-012/"
+    },
+    {
+      "id": "card-vice-city-flamingos-014",
+      "set": "Vice City Flamingos",
+      "card_name": "Bill Norton",
+      "variant": "",
+      "description": "On the roof, in the yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-014/"
+    },
+    {
+      "id": "card-los-santos-panic-007",
+      "set": "Los Santos Panic",
+      "card_name": "Chibuike Bello",
+      "variant": "",
+      "description": "In the middle trailer, on the fridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-007/"
+    },
+    {
+      "id": "card-ed-comics-009",
+      "set": "Ed Comics",
+      "card_name": "Capsule",
+      "variant": "",
+      "description": "On top of the toilet tank.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-009/"
+    },
+    {
+      "id": "card-vice-city-manatees-008",
+      "set": "Vice City Manatees",
+      "card_name": "Georgie Macklerath",
+      "variant": "Gold",
+      "description": "In the garage, by the wall.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-008/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-010",
+      "set": "Liberty City Penetrators",
+      "card_name": "Remy Herbert",
+      "variant": "Standard",
+      "description": "In the garage with the gym, on the countertop in the back right corner.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-010/"
+    },
+    {
+      "id": "card-liberty-city-wrath-009",
+      "set": "Liberty City Wrath",
+      "card_name": "Anthony Poke II",
+      "variant": "",
+      "description": "Ajax Gym, 4th (top) floor: behind the treadmills a door leads to a corridor; the card is between the first two doors, on the poster/bulletin board.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-009/"
+    },
+    {
+      "id": "card-legends-of-ratface-009",
+      "set": "The Legends of Ratface",
+      "card_name": "Captain Kreuks",
+      "variant": "Blue",
+      "description": "On the rooftop of the multistorey building, on the wall in the north-east corner (a radio is playing music there).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-009/"
+    },
+    {
+      "id": "card-right-wing-012",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing",
+      "variant": "White",
+      "description": "On the notice board outside the store.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-012/"
+    },
+    {
+      "id": "card-vice-city-manatees-009",
+      "set": "Vice City Manatees",
+      "card_name": "Dominic Brizzolato",
+      "variant": "",
+      "description": "In the back room of the shop, in the larger safe.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-009/"
+    },
+    {
+      "id": "card-liberty-city-swingers-004",
+      "set": "Liberty City Swingers",
+      "card_name": "Christian Delgado",
+      "variant": "",
+      "description": "On top of the green lockers.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-004/"
+    },
+    {
+      "id": "card-backyard-wrestling-013",
+      "set": "Backyard Wrestling",
+      "card_name": "Danny McLean",
+      "variant": "",
+      "description": "In the gym behind the house, beside the punching bag.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-013/"
+    },
+    {
+      "id": "card-los-santos-pounders-010",
+      "set": "Los Santos Pounders",
+      "card_name": "Zander Paton",
+      "variant": "",
+      "description": "Inside the bungalow, on top of the fridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-010/"
+    },
+    {
+      "id": "collectible-card-118",
+      "set": "Unknown set",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "In a yellow box on a bench on the porch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-118/"
+    },
+    {
+      "id": "card-los-santos-panic-008",
+      "set": "Los Santos Panic",
+      "card_name": "Terrance Ericks",
+      "variant": "",
+      "description": "In the garage you can break open, next to the door.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-008/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-011",
+      "set": "Liberty City Penetrators",
+      "card_name": "Dimitri Petrov",
+      "variant": "",
+      "description": "In a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-011/"
+    },
+    {
+      "id": "card-right-wing-013",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Flamer",
+      "variant": "",
+      "description": "On the table.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-013/"
+    },
+    {
+      "id": "card-los-santos-corkers-012",
+      "set": "Los Santos Corkers",
+      "card_name": "Victor Maravilla",
+      "variant": "",
+      "description": "In a yellow box on the walkway.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-012/"
+    },
+    {
+      "id": "card-liberty-city-wrath-010",
+      "set": "Liberty City Wrath",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "On a grave, next to a football.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-010/"
+    },
+    {
+      "id": "collectible-card-119",
+      "set": "Unknown set",
+      "card_name": "Drake",
+      "variant": "",
+      "description": "In the building at the gold mine.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-119/"
+    },
+    {
+      "id": "card-right-wing-010",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Flamer",
+      "variant": "",
+      "description": "Williams Guest House: upstairs, on the shelf.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-010/"
+    },
+    {
+      "id": "card-liberty-city-swingers-005",
+      "set": "Liberty City Swingers",
+      "card_name": "Steven Kendricks",
+      "variant": "",
+      "description": "In a yellow box on the terrace.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-005/"
+    },
+    {
+      "id": "card-ed-comics-010",
+      "set": "Ed Comics",
+      "card_name": "Femi-Nemesis",
+      "variant": "",
+      "description": "On the roof: the ladder is on the east side of the building (broken barbed wire on the west side).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-010/"
+    },
+    {
+      "id": "card-right-wing-011",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "President Blunt",
+      "variant": "",
+      "description": "On the sofa.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-011/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-012",
+      "set": "Liberty City Penetrators",
+      "card_name": "Lev Volkov",
+      "variant": "",
+      "description": "On the shelf, to the left of all the supplements.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-012/"
+    },
+    {
+      "id": "card-los-santos-panic-009",
+      "set": "Los Santos Panic",
+      "card_name": "Lloyd Robinson",
+      "variant": "",
+      "description": "In a box at the top of the cell tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-009/"
+    },
+    {
+      "id": "card-liberty-city-swingers-007",
+      "set": "Liberty City Swingers",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "On the porch of the first house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-007/"
+    },
+    {
+      "id": "card-los-santos-corkers-013",
+      "set": "Los Santos Corkers",
+      "card_name": "Victor Maravilla",
+      "variant": "",
+      "description": "On the bench next to the Ambrosia baseball field.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-013/"
+    },
+    {
+      "id": "collectible-card-120",
+      "set": "Unknown set",
+      "card_name": "Unknown card",
+      "variant": "Gold",
+      "description": "In the garage, on the couch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-120/"
+    },
+    {
+      "id": "collectible-card-121",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "The Educated Woman",
+      "variant": "",
+      "description": "In the alley on the right, up the ladder.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-121/"
+    },
+    {
+      "id": "card-backyard-wrestling-014",
+      "set": "Backyard Wrestling",
+      "card_name": "Luke X",
+      "variant": "",
+      "description": "In the bedroom of the trailer.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-014/"
+    },
+    {
+      "id": "card-liberty-city-swingers-008",
+      "set": "Liberty City Swingers",
+      "card_name": "Ricardo Zamudio",
+      "variant": "",
+      "description": "On the desk beside the radio as you enter the market.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-008/"
+    },
+    {
+      "id": "card-los-santos-corkers-014",
+      "set": "Los Santos Corkers",
+      "card_name": "Anthony Herndon",
+      "variant": "",
+      "description": "In the back of the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-014/"
+    },
+    {
+      "id": "card-right-wing-015",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "President Quinn",
+      "variant": "",
+      "description": "In the office.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-015/"
+    },
+    {
+      "id": "collectible-card-122",
+      "set": "Vice City Manatees",
+      "card_name": "Maleek Rivers",
+      "variant": "",
+      "description": "In the house, on a shelf in the trophy/sports room. Enter through the back door.",
+      "source_url": "https://gta6.fbritoferreira.com/l/collectible-card-122/"
+    },
+    {
+      "id": "card-vice-city-flamingos-015",
+      "set": "Vice City Flamingos",
+      "card_name": "Julian Cruz",
+      "variant": "",
+      "description": "On a pinboard in an office. Enter through parking lot.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-015/"
+    },
+    {
+      "id": "card-legends-of-ratface-010",
+      "set": "The Legends of Ratface",
+      "card_name": "Illuminaughty",
+      "variant": "",
+      "description": "On the board near the computers.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-010/"
+    },
+    {
+      "id": "card-vice-city-manatees-010",
+      "set": "Vice City Manatees",
+      "card_name": "Jacob Schneeman",
+      "variant": "",
+      "description": "In a yellow box outside the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-010/"
+    },
+    {
+      "id": "card-right-wing-014",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing",
+      "variant": "Red",
+      "description": "On a small table in the side room on the ground floor of Bayside Apartments (first room on the right of the entrance).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-014/"
+    },
+    {
+      "id": "card-los-santos-panic-010",
+      "set": "Los Santos Panic",
+      "card_name": "Oluwa Mohammed",
+      "variant": "",
+      "description": "On the side of the bridge, in a yellow box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-010/"
+    },
+    {
+      "id": "card-legends-of-ratface-011",
+      "set": "The Legends of Ratface",
+      "card_name": "Wokester",
+      "variant": "",
+      "description": "In the garage (break in), in a container.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-011/"
+    },
+    {
+      "id": "card-los-santos-corkers-015",
+      "set": "Los Santos Corkers",
+      "card_name": "Franklin Turner",
+      "variant": "Gold",
+      "description": "Upstairs, on the table under the flower painting.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-015/"
+    },
+    {
+      "id": "card-los-santos-corkers-016",
+      "set": "Los Santos Corkers",
+      "card_name": "Aoi Watanabe (Hotshot Rookie)",
+      "variant": "",
+      "description": "In the top cabana overlooking the shopping plaza.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-016/"
+    },
+    {
+      "id": "card-legends-of-ratface-013",
+      "set": "The Legends of Ratface",
+      "card_name": "Ratster",
+      "variant": "",
+      "description": "On the top floor of the tower, next to the meditation spot.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-013/"
+    },
+    {
+      "id": "card-liberty-city-swingers-006",
+      "set": "Liberty City Swingers",
+      "card_name": "Garth Buxton",
+      "variant": "",
+      "description": "In a lockbox in the garage",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-006/"
+    },
+    {
+      "id": "card-liberty-city-wrath-011",
+      "set": "Liberty City Wrath",
+      "card_name": "Christian Yee",
+      "variant": "",
+      "description": "In the back of the grocery store, pinned on the bulletin board.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-011/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-014",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Angel",
+      "variant": "",
+      "description": "On the deck.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-014/"
+    },
+    {
+      "id": "card-right-wing-016",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Burning Desire",
+      "variant": "",
+      "description": "On top of the building, directly below the sign.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-016/"
+    },
+    {
+      "id": "card-legends-of-ratface-012",
+      "set": "The Legends of Ratface",
+      "card_name": "Silver Age Betrayal",
+      "variant": "Purple",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-012/"
+    },
+    {
+      "id": "card-los-santos-pounders-011",
+      "set": "Los Santos Pounders",
+      "card_name": "Maximus Goldbart (Primo)",
+      "variant": "",
+      "description": "In the garage on the left side, by the tool rack.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-011/"
+    },
+    {
+      "id": "card-vice-city-manatees-011",
+      "set": "Vice City Manatees",
+      "card_name": "Anthony Ross",
+      "variant": "",
+      "description": "On the second floor, on the fridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-011/"
+    },
+    {
+      "id": "card-vice-city-narcos-012",
+      "set": "Vice City Narcos",
+      "card_name": "Leroy Rook",
+      "variant": "Gold",
+      "description": "In the safe in the bedroom of the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-012/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-016",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Crystal",
+      "variant": "",
+      "description": "In a bumper car, with the gnome.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-016/"
+    },
+    {
+      "id": "card-ed-comics-012",
+      "set": "Ed Comics",
+      "card_name": "RatFace",
+      "variant": "Bronze",
+      "description": "Inside the abandoned shed, on the left near the wall.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-012/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-017",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "On top of the highest point.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-017/"
+    },
+    {
+      "id": "card-los-santos-pounders-013",
+      "set": "Los Santos Pounders",
+      "card_name": "Maximus Goldbart",
+      "variant": "",
+      "description": "On the ground floor, outside on the TV console.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-013/"
+    },
+    {
+      "id": "card-legends-of-ratface-014",
+      "set": "The Legends of Ratface",
+      "card_name": "Disastrous Duo",
+      "variant": "",
+      "description": "On a side table by a couch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-014/"
+    },
+    {
+      "id": "card-backyard-wrestling-015",
+      "set": "Backyard Wrestling",
+      "card_name": "Katie K",
+      "variant": "",
+      "description": "On the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-015/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-007",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Renata Vasquez (Dusty Pink)",
+      "variant": "",
+      "description": "On the roof, next to a football net and ball.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-007/"
+    },
+    {
+      "id": "card-backyard-wrestling-016",
+      "set": "Backyard Wrestling",
+      "card_name": "Danny McLean",
+      "variant": "",
+      "description": "A member got money, another member got a Backyard Wrestling card: Danny McLean",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-016/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-018",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Skyla",
+      "variant": "",
+      "description": "On the ground floor of the Velvet Palm Executive Motel, by the chair to the right of the reception door.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-018/"
+    },
+    {
+      "id": "card-ed-comics-011",
+      "set": "Ed Comics",
+      "card_name": "Side Effect",
+      "variant": "",
+      "description": "In the bathroom of the employee area.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-011/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-013",
+      "set": "Liberty City Penetrators",
+      "card_name": "Noah Marcus",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-013/"
+    },
+    {
+      "id": "card-los-santos-panic-011",
+      "set": "Los Santos Panic",
+      "card_name": "Quinton Allen",
+      "variant": "",
+      "description": "Inside the safe in the caravan.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-011/"
+    },
+    {
+      "id": "card-liberty-city-swingers-009",
+      "set": "Liberty City Swingers",
+      "card_name": "Blake Balls",
+      "variant": "",
+      "description": "Inside the blue house covered in Buddy Krever ads, in one of the bedrooms.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-009/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-019",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Sapphire",
+      "variant": "",
+      "description": "In the trunk of a red car crushed by rocks.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-019/"
+    },
+    {
+      "id": "card-liberty-city-wrath-012",
+      "set": "Liberty City Wrath",
+      "card_name": "Alvin Orlowski",
+      "variant": "",
+      "description": "Third floor, room 16.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-012/"
+    },
+    {
+      "id": "card-ed-comics-013",
+      "set": "Ed Comics",
+      "card_name": "General Surgeon",
+      "variant": "",
+      "description": "In the storage room, on the cork board.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-013/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-014",
+      "set": "Liberty City Penetrators",
+      "card_name": "Dimitri Petrov",
+      "variant": "",
+      "description": "On the roof, up the ladder near the food carts.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-014/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-008",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Badge",
+      "variant": "",
+      "description": "In the gaming room, next to the safe.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-008/"
+    },
+    {
+      "id": "card-right-wing-017",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Immigrantasma",
+      "variant": "",
+      "description": "On the fridge in the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-017/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-009",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Sue Prettyman",
+      "variant": "",
+      "description": "To the right of the front door, next to a stack of magazines.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-009/"
+    },
+    {
+      "id": "card-vice-city-manatees-012",
+      "set": "Vice City Manatees",
+      "card_name": "Ali Zeidan",
+      "variant": "",
+      "description": "Hanging on the wall inside the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-012/"
+    },
+    {
+      "id": "card-ed-comics-014",
+      "set": "Ed Comics",
+      "card_name": "Diagnosis",
+      "variant": "",
+      "description": "In the trailer.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-014/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-015",
+      "set": "Liberty City Penetrators",
+      "card_name": "Rion Yapa",
+      "variant": "",
+      "description": "In the garage under the bridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-015/"
+    },
+    {
+      "id": "card-liberty-city-swingers-010",
+      "set": "Liberty City Swingers",
+      "card_name": "Duke King",
+      "variant": "",
+      "description": "In the garage, next to an orange baseball cap.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-010/"
+    },
+    {
+      "id": "card-legends-of-ratface-015",
+      "set": "The Legends of Ratface",
+      "card_name": "Ifred",
+      "variant": "",
+      "description": "By the rabbit hutch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-015/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-016",
+      "set": "Liberty City Penetrators",
+      "card_name": "Alexander Avain",
+      "variant": "",
+      "description": "Inside a room on the third floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-016/"
+    },
+    {
+      "id": "card-vice-city-narcos-013",
+      "set": "Vice City Narcos",
+      "card_name": "Dylan Ezequiel Mack Jr.",
+      "variant": "",
+      "description": "In the living room, next to the TV.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-013/"
+    },
+    {
+      "id": "card-legends-of-ratface-016",
+      "set": "The Legends of Ratface",
+      "card_name": "Todd Lang",
+      "variant": "",
+      "description": "In the store backroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-016/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-017",
+      "set": "Liberty City Penetrators",
+      "card_name": "Lev Volkov",
+      "variant": "Gold",
+      "description": "On the basketball court near the chair: the piece of paper on the floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-017/"
+    },
+    {
+      "id": "card-vice-city-flamingos-016",
+      "set": "Vice City Flamingos",
+      "card_name": "Mateo Caballero",
+      "variant": "",
+      "description": "In a bedroom, on the window.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-016/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-020",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Beverly",
+      "variant": "",
+      "description": "Right next to a chair.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-020/"
+    },
+    {
+      "id": "card-right-wing-018",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing vs Left Wing",
+      "variant": "",
+      "description": "On the floor in the restroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-018/"
+    },
+    {
+      "id": "card-los-santos-panic-012",
+      "set": "Los Santos Panic",
+      "card_name": "Unknown card",
+      "variant": "Gold",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-012/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-018",
+      "set": "Liberty City Penetrators",
+      "card_name": "Dimitri Petrov",
+      "variant": "",
+      "description": "On the bleachers by the basketball court.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-018/"
+    },
+    {
+      "id": "card-liberty-city-swingers-011",
+      "set": "Liberty City Swingers",
+      "card_name": "Ichiro Yamada",
+      "variant": "",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-011/"
+    },
+    {
+      "id": "card-legends-of-ratface-017",
+      "set": "The Legends of Ratface",
+      "card_name": "Death of Swallow",
+      "variant": "",
+      "description": "At the desk on the second floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-017/"
+    },
+    {
+      "id": "card-backyard-wrestling-017",
+      "set": "Backyard Wrestling",
+      "card_name": "Axel Hughes",
+      "variant": "Standard",
+      "description": "On the sofa outside the trailer.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-017/"
+    },
+    {
+      "id": "card-backyard-wrestling-018",
+      "set": "Backyard Wrestling",
+      "card_name": "Blood Smith",
+      "variant": "Standard",
+      "description": "Inside the treehouse covered with a red tarp, on the ground next to a pile of magazines.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-018/"
+    },
+    {
+      "id": "card-backyard-wrestling-019",
+      "set": "Backyard Wrestling",
+      "card_name": "Cherry O'Glade",
+      "variant": "Standard",
+      "description": "Inside the abandoned railway car on the tracks.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-019/"
+    },
+    {
+      "id": "card-backyard-wrestling-020",
+      "set": "Backyard Wrestling",
+      "card_name": "Chrissy Deangelo",
+      "variant": "Standard",
+      "description": "On the porch of Boulder Cabin, next to the door and a backpack.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-020/"
+    },
+    {
+      "id": "card-backyard-wrestling-021",
+      "set": "Backyard Wrestling",
+      "card_name": "Katie K",
+      "variant": "Standard",
+      "description": "On the corner of the roof ledge above the entrance of Harper Simmons Legal Services in Rockridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-021/"
+    },
+    {
+      "id": "card-liberty-city-swingers-012",
+      "set": "Liberty City Swingers",
+      "card_name": "Blake Balls",
+      "variant": "Purple",
+      "description": "On a shelf in the garage (no alarm).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-012/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-010",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Ian Harris",
+      "variant": "",
+      "description": "On the top floor of an apartment.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-010/"
+    },
+    {
+      "id": "card-vice-city-manatees-013",
+      "set": "Vice City Manatees",
+      "card_name": "Delord Nathan Alford",
+      "variant": "",
+      "description": "On a shelf.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-013/"
+    },
+    {
+      "id": "card-vice-city-flamingos-017",
+      "set": "Vice City Flamingos",
+      "card_name": "Julian Hall",
+      "variant": "",
+      "description": "Inside the office.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-017/"
+    },
+    {
+      "id": "card-los-santos-panic-013",
+      "set": "Los Santos Panic",
+      "card_name": "Quinton Allen",
+      "variant": "Silver",
+      "description": "At the motel: hold L3 and R3 to pick up the signal, go inside and enter the code the man in the bathroom gives you (4242) into the safe.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-013/"
+    },
+    {
+      "id": "card-ed-comics-015",
+      "set": "Ed Comics",
+      "card_name": "Great Uncle Sam",
+      "variant": "",
+      "description": "On the wooden porch of the bar (Anakala Sam's).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-015/"
+    },
+    {
+      "id": "card-vice-city-flamingos-018",
+      "set": "Vice City Flamingos",
+      "card_name": "Harold Toye",
+      "variant": "",
+      "description": "In the pink flamingo garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-018/"
+    },
+    {
+      "id": "card-vice-city-flamingos-019",
+      "set": "Vice City Flamingos",
+      "card_name": "Ulysses Whitlock",
+      "variant": "Gold",
+      "description": "At the top of the radio tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-019/"
+    },
+    {
+      "id": "card-right-wing-019",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Red White & Boom",
+      "variant": "",
+      "description": "On the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-019/"
+    },
+    {
+      "id": "card-liberty-city-swingers-013",
+      "set": "Liberty City Swingers",
+      "card_name": "Ichiro Yamada",
+      "variant": "",
+      "description": "On a table in the luggage building",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-013/"
+    },
+    {
+      "id": "card-ed-comics-016",
+      "set": "Ed Comics",
+      "card_name": "Capsule (Light Blue)",
+      "variant": "",
+      "description": "On the chess table between the buildings.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-016/"
+    },
+    {
+      "id": "card-ed-comics-017",
+      "set": "Ed Comics",
+      "card_name": "The Fornicator",
+      "variant": "",
+      "description": "Next to the couch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-017/"
+    },
+    {
+      "id": "card-liberty-city-swingers-014",
+      "set": "Liberty City Swingers",
+      "card_name": "Lalo Velasco",
+      "variant": "Gold",
+      "description": "On the shelf in the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-014/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-011",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Anne Florence (Teal)",
+      "variant": "",
+      "description": "On the bench in the Zenith gym changing room.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-011/"
+    },
+    {
+      "id": "card-los-santos-pounders-014",
+      "set": "Los Santos Pounders",
+      "card_name": "Laki Maivia",
+      "variant": "",
+      "description": "In the upstairs bedroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-014/"
+    },
+    {
+      "id": "card-ed-comics-018",
+      "set": "Ed Comics",
+      "card_name": "Dr. Placebo",
+      "variant": "",
+      "description": "On the shelf unit inside the gas station office.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-018/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-012",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Ian Harris",
+      "variant": "Gold",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-012/"
+    },
+    {
+      "id": "card-right-wing-020",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Red White Boom",
+      "variant": "",
+      "description": "In the men's toilet.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-020/"
+    },
+    {
+      "id": "card-legends-of-ratface-018",
+      "set": "The Legends of Ratface",
+      "card_name": "Disastrous Duo",
+      "variant": "",
+      "description": "At the top of the spaceship house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-018/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-021",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Chastity",
+      "variant": "",
+      "description": "In the mailbox.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-021/"
+    },
+    {
+      "id": "card-liberty-city-swingers-015",
+      "set": "Liberty City Swingers",
+      "card_name": "Lalo Velasco",
+      "variant": "",
+      "description": "By the TV.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-015/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-013",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Leon Correo",
+      "variant": "",
+      "description": "In the 1st floor apartment, in front of the living room TV.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-013/"
+    },
+    {
+      "id": "card-liberty-city-swingers-016",
+      "set": "Liberty City Swingers",
+      "card_name": "Steven Kendricks",
+      "variant": "",
+      "description": "Almost at the very top of the tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-016/"
+    },
+    {
+      "id": "card-legends-of-ratface-019",
+      "set": "The Legends of Ratface",
+      "card_name": "Wokester",
+      "variant": "Purple",
+      "description": "Inside the garage (open it), on the middle storage shelf.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-019/"
+    },
+    {
+      "id": "card-delights-017",
+      "set": "Delights",
+      "card_name": "Cleo",
+      "variant": "",
+      "description": "On a shelf in the garage of the 4th house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-017/"
+    },
+    {
+      "id": "card-right-wing-021",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Burning Desire",
+      "variant": "",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-021/"
+    },
+    {
+      "id": "card-vice-city-manatees-014",
+      "set": "Vice City Manatees",
+      "card_name": "Reggie Pierce",
+      "variant": "",
+      "description": "On a bench in the glass walkway.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-014/"
+    },
+    {
+      "id": "card-ed-comics-019",
+      "set": "Ed Comics",
+      "card_name": "Dr. Placebo",
+      "variant": "",
+      "description": "On a shelf in the buildings.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-019/"
+    },
+    {
+      "id": "card-legends-of-ratface-020",
+      "set": "The Legends of Ratface",
+      "card_name": "Todd Lang",
+      "variant": "",
+      "description": "On the bench at the top of the wooden structure with the beach view.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-020/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-014",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Emma Croydon",
+      "variant": "",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-014/"
+    },
+    {
+      "id": "card-liberty-city-swingers-017",
+      "set": "Liberty City Swingers",
+      "card_name": "Christian Freeman",
+      "variant": "",
+      "description": "On top of the marquee. Access via the ladder.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-017/"
+    },
+    {
+      "id": "card-los-santos-corkers-017",
+      "set": "Los Santos Corkers",
+      "card_name": "Franklin Turner",
+      "variant": "",
+      "description": "In the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-017/"
+    },
+    {
+      "id": "card-los-santos-corkers-018",
+      "set": "Los Santos Corkers",
+      "card_name": "Franklin Turner",
+      "variant": "",
+      "description": "In the garage, on the desk to the right, next to a bat.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-018/"
+    },
+    {
+      "id": "card-legends-of-ratface-021",
+      "set": "The Legends of Ratface",
+      "card_name": "Silver Age Betrayal",
+      "variant": "",
+      "description": "On the toilet in the women's restroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-021/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-015",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Leon Correo",
+      "variant": "Gold",
+      "description": "Second floor: the room on the right at the top of the main stairs.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-015/"
+    },
+    {
+      "id": "card-ed-comics-020",
+      "set": "Ed Comics",
+      "card_name": "The Fornicator",
+      "variant": "",
+      "description": "In the tower by hole 17 (the snake pit): take the walkway.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-020/"
+    },
+    {
+      "id": "card-vice-city-manatees-015",
+      "set": "Vice City Manatees",
+      "card_name": "Anthony Ross (Dusty Pink)",
+      "variant": "",
+      "description": "In the garage, behind the cars.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-015/"
+    },
+    {
+      "id": "card-vice-city-narcos-015",
+      "set": "Vice City Narcos",
+      "card_name": "Nicky McVee",
+      "variant": "",
+      "description": "Inside the house, on the refrigerator.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-015/"
+    },
+    {
+      "id": "card-vice-city-flamingos-020",
+      "set": "Vice City Flamingos",
+      "card_name": "Angel Cienfuegos",
+      "variant": "",
+      "description": "Inside the garage (the house has no interior): on the edge of the white desk, next to a black filing cabinet.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-020/"
+    },
+    {
+      "id": "card-ed-comics-021",
+      "set": "Ed Comics",
+      "card_name": "Capsule",
+      "variant": "",
+      "description": "In the parking lot with a bucket and a shovel.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-021/"
+    },
+    {
+      "id": "card-right-wing-022",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Burning Desire",
+      "variant": "",
+      "description": "Inside the gas station: in the break room at the end of the hallway, through the staff door to the right of the register.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-022/"
+    },
+    {
+      "id": "card-liberty-city-wrath-013",
+      "set": "Liberty City Wrath",
+      "card_name": "Robbie Stine",
+      "variant": "",
+      "description": "Break in through the garage door: it is on the table.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-013/"
+    },
+    {
+      "id": "card-delights-018",
+      "set": "Delights",
+      "card_name": "Daisy",
+      "variant": "",
+      "description": "Kick the dolphin mailbox to get the card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-018/"
+    },
+    {
+      "id": "card-delights-019",
+      "set": "Delights",
+      "card_name": "Lucky",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-019/"
+    },
+    {
+      "id": "card-backyard-wrestling-022",
+      "set": "Backyard Wrestling",
+      "card_name": "L. Heavy",
+      "variant": "",
+      "description": "In the blue portable toilet.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-022/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-016",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Anne Florence",
+      "variant": "",
+      "description": "Inside the lifeguard tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-016/"
+    },
+    {
+      "id": "card-los-santos-corkers-019",
+      "set": "Los Santos Corkers",
+      "card_name": "Samuel Buono",
+      "variant": "",
+      "description": "At the top of the tall radio tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-019/"
+    },
+    {
+      "id": "card-vice-city-narcos-016",
+      "set": "Vice City Narcos",
+      "card_name": "Christoph Schulz",
+      "variant": "",
+      "description": "Inside the staff room, across from the entrance.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-016/"
+    },
+    {
+      "id": "card-los-santos-corkers-020",
+      "set": "Los Santos Corkers",
+      "card_name": "Carlos Larios",
+      "variant": "",
+      "description": "On the wall in the warehouse.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-020/"
+    },
+    {
+      "id": "card-vice-city-manatees-016",
+      "set": "Vice City Manatees",
+      "card_name": "Tusi Taufua",
+      "variant": "Silver",
+      "description": "On corkboard at the entrance to the boatyard",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-016/"
+    },
+    {
+      "id": "card-liberty-city-wrath-014",
+      "set": "Liberty City Wrath",
+      "card_name": "Robbie Stine",
+      "variant": "Silver",
+      "description": "Up the ladder and in an office",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-014/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-022",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Crystal",
+      "variant": "",
+      "description": "In the bathroom next to toilet",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-022/"
+    },
+    {
+      "id": "card-vice-city-flamingos-021",
+      "set": "Vice City Flamingos",
+      "card_name": "Elias Delgado",
+      "variant": "",
+      "description": "On the bench.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-021/"
+    },
+    {
+      "id": "card-vice-city-flamingos-022",
+      "set": "Vice City Flamingos",
+      "card_name": "Jude Flores",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-022/"
+    },
+    {
+      "id": "card-los-santos-panic-014",
+      "set": "Los Santos Panic",
+      "card_name": "Jackson Belton",
+      "variant": "",
+      "description": "On the rooftop.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-014/"
+    },
+    {
+      "id": "card-vice-city-manatees-017",
+      "set": "Vice City Manatees",
+      "card_name": "Jacob Snowman",
+      "variant": "",
+      "description": "At the tower, in a box next to the sniper rifle. Climb the ladders.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-017/"
+    },
+    {
+      "id": "card-vice-city-narcos-017",
+      "set": "Vice City Narcos",
+      "card_name": "Beck R. Heffer",
+      "variant": "Orange",
+      "description": "In the staff area, behind an alarm-secured door, on a notice board.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-017/"
+    },
+    {
+      "id": "card-legends-of-ratface-022",
+      "set": "The Legends of Ratface",
+      "card_name": "The Vermin Vigilante",
+      "variant": "",
+      "description": "In the back garden, on top of the doghouse (a miniature mansion).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-022/"
+    },
+    {
+      "id": "card-vice-city-manatees-018",
+      "set": "Vice City Manatees",
+      "card_name": "Tusi Taufua",
+      "variant": "",
+      "description": "Near the pool table across from the gym.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-018/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-019",
+      "set": "Liberty City Penetrators",
+      "card_name": "Remy Herbert",
+      "variant": "Silver",
+      "description": "On the second floor of the motel, on the dresser in the back room.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-019/"
+    },
+    {
+      "id": "card-los-santos-panic-015",
+      "set": "Los Santos Panic",
+      "card_name": "Jakob Markic",
+      "variant": "Yellow",
+      "description": "At the base of the basketball hoop. Watch out for the Rottweiler!",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-015/"
+    },
+    {
+      "id": "card-right-wing-023",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "President Blunt",
+      "variant": "",
+      "description": "On top of the billboard.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-023/"
+    },
+    {
+      "id": "card-los-santos-panic-016",
+      "set": "Los Santos Panic",
+      "card_name": "Nikkander Orlov",
+      "variant": "Purple",
+      "description": "At the back of the garage, by the workbench.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-016/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-023",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Sapphire",
+      "variant": "Gold",
+      "description": "On top of the tower: stand on a vehicle to reach the broken ladder.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-023/"
+    },
+    {
+      "id": "card-vice-city-manatees-019",
+      "set": "Vice City Manatees",
+      "card_name": "Maleek Rivers",
+      "variant": "",
+      "description": "Move the crates with the pallet jack to get into the garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-019/"
+    },
+    {
+      "id": "card-liberty-city-swingers-018",
+      "set": "Liberty City Swingers",
+      "card_name": "Mario Rugama",
+      "variant": "",
+      "description": "At the gas station, north side.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-018/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-024",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Kalvyn (Underdog)",
+      "variant": "",
+      "description": "Climb the ladder by the garden gnome; the card is on the platform halfway up.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-024/"
+    },
+    {
+      "id": "card-vice-city-flamingos-023",
+      "set": "Vice City Flamingos",
+      "card_name": "Charlie Spears",
+      "variant": "",
+      "description": "In the blue house, on the front of the fridge in the kitchen.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-023/"
+    },
+    {
+      "id": "card-vice-city-flamingos-024",
+      "set": "Vice City Flamingos",
+      "card_name": "Thunder Lee",
+      "variant": "",
+      "description": "On the edge of the bench in a dugout on the baseball field.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-024/"
+    },
+    {
+      "id": "card-vice-city-flamingos-025",
+      "set": "Vice City Flamingos",
+      "card_name": "Angel Cienfuegos",
+      "variant": "Blue",
+      "description": "At the back of the gas station, on top of the microwave in the staff break room.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-025/"
+    },
+    {
+      "id": "card-vice-city-flamingos-026",
+      "set": "Vice City Flamingos",
+      "card_name": "Elias Delgado",
+      "variant": "Pink",
+      "description": "On the ground next to a couch under an awning, on the side of a yellow condo building at the back of the complex.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-026/"
+    },
+    {
+      "id": "card-vice-city-flamingos-027",
+      "set": "Vice City Flamingos",
+      "card_name": "Bill Norton",
+      "variant": "",
+      "description": "On a ledge of the arched opening at the end of the second-floor balcony above the E-Z Kwik.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-027/"
+    },
+    {
+      "id": "card-vice-city-flamingos-028",
+      "set": "Vice City Flamingos",
+      "card_name": "Harold Toye",
+      "variant": "Blue",
+      "description": "On the ground under a folding chair, behind the Open Door Immigration Services building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-028/"
+    },
+    {
+      "id": "card-vice-city-flamingos-029",
+      "set": "Vice City Flamingos",
+      "card_name": "Julian Cruz",
+      "variant": "Silver",
+      "description": "On the top-level left balcony of an apartment at the back of the large building full of stores.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-029/"
+    },
+    {
+      "id": "card-vice-city-flamingos-030",
+      "set": "Vice City Flamingos",
+      "card_name": "Mateo Caballero",
+      "variant": "Gold",
+      "description": "Inside a large bird's nest on top of the Watson Bay water tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-030/"
+    },
+    {
+      "id": "card-delights-020",
+      "set": "Delights",
+      "card_name": "Harley",
+      "variant": "",
+      "description": "On the roof of the funeral home.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-delights-020/"
+    },
+    {
+      "id": "card-vice-city-flamingos-031",
+      "set": "Vice City Flamingos",
+      "card_name": "Ulysses Whitlock",
+      "variant": "Silver",
+      "description": "Under a chair on a ledge at the top of the spiral staircase on the roof of the Penny Haus building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-031/"
+    },
+    {
+      "id": "card-liberty-city-swingers-019",
+      "set": "Liberty City Swingers",
+      "card_name": "Garth Buxton",
+      "variant": "",
+      "description": "In the portable toilet.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-019/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-020",
+      "set": "Liberty City Penetrators",
+      "card_name": "Lev Volkov",
+      "variant": "",
+      "description": "Second floor, next to the TV.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-020/"
+    },
+    {
+      "id": "card-right-wing-024",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "President Quinn",
+      "variant": "",
+      "description": "On top of the billboard by the road.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-024/"
+    },
+    {
+      "id": "card-vice-city-manatees-020",
+      "set": "Vice City Manatees",
+      "card_name": "Reggie Pierce",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-020/"
+    },
+    {
+      "id": "card-vice-city-narcos-018",
+      "set": "Vice City Narcos",
+      "card_name": "Beck R. Heffer (Teal)",
+      "variant": "",
+      "description": "On the edge of a bench up in the train station.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-018/"
+    },
+    {
+      "id": "card-vice-city-narcos-019",
+      "set": "Vice City Narcos",
+      "card_name": "Branko Roncevic",
+      "variant": "Standard",
+      "description": "On top of the railing on the front porch of a red house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-019/"
+    },
+    {
+      "id": "card-vice-city-narcos-020",
+      "set": "Vice City Narcos",
+      "card_name": "Andre Stevenson",
+      "variant": "Standard",
+      "description": "Under the mannequin display in front of Baller World in the outdoor mall.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-020/"
+    },
+    {
+      "id": "card-vice-city-narcos-021",
+      "set": "Vice City Narcos",
+      "card_name": "Dylan Ezequiel Mack Jr.",
+      "variant": "Bronze",
+      "description": "On the base of the large basketball hoop sculpture in the centre of the Sahara Arena.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-021/"
+    },
+    {
+      "id": "card-vice-city-narcos-022",
+      "set": "Vice City Narcos",
+      "card_name": "Dylan Ezequiel Mack Jr.",
+      "variant": "Gold",
+      "description": "Wedged into a book next to an electrical box on the highest roof of the Amphitrite Apartment building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-022/"
+    },
+    {
+      "id": "card-vice-city-narcos-023",
+      "set": "Vice City Narcos",
+      "card_name": "Kyle Lewicki",
+      "variant": "Orange",
+      "description": "On a table in the back corner between the This Grace Boutique and Antheia buildings.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-023/"
+    },
+    {
+      "id": "card-vice-city-narcos-024",
+      "set": "Vice City Narcos",
+      "card_name": "Leroy Rook",
+      "variant": "Bronze",
+      "description": "Inside the safe in the second-floor office.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-024/"
+    },
+    {
+      "id": "card-ed-comics-022",
+      "set": "Ed Comics",
+      "card_name": "Funny Bones",
+      "variant": "Pink",
+      "description": "On the toilet floor in the shop.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-022/"
+    },
+    {
+      "id": "card-vice-city-narcos-028",
+      "set": "Vice City Narcos",
+      "card_name": "Bryson Powers",
+      "variant": "Standard",
+      "description": "In the lifeguard hut (a second spot if the motel is closed to you). Another spot: the Starlet Motel laundry room, on the right washer.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-028/"
+    },
+    {
+      "id": "card-vice-city-narcos-025",
+      "set": "Vice City Narcos",
+      "card_name": "Nicky McVee",
+      "variant": "Bronze",
+      "description": "Under a folding chair on the back roof of The Ortega Rooms hotel.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-025/"
+    },
+    {
+      "id": "card-liberty-city-wrath-015",
+      "set": "Liberty City Wrath",
+      "card_name": "Atonga Alaalatoa",
+      "variant": "Standard",
+      "description": "Top row of the stands, next to the backpack.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-015/"
+    },
+    {
+      "id": "card-vice-city-narcos-026",
+      "set": "Vice City Narcos",
+      "card_name": "Otis Adams",
+      "variant": "Orange",
+      "description": "On the railing of the second-floor balcony of the pink apartment complex.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-026/"
+    },
+    {
+      "id": "card-vice-city-narcos-027",
+      "set": "Vice City Narcos",
+      "card_name": "Otis Adams (Teal)",
+      "variant": "",
+      "description": "On a black chair against the wall of the central terminal inside VCIA.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-027/"
+    },
+    {
+      "id": "card-backyard-wrestling-023",
+      "set": "Backyard Wrestling",
+      "card_name": "L.Heavy",
+      "variant": "Standard",
+      "description": "On a ledge under a crane, near a ladder over the water in north-western Watson Bay.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-023/"
+    },
+    {
+      "id": "card-liberty-city-wrath-016",
+      "set": "Liberty City Wrath",
+      "card_name": "Thien Trinh",
+      "variant": "Gold",
+      "description": "At the top of the tower on the north end of The Bitehouse roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-016/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-017",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Gerry Northgate",
+      "variant": "Standard",
+      "description": "In the teal lifeguard tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-017/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-018",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Ian Harris",
+      "variant": "Silver",
+      "description": "In the orange lifeguard tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-018/"
+    },
+    {
+      "id": "card-liberty-city-wrath-017",
+      "set": "Liberty City Wrath",
+      "card_name": "Bruce Goosen",
+      "variant": "Standard",
+      "description": "Enter the fire station and go through the door behind reception: on a shelf on the right side of the hallway.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-017/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-021",
+      "set": "Liberty City Penetrators",
+      "card_name": "Wenyen Deng",
+      "variant": "Standard",
+      "description": "Not on the roof: it's on the back deck of the Yellow Jack bar, behind the ATM. Walk along the propane tank on the left side of the building. The card is on an electrical box next to some crates.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-021/"
+    },
+    {
+      "id": "card-los-santos-corkers-021",
+      "set": "Los Santos Corkers",
+      "card_name": "Terrence Jackson (Navy Blue)",
+      "variant": "",
+      "description": "At the train station.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-021/"
+    },
+    {
+      "id": "card-liberty-city-swingers-020",
+      "set": "Liberty City Swingers",
+      "card_name": "Duke King (Navy Blue)",
+      "variant": "",
+      "description": "On the roof of Pollo Diablo, on the air-conditioning unit by the chairs.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-020/"
+    },
+    {
+      "id": "card-liberty-city-wrath-018",
+      "set": "Liberty City Wrath",
+      "card_name": "Anthony Poke II",
+      "variant": "Silver",
+      "description": "Inside the orange/red lifeguard hut.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-018/"
+    },
+    {
+      "id": "card-legends-of-ratface-024",
+      "set": "The Legends of Ratface",
+      "card_name": "Death of Swallow",
+      "variant": "Blue",
+      "description": "On the floor in front of the fallen bookshelf.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-024/"
+    },
+    {
+      "id": "card-liberty-city-wrath-019",
+      "set": "Liberty City Wrath",
+      "card_name": "James Bowery",
+      "variant": "Silver",
+      "description": "Up a few flights of stairs, next to the glass door.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-019/"
+    },
+    {
+      "id": "card-legends-of-ratface-025",
+      "set": "The Legends of Ratface",
+      "card_name": "Death of Swallow (Maroon)",
+      "variant": "",
+      "description": "Break into the house: in the main room.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-025/"
+    },
+    {
+      "id": "card-right-wing-025",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "The Educated Woman",
+      "variant": "Blue",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-025/"
+    },
+    {
+      "id": "card-los-santos-corkers-022",
+      "set": "Los Santos Corkers",
+      "card_name": "Samuel Buono (Navy Blue)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-022/"
+    },
+    {
+      "id": "card-los-santos-corkers-023",
+      "set": "Los Santos Corkers",
+      "card_name": "Jonah Clemmons",
+      "variant": "Deep Red",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-023/"
+    },
+    {
+      "id": "card-los-santos-corkers-024",
+      "set": "Los Santos Corkers",
+      "card_name": "Jonah Clemmons",
+      "variant": "Silver",
+      "description": "Upstairs, in the bedroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-024/"
+    },
+    {
+      "id": "card-los-santos-corkers-025",
+      "set": "Los Santos Corkers",
+      "card_name": "Terrence Jackson",
+      "variant": "Silver",
+      "description": "Inside a shipping container by the scrap cars.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-025/"
+    },
+    {
+      "id": "card-los-santos-corkers-026",
+      "set": "Los Santos Corkers",
+      "card_name": "Si-Woo Choo",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-026/"
+    },
+    {
+      "id": "card-los-santos-corkers-027",
+      "set": "Los Santos Corkers",
+      "card_name": "Samuel Buono",
+      "variant": "Deep Red",
+      "description": "On a bench on the top-floor platform.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-027/"
+    },
+    {
+      "id": "card-los-santos-corkers-028",
+      "set": "Los Santos Corkers",
+      "card_name": "Anthony Herndon",
+      "variant": "Silver",
+      "description": "In the back room: the door is alarmed, so expect a quick response. A member reports a watch here too.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-028/"
+    },
+    {
+      "id": "card-los-santos-corkers-029",
+      "set": "Los Santos Corkers",
+      "card_name": "Terrence Jackson",
+      "variant": "Deep Red",
+      "description": "In the back yard, on the north side of the pool next to the lounge chairs.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-029/"
+    },
+    {
+      "id": "card-liberty-city-swingers-021",
+      "set": "Liberty City Swingers",
+      "card_name": "Mario Rugama",
+      "variant": "Deep Red",
+      "description": "Go onto the roof and look for a folding chair. To get up, climb the ladder by the red door at the back of the building. A phone box on the roof holds a second (random) card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-021/"
+    },
+    {
+      "id": "card-liberty-city-swingers-022",
+      "set": "Liberty City Swingers",
+      "card_name": "Christian Freeman",
+      "variant": "Deep Red",
+      "description": "On the very top floor of the metro, south-east seat.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-022/"
+    },
+    {
+      "id": "card-liberty-city-swingers-023",
+      "set": "Liberty City Swingers",
+      "card_name": "Juan Carlos Garcia",
+      "variant": "Standard",
+      "description": "Beside the bench at the bus stop, on the left side of the street.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-023/"
+    },
+    {
+      "id": "card-los-santos-corkers-030",
+      "set": "Los Santos Corkers",
+      "card_name": "Carlos Larios",
+      "variant": "Bronze",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-030/"
+    },
+    {
+      "id": "card-los-santos-corkers-031",
+      "set": "Los Santos Corkers",
+      "card_name": "Jonah Clemmons (Navy Blue)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-031/"
+    },
+    {
+      "id": "card-los-santos-corkers-032",
+      "set": "Los Santos Corkers",
+      "card_name": "Miguel Ayala",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-032/"
+    },
+    {
+      "id": "card-liberty-city-swingers-024",
+      "set": "Liberty City Swingers",
+      "card_name": "Christian Freeman (Navy Blue)",
+      "variant": "",
+      "description": "In the alley behind the long apartment building, on a ledge next to a baseball, against the fence.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-024/"
+    },
+    {
+      "id": "card-los-santos-panic-017",
+      "set": "Los Santos Panic",
+      "card_name": "Jakob Markic",
+      "variant": "Silver",
+      "description": "Facing the apartment building, take the passage straight ahead: the card is on top of the washing machine.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-017/"
+    },
+    {
+      "id": "card-los-santos-panic-018",
+      "set": "Los Santos Panic",
+      "card_name": "Nikkander Orlov",
+      "variant": "Yellow",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-018/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-022",
+      "set": "Liberty City Penetrators",
+      "card_name": "D'Angelou Miles",
+      "variant": "Standard",
+      "description": "On a chair on the third-floor balcony, back yard side.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-022/"
+    },
+    {
+      "id": "card-liberty-city-swingers-025",
+      "set": "Liberty City Swingers",
+      "card_name": "Lalo Velasco",
+      "variant": "Silver",
+      "description": "Enter from the back alley through the black door, go up one flight and to the back of the open-air area. On the corner of a half wall in the outdoor hallway between rooms on the second floor of the Atlantis Hotel (Shore Dr, Ocean Beach); enter from the back of the building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-025/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-023",
+      "set": "Liberty City Penetrators",
+      "card_name": "Lamont Berry",
+      "variant": "Standard",
+      "description": "Inside the house, on the front of the fridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-023/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-024",
+      "set": "Liberty City Penetrators",
+      "card_name": "Rion Yapa (Bright Orange)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-024/"
+    },
+    {
+      "id": "card-los-santos-panic-020",
+      "set": "Los Santos Panic",
+      "card_name": "Carl Camp",
+      "variant": "Standard",
+      "description": "On the bleachers outside the basketball courts, next to a backpack and a water bottle.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-020/"
+    },
+    {
+      "id": "card-los-santos-panic-021",
+      "set": "Los Santos Panic",
+      "card_name": "Damarion Carter",
+      "variant": "Purple",
+      "description": "On the second-floor balcony: to the right from the stairs, to the left if you take the elevator. Two members report it is on the first floor, not the second.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-021/"
+    },
+    {
+      "id": "card-los-santos-pounders-015",
+      "set": "Los Santos Pounders",
+      "card_name": "Dravy Mease",
+      "variant": "Silver",
+      "description": "On the balcony behind the elevator: 2nd floor according to the elevator (first floor in British English).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-015/"
+    },
+    {
+      "id": "card-los-santos-pounders-016",
+      "set": "Los Santos Pounders",
+      "card_name": "Randolph Topolski",
+      "variant": "Gold",
+      "description": "On the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-016/"
+    },
+    {
+      "id": "card-los-santos-pounders-017",
+      "set": "Los Santos Pounders",
+      "card_name": "Zander Paton",
+      "variant": "Standard",
+      "description": "On the opposite side of the structure, near the steps.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-017/"
+    },
+    {
+      "id": "card-liberty-city-swingers-026",
+      "set": "Liberty City Swingers",
+      "card_name": "Duke King",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-026/"
+    },
+    {
+      "id": "card-liberty-city-swingers-027",
+      "set": "Liberty City Swingers",
+      "card_name": "Mario Rugama (Navy Blue)",
+      "variant": "",
+      "description": "In the garage. If the side entrance on the left of the building is blocked, ram the items out of the way with a truck. The luggage in front of the garage door can be kicked away.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-swingers-027/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-025",
+      "set": "Liberty City Penetrators",
+      "card_name": "Demario Richardson",
+      "variant": "Bronze",
+      "description": "In the storage unit all the way to the right.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-025/"
+    },
+    {
+      "id": "card-los-santos-panic-022",
+      "set": "Los Santos Panic",
+      "card_name": "Chibuike Bello",
+      "variant": "Silver",
+      "description": "On the roof of the pawn shop: take the ladder on the north side; the card is beside the ladder.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-022/"
+    },
+    {
+      "id": "card-los-santos-panic-023",
+      "set": "Los Santos Panic",
+      "card_name": "Damarion Carter",
+      "variant": "Silver",
+      "description": "On the very top floor: take the front stairs all the way up to a hangout area with a desk. A member says: run along the balcony to a gate, go through it, and the card is on a set of drawers.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-023/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-026",
+      "set": "Liberty City Penetrators",
+      "card_name": "Demario Richardson",
+      "variant": "Silver",
+      "description": "On the highest roof: climb the ladder in the narrow alley around the building.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-026/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-027",
+      "set": "Liberty City Penetrators",
+      "card_name": "Alexander Avain (Bright Orange)",
+      "variant": "",
+      "description": "First floor of the apartment complex (the building has only a ground floor and a first floor), below the couch outside room 16.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-027/"
+    },
+    {
+      "id": "card-vice-city-manatees-021",
+      "set": "Vice City Manatees",
+      "card_name": "John Morgan",
+      "variant": "Green",
+      "description": "Inside the locked garage, behind the gold SUV, on the framed jersey.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-021/"
+    },
+    {
+      "id": "card-los-santos-panic-024",
+      "set": "Los Santos Panic",
+      "card_name": "Terrance Ericks",
+      "variant": "Gold",
+      "description": "On the roof: climb the AC unit next to the stairwell in the corner of the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-024/"
+    },
+    {
+      "id": "card-vice-city-manatees-022",
+      "set": "Vice City Manatees",
+      "card_name": "Maleek Rivers",
+      "variant": "Silver",
+      "description": "On top of the tower behind the restaurant.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-022/"
+    },
+    {
+      "id": "card-los-santos-pounders-018",
+      "set": "Los Santos Pounders",
+      "card_name": "Randolph Topolski",
+      "variant": "Bronze",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-018/"
+    },
+    {
+      "id": "card-los-santos-pounders-019",
+      "set": "Los Santos Pounders",
+      "card_name": "Sione Apa",
+      "variant": "Deep Red",
+      "description": "In the gym locker room, on a bench next to the lockers.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-019/"
+    },
+    {
+      "id": "card-los-santos-panic-025",
+      "set": "Los Santos Panic",
+      "card_name": "Jakob Markic",
+      "variant": "Purple",
+      "description": "At the train station, one floor above the street, on a bench.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-025/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-028",
+      "set": "Liberty City Penetrators",
+      "card_name": "Asher Rodriguez",
+      "variant": "Standard",
+      "description": "Reached through the parking garage, not inside the Fleeca bank building. Enter the Vice Seven Condominiums on the south-west corner and take the elevator to the bar floor. From there, go down the stairs to 1F: the card is by the stairs exit, near a charging station.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-028/"
+    },
+    {
+      "id": "card-liberty-city-penetrators-029",
+      "set": "Liberty City Penetrators",
+      "card_name": "Rion Yapa (Navy Blue)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-penetrators-029/"
+    },
+    {
+      "id": "card-vice-city-manatees-023",
+      "set": "Vice City Manatees",
+      "card_name": "Dominic Brizzolato",
+      "variant": "Silver",
+      "description": "Inside the small construction office, on a desk surrounded by sports merch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-023/"
+    },
+    {
+      "id": "card-los-santos-panic-026",
+      "set": "Los Santos Panic",
+      "card_name": "Damarion Carter",
+      "variant": "Yellow",
+      "description": "On the billboard behind the gas station.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-panic-026/"
+    },
+    {
+      "id": "card-vice-city-manatees-024",
+      "set": "Vice City Manatees",
+      "card_name": "Junior Taufua",
+      "variant": "Green",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-024/"
+    },
+    {
+      "id": "card-vice-city-manatees-025",
+      "set": "Vice City Manatees",
+      "card_name": "Manniken Stills",
+      "variant": "Standard",
+      "description": "Inside the bathroom of the house with the open door.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-025/"
+    },
+    {
+      "id": "card-los-santos-pounders-020",
+      "set": "Los Santos Pounders",
+      "card_name": "Rider Butler",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-020/"
+    },
+    {
+      "id": "card-vice-city-manatees-026",
+      "set": "Vice City Manatees",
+      "card_name": "Jacob Schneeman",
+      "variant": "Standard",
+      "description": "On the wall beside the right elevator door on level 6.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-026/"
+    },
+    {
+      "id": "card-los-santos-pounders-021",
+      "set": "Los Santos Pounders",
+      "card_name": "Benjamin Quintana",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-021/"
+    },
+    {
+      "id": "card-liberty-city-wrath-020",
+      "set": "Liberty City Wrath",
+      "card_name": "B'ryan Barnett",
+      "variant": "Gold",
+      "description": "On top of the Alpha Sports sign.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-020/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-019",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Badge",
+      "variant": "Bronze",
+      "description": "Climb onto the table outside Fin & Farm, use the awning to reach the roof, cross it and use the air ducts to climb over the fence onto the football pitch. Follow the walkway to the second pitch: the card is on a bench beside a backpack.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-019/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-020",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Oskar Wolff (Dusty Pink)",
+      "variant": "",
+      "description": "Inside the boathouse, upstairs in the office, on the noticeboard.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-020/"
+    },
+    {
+      "id": "card-los-santos-pounders-022",
+      "set": "Los Santos Pounders",
+      "card_name": "Rider Butler",
+      "variant": "Gold",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-022/"
+    },
+    {
+      "id": "card-liberty-city-wrath-021",
+      "set": "Liberty City Wrath",
+      "card_name": "James Bowery",
+      "variant": "Deep Red",
+      "description": "On the bench.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-021/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-021",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Leon Correo",
+      "variant": "Silver",
+      "description": "On the cork board next to the bench.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-021/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-028",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Diego",
+      "variant": "Standard",
+      "description": "On the first floor, on the floor to the left as soon as you enter (or down the steps if you enter from the second floor).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-028/"
+    },
+    {
+      "id": "card-vice-city-manatees-028",
+      "set": "Vice City Manatees",
+      "card_name": "Dominic Brizzolato",
+      "variant": "Gold",
+      "description": "Stuck on the wall below a decorative turtle, inside the shark's jaws in the large dome.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-028/"
+    },
+    {
+      "id": "card-vice-city-manatees-029",
+      "set": "Vice City Manatees",
+      "card_name": "John Morgan",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-029/"
+    },
+    {
+      "id": "card-los-santos-pounders-023",
+      "set": "Los Santos Pounders",
+      "card_name": "Sione Apa",
+      "variant": "Yellow",
+      "description": "Found on the right side of the building. Near the barrels.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-023/"
+    },
+    {
+      "id": "card-liberty-city-wrath-022",
+      "set": "Liberty City Wrath",
+      "card_name": "B'ryan Barnett",
+      "variant": "Bronze",
+      "description": "On the rooftop: take the ladder on the side.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-022/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-022",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Emma Croydon",
+      "variant": "Gold",
+      "description": "On the roof of the building. Break in through a door, take the elevator to the 6th floor, then climb to the roof (there may be a guard). It is under a big satellite dish, next to a big ball. A member reports entering through the west door; the card was beside a chair near the north-facing door.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-022/"
+    },
+    {
+      "id": "card-los-santos-pounders-024",
+      "set": "Los Santos Pounders",
+      "card_name": "Maximus Goldbart",
+      "variant": "Deep Red",
+      "description": "On a chess table in front of the parking garage.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-024/"
+    },
+    {
+      "id": "card-los-santos-pounders-025",
+      "set": "Los Santos Pounders",
+      "card_name": "Tyson Brooks",
+      "variant": "Standard",
+      "description": "In the garage, which also has a usable gym.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-025/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-023",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Badge",
+      "variant": "Gold",
+      "description": "The cabin door only opens after a puzzle: take an in-game picture of the email at BURG facility 1, then of the email with the symbols on the PC in the back room of Popper's convenience store. Then the Evergreen cabin door opens: the card is on the shelf on the first floor. A member reports you first need to go to the Poppers convenience store and photograph the email from Marcus Fielding.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-023/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-024",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Renata Vasquez",
+      "variant": "Silver",
+      "description": "On the grave with the soccer ball.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-024/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-029",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Angel",
+      "variant": "Silver",
+      "description": "Use a car to get inside; climb the AC unit or boxes inside to get back out. You can also just jump the wall.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-029/"
+    },
+    {
+      "id": "card-los-santos-pounders-026",
+      "set": "Los Santos Pounders",
+      "card_name": "Rider Butler",
+      "variant": "Bronze",
+      "description": "In the living room, on the shelf beside the window.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-pounders-026/"
+    },
+    {
+      "id": "card-liberty-city-wrath-023",
+      "set": "Liberty City Wrath",
+      "card_name": "Anthony Poke II (Navy Blue)",
+      "variant": "",
+      "description": "On the stairs next to the driveway.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-023/"
+    },
+    {
+      "id": "card-liberty-city-wrath-024",
+      "set": "Liberty City Wrath",
+      "card_name": "James Bowery (Navy Blue)",
+      "variant": "",
+      "description": "On the hot tub in the garden.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-024/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-025",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Anne Florence (Dusty Pink)",
+      "variant": "",
+      "description": "On the ground floor in front of the boats, on the blue jet ski stand below the stairs.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-025/"
+    },
+    {
+      "id": "card-liberty-city-wrath-025",
+      "set": "Liberty City Wrath",
+      "card_name": "Christian Yee",
+      "variant": "Silver",
+      "description": "At the top of the bleachers.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-025/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-026",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Ellie Burke (Dusty Pink)",
+      "variant": "",
+      "description": "On the steps of the rear porch.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-026/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-030",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Boris",
+      "variant": "Silver",
+      "description": "Purple drank is also at the top of the stairs.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-030/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-027",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Oskar Wolff",
+      "variant": "Silver",
+      "description": "On the steps of a ground-floor apartment, next to a portable speaker, in a garden with a kids' soccer net and ball.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-027/"
+    },
+    {
+      "id": "card-liberty-city-wrath-026",
+      "set": "Liberty City Wrath",
+      "card_name": "B'ryan Barnett",
+      "variant": "Silver",
+      "description": "On the counter of Perry’s food trailer.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-026/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-028",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Badge (Dusty Pink)",
+      "variant": "",
+      "description": "Inside the child's bedroom, at the back left of the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-028/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-029",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Oskar Wolff (Teal)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-029/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-031",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Boris",
+      "variant": "Gold",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-031/"
+    },
+    {
+      "id": "card-liberty-city-wrath-027",
+      "set": "Liberty City Wrath",
+      "card_name": "Christian Yee (Navy Blue)",
+      "variant": "",
+      "description": "In the alley between the buildings: go up the stairs, the card is under the second staircase.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-027/"
+    },
+    {
+      "id": "card-liberty-city-wrath-028",
+      "set": "Liberty City Wrath",
+      "card_name": "Tayson Briggs",
+      "variant": "Standard",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-028/"
+    },
+    {
+      "id": "card-vice-city-club-de-futbol-030",
+      "set": "Vice City Club de Fútbol",
+      "card_name": "Renata Vasquez (Teal)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-club-de-futbol-030/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-032",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Beverly",
+      "variant": "Silver",
+      "description": "Break into the abandoned garage: the card is on the shelf between two boxes. At night an armed man may be in the garage watching TV.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-032/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-033",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Boris",
+      "variant": "Bronze",
+      "description": "Inside the back room of the gas station, on a dirty mattress (not on the roof).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-033/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-034",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Angel",
+      "variant": "Gold",
+      "description": "Park a vehicle by one of the covered walkways between the garages and the house, climb up: it's on the roof of the house.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-034/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-035",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Kalisha",
+      "variant": "Silver",
+      "description": "At the end of the jetty, on the left, next to the chair.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-035/"
+    },
+    {
+      "id": "card-right-wing-026",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "They",
+      "variant": "White",
+      "description": "First-floor apartment 006, on the fridge.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-026/"
+    },
+    {
+      "id": "card-ed-comics-023",
+      "set": "Ed Comics",
+      "card_name": "Diagnosis",
+      "variant": "Pink",
+      "description": "On top of a billboard sign: there is a ladder.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-023/"
+    },
+    {
+      "id": "card-right-wing-027",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Flamer",
+      "variant": "Blue",
+      "description": "On a viewing dock on the north side of Catalan Key: on the railing at the end of the pier.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-027/"
+    },
+    {
+      "id": "card-ed-comics-024",
+      "set": "Ed Comics",
+      "card_name": "Diagnosis",
+      "variant": "Orange",
+      "description": "On the roof, in a nest. Use a helicopter, or climb the three barrels to get onto the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-024/"
+    },
+    {
+      "id": "card-ed-comics-025",
+      "set": "Ed Comics",
+      "card_name": "Side Effect",
+      "variant": "Pink",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-025/"
+    },
+    {
+      "id": "card-legends-of-ratface-026",
+      "set": "The Legends of Ratface",
+      "card_name": "Diddler",
+      "variant": "Purple",
+      "description": "On top of the billboard: climb the ladder.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-026/"
+    },
+    {
+      "id": "card-right-wing-028",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing's Truck",
+      "variant": "Red",
+      "description": "At the top of the tower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-028/"
+    },
+    {
+      "id": "card-ed-comics-026",
+      "set": "Ed Comics",
+      "card_name": "Funny Bones (Light Blue)",
+      "variant": "",
+      "description": "Inside the run-down caravan, in a drawer next to the cooker.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-026/"
+    },
+    {
+      "id": "card-ed-comics-027",
+      "set": "Ed Comics",
+      "card_name": "Ratface",
+      "variant": "Gold",
+      "description": "On top of the tall red radio tower on the rooftop parking.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-027/"
+    },
+    {
+      "id": "card-right-wing-029",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Great Uncle Sam",
+      "variant": "Red",
+      "description": "Break into the back room of the gas station: the card is on the bathroom floor.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-029/"
+    },
+    {
+      "id": "card-right-wing-030",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "President Blunt",
+      "variant": "White",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-030/"
+    },
+    {
+      "id": "card-right-wing-031",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing's Truck",
+      "variant": "White",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-031/"
+    },
+    {
+      "id": "card-ed-comics-028",
+      "set": "Ed Comics",
+      "card_name": "MR.I",
+      "variant": "Orange",
+      "description": "Enter from the north side of the building into the homeless area, then climb the ladder: it is on the south side of the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-028/"
+    },
+    {
+      "id": "card-ed-comics-029",
+      "set": "Ed Comics",
+      "card_name": "Rightwing",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-029/"
+    },
+    {
+      "id": "card-legends-of-ratface-027",
+      "set": "The Legends of Ratface",
+      "card_name": "Diddler (Maroon)",
+      "variant": "",
+      "description": "On top of the watchtower.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-027/"
+    },
+    {
+      "id": "card-legends-of-ratface-028",
+      "set": "The Legends of Ratface",
+      "card_name": "Illuminaughty (Maroon)",
+      "variant": "",
+      "description": "On the roof, not on the sidewalk: use the ladder round the side of Dr Froogal to get up, then drop down to the lower part of the roof. The card is by the gnome, under the painted \"What is... Out There?\" wall.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-028/"
+    },
+    {
+      "id": "card-legends-of-ratface-029",
+      "set": "The Legends of Ratface",
+      "card_name": "Swallow",
+      "variant": "Blue",
+      "description": "First floor, on the picnic tables outside.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-029/"
+    },
+    {
+      "id": "card-legends-of-ratface-030",
+      "set": "The Legends of Ratface",
+      "card_name": "Todd (Maroon)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-030/"
+    },
+    {
+      "id": "card-right-wing-032",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "They",
+      "variant": "Blue",
+      "description": "On the fridge in the break room.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-032/"
+    },
+    {
+      "id": "card-legends-of-ratface-031",
+      "set": "The Legends of Ratface",
+      "card_name": "Captain Krueks",
+      "variant": "Purple",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-031/"
+    },
+    {
+      "id": "card-right-wing-033",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing's Truck",
+      "variant": "Blue",
+      "description": "Under the bleachers at the start, on a metal shelf.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-033/"
+    },
+    {
+      "id": "card-ed-comics-030",
+      "set": "Ed Comics",
+      "card_name": "MR.I (Light Blue)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-030/"
+    },
+    {
+      "id": "card-right-wing-034",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "They",
+      "variant": "Red",
+      "description": "Climb the ladder onto the billboard walkway.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-034/"
+    },
+    {
+      "id": "card-ed-comics-031",
+      "set": "Ed Comics",
+      "card_name": "Femi-Nemesis",
+      "variant": "Silver",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-031/"
+    },
+    {
+      "id": "card-ed-comics-032",
+      "set": "Ed Comics",
+      "card_name": "Rightwing",
+      "variant": "Gold",
+      "description": "Ground floor, second door from the right.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-032/"
+    },
+    {
+      "id": "card-legends-of-ratface-032",
+      "set": "The Legends of Ratface",
+      "card_name": "iFred",
+      "variant": "Purple",
+      "description": "Inside the caravan, on a shelf in the bedroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-032/"
+    },
+    {
+      "id": "card-ed-comics-033",
+      "set": "Ed Comics",
+      "card_name": "Vaccerine",
+      "variant": "Orange",
+      "description": "Take the ladder to the roof: the card is on the edge of the roof directly across.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-ed-comics-033/"
+    },
+    {
+      "id": "card-legends-of-ratface-033",
+      "set": "The Legends of Ratface",
+      "card_name": "Ratface",
+      "variant": "Purple",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-033/"
+    },
+    {
+      "id": "card-legends-of-ratface-034",
+      "set": "The Legends of Ratface",
+      "card_name": "Diddler",
+      "variant": "Blue",
+      "description": "Under the stadium stairs: enter from the west side of the building, it is on the right.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-034/"
+    },
+    {
+      "id": "card-legends-of-ratface-035",
+      "set": "The Legends of Ratface",
+      "card_name": "Disastrous Duo",
+      "variant": "Purple",
+      "description": "On the wooden railing of the cabin closest to the river and the dock.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-035/"
+    },
+    {
+      "id": "card-legends-of-ratface-036",
+      "set": "The Legends of Ratface",
+      "card_name": "Swallow (Maroon)",
+      "variant": "",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-036/"
+    },
+    {
+      "id": "card-legends-of-ratface-037",
+      "set": "The Legends of Ratface",
+      "card_name": "iFred",
+      "variant": "Blue",
+      "description": "On the roof.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-037/"
+    },
+    {
+      "id": "card-legends-of-ratface-038",
+      "set": "The Legends of Ratface",
+      "card_name": "Silver Age Betrayal",
+      "variant": "Blue",
+      "description": "",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-038/"
+    },
+    {
+      "id": "card-legends-of-ratface-039",
+      "set": "The Legends of Ratface",
+      "card_name": "Wokester (Maroon)",
+      "variant": "",
+      "description": "Go through the garage bay, take the left door, past the office on the right: it is in the main hallway on the ground floor, across from the bathroom.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-legends-of-ratface-039/"
+    },
+    {
+      "id": "card-vice-city-flamingos-032",
+      "set": "Vice City Flamingos",
+      "card_name": "Julian Hall",
+      "variant": "Standard",
+      "description": "In the garage. Second spot for this card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-032/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-036",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Chastity",
+      "variant": "Standard",
+      "description": "Inside the warehouse: follow the robotic voice saying Daddy, and the card is next to the computer. Second spot for this card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-036/"
+    },
+    {
+      "id": "card-los-santos-corkers-033",
+      "set": "Los Santos Corkers",
+      "card_name": "Victor Maravilla",
+      "variant": "Standard",
+      "description": "Starlet Motel: on the fridge in the shared kitchen. Second spot for this card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-los-santos-corkers-033/"
+    },
+    {
+      "id": "card-vice-city-narcos-029",
+      "set": "Vice City Narcos",
+      "card_name": "Bryson Powers",
+      "variant": "Standard",
+      "description": "Starlet Motel. Second spot for this card.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-029/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-037",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Crystal",
+      "variant": "Standard",
+      "description": "In the Newlyweds' House. Members report the house only opens after visiting it several times (the first time you hear them in the bedroom).",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-037/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-038",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Crystal",
+      "variant": "",
+      "description": "found in yellow box on roof. I parachuted from building across street which had a parachute at the very top. above the bar",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-038/"
+    },
+    {
+      "id": "card-vice-city-narcos-030",
+      "set": "Vice City Narcos",
+      "card_name": "Unknown card",
+      "variant": "",
+      "description": "if you break in the yellow shipping container here, you’re find a collectible card, some cash",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-narcos-030/"
+    },
+    {
+      "id": "card-vice-city-flamingos-033",
+      "set": "Vice City Flamingos",
+      "card_name": "Charlie Spears",
+      "variant": "",
+      "description": "Inside Scoops Container.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-flamingos-033/"
+    },
+    {
+      "id": "card-liberty-city-wrath-029",
+      "set": "Liberty City Wrath",
+      "card_name": "ATONGA ALAALATOA",
+      "variant": "",
+      "description": "on the top of the building",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-liberty-city-wrath-029/"
+    },
+    {
+      "id": "card-right-wing-035",
+      "set": "Right Wing: America’s Hero",
+      "card_name": "Right Wing",
+      "variant": "Red",
+      "description": "On the ground floor of the apartment building, next to the door to the pool.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-right-wing-035/"
+    },
+    {
+      "id": "card-backyard-wrestling-025",
+      "set": "Backyard Wrestling",
+      "card_name": "Danny McLean",
+      "variant": "Standard",
+      "description": "In a Scoop cargo container",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-backyard-wrestling-025/"
+    },
+    {
+      "id": "card-vice-city-manatees-030",
+      "set": "Vice City Manatees",
+      "card_name": "Jacob Schneeman",
+      "variant": "Standard",
+      "description": "In the same room as the Nine1Nine card. The back door of the building is open.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-vice-city-manatees-030/"
+    },
+    {
+      "id": "card-americas-next-top-hooker-039",
+      "set": "America’s Next Top Hooker",
+      "card_name": "Kalvyn",
+      "variant": "",
+      "description": "Inside a shipping container, next to a yellow loot box.",
+      "source_url": "https://gta6.fbritoferreira.com/l/card-americas-next-top-hooker-039/"
+    }
+  ]
+}

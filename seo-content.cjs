@@ -55,9 +55,9 @@ function expandSEO(pages, snapshot, previousRoutes={}){
  ];
  for(const page of dirs){const idx=pages.findIndex(p=>p.path===page.path);if(idx>=0)pages[idx]=page;else pages.push(page)}
  for(const g of games){
-  const path='games/'+g.slug+'/', isStory=['gta-6','assassins-creed-odyssey'].includes(g.slug), gameTips=guides.filter(p=>p.game_slug===g.slug),gameNews=news.filter(p=>p.game_slug===g.slug);
+  const path='games/'+g.slug+'/', isStory=['gta-6','assassins-creed-odyssey'].includes(g.slug), guideOnly=['gta-online','minecraft','roblox','monopoly-go','gta-6','assassins-creed-odyssey'].includes(g.slug), gameTips=guides.filter(p=>p.game_slug===g.slug),gameNews=news.filter(p=>p.game_slug===g.slug);
   const append='<h2>Hints &amp; Tips</h2>'+(gameTips.length?list(gameTips):'<p>No published guides in this snapshot yet.</p>')+'<h2>Gaming news and updates</h2>'+(gameNews.length?list(gameNews):'<p>No published news in this snapshot yet.</p>')+
-   '<h2>Live game intelligence</h2><p><a href="/?game='+g.slug+'#hints">Latest hints and tips</a> · <a href="/?game='+g.slug+'#news">Latest news</a>'+(!isStory?' · <a href="/?game='+g.slug+'#meta">Featured picks and META</a> · <a href="/?game='+g.slug+'#codes">Redeem codes</a>':'')+'</p>';
+   '<h2>Live game intelligence</h2><p><a href="/?game='+g.slug+'#hints">Latest hints and tips</a> · <a href="/?game='+g.slug+'#news">Latest news</a>'+(!guideOnly?' · <a href="/?game='+g.slug+'#meta">Featured picks and META</a>':'')+(!isStory?' · <a href="/?game='+g.slug+'#codes">Redeem codes</a>':'')+'</p>';
   const old=pages.find(p=>p.path===path);
   if(old){old.body+=append;old.crumbs=[['Home',''],['Hints & Tips','guides/'],[g.name,path]]}
   else pages.push({path,title:g.name+' news, guides and gaming intelligence',description:'Explore '+g.name+' gameplay guides, news, updates, featured picks and current Glitch Quarry intelligence.',body:'<p>'+escape(g.tagline||g.name)+'</p>'+append,crumbs:[['Home',''],['Hints & Tips','guides/'],[g.name,path]]});

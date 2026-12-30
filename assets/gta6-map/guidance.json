@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "safe-001",
+      "sources": [
+        {
+          "label": "Beebom – Carter boathouse",
+          "url": "https://beebom.com/gta-6-carter-mining-boathouse-safe-code/"
+        },
+        {
+          "label": "Mobalytics – Carter boathouse",
+          "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-carter-mining-boathouse-robbery"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "exact_location": "Safe inside the Carter Mining Boathouse main room, past the brick partition.",
+      "access_route": "Enter via southeast doorway and turn left. Look for the nearby combination note.",
+      "prerequisites": "Codes vary between playthroughs; check the actual clue."
+    },
+    {
+      "id": "safe-038",
+      "sources": [
+        {
+          "label": "GTA After Dark – Office safe",
+          "url": "https://gtaafterdark.com/guides/safe-038/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "exact_location": "Office floor safe on the staff side of reception.",
+      "access_route": "Enter the main office and use the in-game break-open interaction; the nearby notepad is for the separate warehouse safe."
+    },
+    {
+      "id": "safe-039",
+      "sources": [
+        {
+          "label": "GTA After Dark – Dock warehouse",
+          "url": "https://gtaafterdark.com/guides/safe-039/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "exact_location": "At the rear of the dock warehouse beside the yellow tackle sign.",
+      "access_route": "Walk south from the main office to the larger building beside the dock.",
+      "prerequisites": "Read the office notepad for 6769."
+    },
+    {
+      "id": "safe-048",
+      "sources": [
+        {
+          "label": "GTA After Dark – Gun Nut House",
+          "url": "https://gtaafterdark.com/guides/safe-048/"
+        },
+        {
+          "label": "GTA BOOM – Gun Nut SMS-01",
+          "url": "https://www.gtaboom.com/gta-6-gun-nut-sms01-sniper-location-3284"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "exact_location": "Safe on the bedroom floor, between slatted closet doors and a dresser. Separate Gun Nut SMS-01 pickup is in a case on the kitchen counter.",
+      "access_route": "Look for the raised beach house on Surfside Dr.",
+      "vertical_route": "Use the exterior staircase.",
+      "prerequisites": "The special in-game rifle may depend on the resident being home; look for the car in the driveway."
+    },
+    {
+      "id": "safe-070",
+      "sources": [
+        {
+          "label": "VGC – Giant Crab walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "exact_location": "Main compound building's safe.",
+      "access_route": "Find the rear shed clipboard for successful specimen 0036, then double it.",
+      "prerequisites": "Use 0072 once the computer puzzle is complete."
+    },
+    {
+      "id": "hidden-package-128",
+      "sources": [
+        {
+          "label": "VGC – Giant Crab walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "exact_location": "Abandoned research lab in Gullet Marsh; special Crabshack VF5 SMG is in the dock shelter, not the main lab.",
+      "access_route": "Restore power at central building's rear. Enter CLEAVES on computer; safe 0072 reveals the dock door code.",
+      "vertical_route": "Follow the dock and enter 0212 at the shelter.",
+      "prerequisites": "Complete the encounter and main safe clue first."
+    },
+    {
+      "id": "hunting-018",
+      "sources": [
+        {
+          "label": "VGC – Giant Crab walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "exact_location": "Small island in Wetman Bay immediately south of Fishing Shacks, southwest of the research compound.",
+      "access_route": "Return here after finishing the main lab and dock puzzles.",
+      "prerequisites": "Separate optional Karkinos hunt, not a repeat of the lab encounter."
+    },
+    {
+      "id": "easter-egg-193",
+      "verified_on": "2026-12-30",
+      "exact_location": "Beside the railing on the radio tower’s highest deck.",
+      "access_route": "Find the tower west of the Muspachee River.",
+      "sources": [
+        {
+          "label": "Magic Game World – Prosthetic legs",
+          "url": "https://www.magicgameworld.com/gta-6-where-to-find-both-prosthetic-legs-in-hamlet-and-the-grassrivers/"
+        },
+        {
+          "label": "GTA Jim – specific map pin",
+          "url": "https://gtajim.com/locations/place/easter-egg-193/"
+        }
+      ],
+      "vertical_route": "Climb to the very top; check for a parachute before descending."
+    },
+    {
+      "id": "standout-vehicle-107",
+      "verified_on": "2026-12-30",
+      "exact_location": "Locked downstairs garage of the raised party house, northeast Key Lento.",
+      "access_route": "Backyard keypad: 092319, from the dated car picture beside the kitchen fridge.",
+      "sources": [
+        {
+          "label": "GTA BOOM – Spiderweb Coquette",
+          "url": "https://www.gtaboom.com/gta-6-spiderweb-coquette-location-9c11"
+        }
+      ],
+      "vertical_route": "Left-side stairs lead to the kitchen; return downstairs for the garage.",
+      "prerequisites": "Standard-tracker car registration needs Chapter 3 access to Pay ’n’ Spray."
+    },
+    {
+      "id": "hunting-042",
+      "verified_on": "2026-12-30",
+      "exact_location": "Southeast grassland of the largest Frampton Island, northeast of Lummox County.",
+      "access_route": "Use the in-game focus trail on the island. Bring a vehicle suitable for the water crossing if returning the animal to Bret.",
+      "sources": [
+        {
+          "label": "VGC – Gang Panther walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/"
+        }
+      ],
+      "prerequisites": "Separate optional animal, not one of the standard Snapmatic hunts."
+    },
+    {
+      "id": "card-los-santos-pounders-007",
+      "exact_location": "On the toilet in the Key Lento party house bathroom.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Pounders",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+        },
+        {
+          "label": "GTA BOOM – Key Lento party house",
+          "url": "https://www.gtaboom.com/gta-6-spiderweb-coquette-location-9c11"
+        },
+        {
+          "label": "GTA6Ops – Collectible cards",
+          "url": "https://gta6ops.com/collectibles/cards/"
+        }
+      ],
+      "access_route": "Enter raised house at northeast tip of Key Lento.",
+      "vertical_route": "Take exterior staircase."
+    },
+    {
+      "id": "card-los-santos-pounders-025",
+      "exact_location": "Garage counter at Waning Sands; the garage also contains gym equipment.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Pounders",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-pounders-013",
+      "exact_location": "At the TV console outside the Southwind shed, ground level.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Pounders",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-pounders-024",
+      "exact_location": "Chess table outside the Salton parking garage.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Pounders",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-pounders-019",
+      "exact_location": "On the locker-room bench in the Vice Seven Condominiums gym, Tequesta.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Pounders",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-pounders-008",
+      "exact_location": "Desk in the rear room of apartment 23, Rockridge.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Pounders",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+        }
+      ],
+      "access_route": "Enter apartment on highest storey."
+    },
+    {
+      "id": "card-los-santos-pounders-005",
+      "exact_location": "Upper room of the Apple Orchard barn, Manifest Canyon.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Pounders",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+        }
+      ],
+      "access_route": "Use tractor at the rear as a climbing platform."
+    },
+    {
+      "id": "collectible-card-023",
+      "exact_location": "Delights bathroom in Port Gellhorn, on counter beside basins.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Delights Dancers",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+        }
+      ],
+      "prerequisites": "Available when the club reopens in Chapter 3; complete Afternoon Delight in Chapter 2."
+    },
+    {
+      "id": "collectible-card-032",
+      "exact_location": "Staff-room corkboard at Xero Food Mart, La Perle.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Delights Dancers",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+        }
+      ],
+      "access_route": "Look right of the fridge with a microwave stacked above it."
+    },
+    {
+      "id": "collectible-card-065",
+      "exact_location": "Kitchen refrigerator, Park Apartments, Salton.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Delights Dancers",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+        }
+      ],
+      "access_route": "Top storey, next-to-last apartment."
+    },
+    {
+      "id": "collectible-card-085",
+      "exact_location": "Control room of Badger R&D Tower, beside TV.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Delights Dancers",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+        }
+      ],
+      "vertical_route": "Climb to the tower top."
+    },
+    {
+      "id": "collectible-card-063",
+      "exact_location": "Roof-level room, building east of Hit ’n’ Run VC – Salton.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Delights Dancers",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+        }
+      ],
+      "vertical_route": "Use rear ladder."
+    },
+    {
+      "id": "collectible-card-038",
+      "exact_location": "Electrical box behind the upper control building, Northern Balsero.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Delights Dancers",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+        }
+      ],
+      "vertical_route": "Ascend the ladders of the rail-mounted container crane."
+    },
+    {
+      "id": "card-delights-002",
+      "exact_location": "Office bathroom floor near toilet at Starlet Motel.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "GTA6Ops – Collectible cards",
+          "url": "https://gta6ops.com/collectibles/cards/"
+        }
+      ],
+      "access_route": "Go behind reception.",
+      "prerequisites": "Collect before the Chapter 2 checkout; reportedly inaccessible afterward."
+    },
+    {
+      "id": "card-los-santos-panic-001",
+      "exact_location": "Bedside table inside a trailer bedroom, Key Lento.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ]
+    },
+    {
+      "id": "hidden-package-001",
+      "exact_location": "On a barrel at Island Dreams dock, Key Lento.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-panic-017",
+      "exact_location": "At the washing machines outside the Little Cuba apartments.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ],
+      "access_route": "Take the passage through the building."
+    },
+    {
+      "id": "card-los-santos-panic-025",
+      "exact_location": "Bench at Tequesta tram station.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ],
+      "vertical_route": "One level above street."
+    },
+    {
+      "id": "card-los-santos-panic-026",
+      "exact_location": "Billboard behind Waning Sands fuel station, by the chair.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ],
+      "vertical_route": "Climb billboard."
+    },
+    {
+      "id": "card-los-santos-panic-013",
+      "exact_location": "Safe inside motel room 115 at Ambrosia.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ],
+      "prerequisites": "Combination 4242; confirm the in-game clue."
+    },
+    {
+      "id": "card-los-santos-panic-020",
+      "exact_location": "Bleachers beside Ambrosia basketball court; look near the bag and bottle.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-panic-007",
+      "exact_location": "On refrigerator in the middle trailer, Ambrosia.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-panic-015",
+      "exact_location": "Base of basketball hoop in front garden, East Lummox County.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ]
+    },
+    {
+      "id": "card-los-santos-panic-024",
+      "exact_location": "High roof corner in Salton in front of a lawn chair.",
+      "verified_on": "2026-12-30",
+      "sources": [
+        {
+          "label": "PowerPyx – Los Santos Panic",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations"
+        }
+      ],
+      "vertical_route": "Climb from the roof using AC unit near stairwell."
+    }
+  ]
+}
