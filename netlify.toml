@@ -7,3 +7,10 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "DENY"
+
+# Consolidate search signals from the original hosted address.
+[[redirects]]
+  from = "https://tangerine-granita-42f8ad.netlify.app/*"
+  to = "https://glitchquarry.com/:splat"
+  status = 301
+  force = true
