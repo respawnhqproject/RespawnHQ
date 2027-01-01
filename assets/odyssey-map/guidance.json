@@ -3,272 +3,377 @@
   "entries": [
     {
       "id": "odyssey-001",
-      "verified_on": "2026-12-30",
+      "exact_location": "Mount Panachaikos. The tablet is in the snake-filled chamber after the large storage-rack room.",
+      "access_route": "From the entrance, go right and break the weakened wall. Descend past the fallen pillar, break the second wall, then go left. Move the rack aside in the wide chamber, enter the revealed passage and squeeze through the low opening.",
+      "vertical_route": "Step over the fallen pillar; keep to the safe floor around spike traps.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
-          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
+          "label": "Gamepressure – Achaia tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-achaia/zeb71d"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
+          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "exact_location": "Stele beyond the crate puzzle.",
-      "access_route": "Continue through the corridor and crawl into the final chamber."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-002",
+      "exact_location": "In the hills southwest of the Palace of Agamemnon. Reach the room after the wooden barricade puzzle.",
+      "access_route": "Enter the left passage and break the blocked wall. At the junction turn left, descend and find the movable rack among the pressure plates. Shift it beside the fence, then continue past the treasure room to the tablet.",
+      "vertical_route": "Climb onto the rack and jump over the pointed fence; do not drop through the floor opening before claiming the tablet.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
+          "label": "Gamepressure – Argolis tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-argolis/zeb615"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
           "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Stele beyond the corridor's final room.",
-      "access_route": "Descend left at junction; reposition shelf.",
-      "vertical_route": "Climb shelf, jump fence; avoid spikes."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-003",
-      "verified_on": "2026-12-30",
+      "exact_location": "In western Argos. The tablet is in the hidden chamber immediately behind the treasure chest.",
+      "access_route": "Smash the entrance planks. Watch the traps along the path, then choose the snake-filled right branch. Break the pottery, reach the chest and strike the damaged wall immediately behind it to uncover the tablet.",
+      "vertical_route": "Avoid floor plates as you descend.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
+          "label": "Gamepressure – Argolis tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-argolis/zeb615"
+        },
+        {
+          "label": "GameSkinny – Ancient Stele walkthroughs",
           "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
         }
       ],
-      "exact_location": "Behind the breakable wall.",
-      "access_route": "Take right turns through pottery corridors; avoid pressure plates."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-004",
-      "verified_on": "2026-12-30",
+      "exact_location": "Mount Psophis, western Arkadia. Inspect the tablet in the left-hand corner of the main chamber.",
+      "access_route": "Cross the first chamber, smash the weak partition in the next room, and crouch into the low opening. Turn right toward the large chamber with a statue and treasure chest.",
+      "vertical_route": "Stay clear of snakes near the chest.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
-          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
+          "label": "Gamepressure – Arkadia tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-arcadia/z3b656"
+        },
+        {
+          "label": "GameSkinny – Ancient Stele walkthroughs",
+          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
         }
       ],
-      "exact_location": "Back of the large statue chamber.",
-      "access_route": "Crawl into the first room and follow the passage."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-005",
-      "verified_on": "2026-12-30",
+      "exact_location": "Golden Fields. The tablet stands against the right side at the end of the right branch.",
+      "access_route": "Pass the entrance chamber; break the crumbling partition in the second one. Follow the tunnel down and choose the right passage at the first junction. Keep going until the tablet is visible. The early movable box is for optional exploration, not the direct route.",
+      "vertical_route": "Hug the clear edges of the floor to avoid spikes.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
-          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
+          "label": "Gamepressure – Arkadia tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-arcadia/z3b656"
+        },
+        {
+          "label": "PCGamesN – Ancient Stele walkthroughs",
+          "url": "https://www.pcgamesn.com/assassins-creed-odyssey/all-assassins-creed-odyssey-tomb-locations-ancient-stele-guide"
         }
       ],
-      "exact_location": "At the hallway’s far end.",
-      "access_route": "Take the first right from the entrance."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-006",
+      "exact_location": "Western Attika, Sacred Plain of Demeter. The tablet shares a room with a chest, past the two-rack puzzle.",
+      "access_route": "Break the wooden barrier; descend until the soldier statue, then use its right doorway. In the wooden room pull the first rack away from the crack, shift the second rack into the freed space, and crawl through the new gap.",
+      "vertical_route": "No jumping puzzle is required on this route; watch for snakes and traps near the racks.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
-          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
+          "label": "Gamepressure – Attika tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-attika/zab61a"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
+          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Stele beyond the movable crate.",
-      "access_route": "At the soldier statue take the right doorway."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-007",
-      "verified_on": "2026-12-30",
+      "exact_location": "Oropos Heights, north of the Healing Sanctuary of Amphiaraos. The tablet is in the room beyond the second left.",
+      "access_route": "Break the weak patch near the entrance. Use the left-hand corridor and descend the stairs; at the T-junction choose left again. Search the next chamber for the tablet and nearby chest.",
+      "vertical_route": "The opposite room is optional treasure; no rack puzzle is needed for the tablet.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
+          "label": "VULKK – Ancient Stele walkthroughs",
           "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
+        },
+        {
+          "label": "GameSkinny – Ancient Stele walkthroughs",
+          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
         }
       ],
-      "exact_location": "Rear of the next room.",
-      "access_route": "Take the left passage downstairs, then left again."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-008",
-      "verified_on": "2026-12-30",
+      "exact_location": "Western coast of Affluence Bay. The tablet is in the chamber after the short corridor beyond two storage racks.",
+      "access_route": "Smash the entrance barrier and follow the tunnel, taking the right path when it opens. Slide both racks backward until their hidden passage is clear, then continue through it.",
+      "vertical_route": "Check for a cobra at the chamber entrance and floor spikes.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
+          "label": "Gamepressure – Petrified tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/petrified-islands/zfb715"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
           "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "exact_location": "Beyond the moved crates.",
-      "access_route": "Follow the corridor and turn right when possible."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-009",
-      "verified_on": "2026-12-30",
+      "exact_location": "North of Kynthos Ruins. The tablet is concealed by the weak back wall of a small chamber below the main room.",
+      "access_route": "Break the boarded wall. At the room with pottery, clear the left opening and crawl through. Take the left branch and drop into the large room below. Go past the chest into the small side room and break its rear wall.",
+      "vertical_route": "Drop through the big floor opening; deal with the snakes before searching the wall.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
-          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
+          "label": "Gamepressure – Delos tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-silver-islands/z6b668"
+        },
+        {
+          "label": "PCGamesN – Ancient Stele walkthroughs",
+          "url": "https://www.pcgamesn.com/assassins-creed-odyssey/all-assassins-creed-odyssey-tomb-locations-ancient-stele-guide"
         }
       ],
-      "exact_location": "Behind the breakable wall.",
-      "access_route": "Break left-side pots, crawl, take left branch.",
-      "vertical_route": "Drop through the floor opening; move the crate."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-010",
-      "verified_on": "2026-12-30",
+      "exact_location": "Valley of Olympia, southwest of Fort Koroibos. The tablet is in the chamber below the ruined house.",
+      "access_route": "Circle behind the ruins and look for the rock-cut entrance, not a door inside the house. Cross the entrance room, smash the weakened wall and take the stairs down.",
+      "vertical_route": "Walk around either edge of the large spiked square in the final room.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
-          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
+          "label": "Gamepressure – Elis tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-elis/zdb704"
+        },
+        {
+          "label": "PCGamesN – Ancient Stele walkthroughs",
+          "url": "https://www.pcgamesn.com/assassins-creed-odyssey/all-assassins-creed-odyssey-tomb-locations-ancient-stele-guide"
         }
       ],
-      "exact_location": "Short corridor under the ruined house.",
-      "access_route": "Entrance in the adjacent hillside."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-011",
+      "exact_location": "Forgotten Swamps. The tablet is in the hidden chamber behind the final breakable wall on the right.",
+      "access_route": "Enter through the round shaft in the camp and break the first partition. In the large room push the rack against the ledge, climb to the upper opening and follow the corridor. Crawl into the large spike room and smash the weak right-hand wall. Continue past the snake chamber; check the right wall after the next rubble and trap section for the second hidden doorway.",
+      "vertical_route": "Use the rack as a step to the upper floor; cross the opening cautiously. Do not stand on the central spike plate.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
+          "label": "Gamepressure – Elis tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-elis/zdb704"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
           "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Behind the throne.",
-      "access_route": "From the camp's pit follow the tunnel. Move a shelf beside the fence.",
-      "vertical_route": "Climb the shelf, turn upstairs and leap across the opening; avoid spike traps."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-012",
+      "exact_location": "Northern cliff at Artemision Point. The tablet is in the small chamber beyond the throne and underwater corridor.",
+      "access_route": "Climb over the fallen pillar and descend to the flooded chamber. Dive and take the right branch at the underwater junction. After surfacing, climb the steps, shift the rack to uncover the passage, then proceed past the throne.",
+      "vertical_route": "Drop to the lower passage before swimming; avoid pressure plates after you surface.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
-          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
+          "label": "Gamepressure – Euboea tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-abantis-islands/z7b669"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
+          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Stele beyond the movable crate.",
-      "access_route": "Drop into pit, swim forward then right; avoid pressure plates."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-013",
-      "verified_on": "2026-12-30",
+      "exact_location": "Eastern beach of Pharmakeia Bay. The tablet is in the lower chamber with two chests.",
+      "access_route": "Break the entrance barrier, clear the pottery hiding the low gap and continue past the next breakable partition. Take the right passage, then enter the chamber with the opening in its floor.",
+      "vertical_route": "Drop through the floor opening and inspect the tablet below, minding pressure plates and snakes.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
-          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
+          "label": "Gamepressure – Kos tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-southern-sporades/z5b667"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
+          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "exact_location": "Final chamber.",
-      "access_route": "Break pottery obstructing crawlspace; avoid floor traps."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-014",
-      "verified_on": "2026-12-30",
+      "exact_location": "Eastern Helot Hills. The tablet is in the chamber reached by the two right-hand low openings.",
+      "access_route": "Break the boarded opening near the entrance. Clear the pots on your right and crawl through. At the next branch turn right again and pass through the low opening. The tablet and a chest are in that room.",
+      "vertical_route": "Follow the right-hand route; the left branch is optional loot. Clear the snakes first.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
+          "label": "Gamepressure – Lakonia tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-lakonia/zdb713"
+        },
+        {
+          "label": "GameSkinny – Ancient Stele walkthroughs",
           "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
         }
       ],
-      "exact_location": "Chamber past the second crawlspace.",
-      "access_route": "Break right-hand pots, descend stairs and turn right."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-015",
+      "exact_location": "South of Sky Fall Lakes. The tablet is at the end of the lower corridor reached by a circular rack puzzle.",
+      "access_route": "Follow the stairs down from the first junction until you see a movable rack on your right. Pull it fully toward you. Return to the first junction and take the other route, then drop through the floor opening. Crawl through the gap the rack formerly blocked and follow the tunnel.",
+      "vertical_route": "Do not try to force past the rack from the first side; reposition it, backtrack and descend from above.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
-          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
+          "label": "Gamepressure – Hephaistos tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-hephaistos-islands/zeb714"
+        },
+        {
+          "label": "PCGamesN – Ancient Stele walkthroughs",
+          "url": "https://www.pcgamesn.com/assassins-creed-odyssey/all-assassins-creed-odyssey-tomb-locations-ancient-stele-guide"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Stele at the end of the lower passage.",
-      "access_route": "Pull the right-side shelf toward you, retrace to the junction and take the alternate corridor.",
-      "vertical_route": "Descend through the floor opening; squeeze through the low passage."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-016",
+      "exact_location": "Ancient Pearl region. The tablet is in the lower room behind the shelves, near a chest.",
+      "access_route": "At the white statue, climb to the upper level. Turn left into the high doorway and follow the passages until the movable shelves block your way. Slide them aside and enter the next room.",
+      "vertical_route": "Drop through the floor opening into the snake chamber; check behind the shelving for the tablet.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
-          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
+          "label": "Gamepressure – Petrified tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/petrified-islands/zfb715"
+        },
+        {
+          "label": "PCGamesN – Ancient Stele walkthroughs",
+          "url": "https://www.pcgamesn.com/assassins-creed-odyssey/all-assassins-creed-odyssey-tomb-locations-ancient-stele-guide"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Stele beneath the floor opening.",
-      "access_route": "Climb the white statue, head left through the upper doorway, move obstructing shelves.",
-      "vertical_route": "Drop from the opening in the floor."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-017",
+      "exact_location": "Western side of Megara, Valley of King Lelex. The tablet is at the foot of the descending tunnel.",
+      "access_route": "Enter the right-hand dark chamber and break the wooden wall. Descend through the tunnel past the cobra, step across the fallen pillar and continue to the final bend.",
+      "vertical_route": "Keep heading downhill; the optional shelf shortcut is on the return route, not the tablet route.",
       "sources": [
         {
-          "label": "VULKK – Ancient Stele routes",
+          "label": "Gamepressure – Megaris tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-megaris/zcb5da"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
           "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Stele at the underground corridor's end.",
-      "access_route": "Enter right-hand dark room; break wooden covering."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-018",
-      "verified_on": "2026-12-30",
+      "exact_location": "Marble Bay. The tablet is in the dry room adjoining the pool and movable shelf.",
+      "access_route": "Break the weak entrance wall and reach the pool. Dive, swim ahead and take the left branch to surface in a separate chamber. Shift the rack to expose the next room and collect the tablet.",
+      "vertical_route": "The underwater route has a brief swim; resurface before moving the rack.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
+          "label": "Gamepressure – Naxos tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-naxos/zeb62d"
+        },
+        {
+          "label": "GameSkinny – Ancient Stele walkthroughs",
           "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
         }
       ],
-      "exact_location": "Beyond the movable crate.",
-      "access_route": "Dive, swim forward then left, resurface."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-019",
-      "verified_on": "2026-12-30",
+      "exact_location": "Atoll Point offshore from Paros. The tablet is in the small chamber opened by moving the final rack.",
+      "access_route": "From the entrance proceed left along the hallway, break the blocked partition and continue. Clear pots from the low opening by the statue as you encounter it. Follow the tunnel, crouch through the next gap and slide the shelf sideways to open the last room.",
+      "vertical_route": "Be alert for the spikes in the final chamber and enemies outside the cliff entrance.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
-          "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
-        }
-      ],
-      "exact_location": "Beyond the crate blocking the left opening.",
-      "access_route": "Turn left at entry and follow hallway."
-    },
-    {
-      "id": "odyssey-020",
-      "sources": [
+          "label": "Gamepressure – Paros tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-paros/zfb62e"
+        },
         {
-          "label": "VULKK – Ancient Stele routes",
+          "label": "VULKK – Ancient Stele walkthroughs",
           "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Chamber behind an opening in the wall.",
-      "access_route": "At the fire-lit junction smash the right-hand pots. Crawl through; turn left in the spike room."
+      "verified_on": "2026-12-30"
+    },
+    {
+      "id": "odyssey-020",
+      "exact_location": "Grand Mount Parnassos, west of the Temple of Apollo. The tablet is behind the cracked wall after the snake-and-spike room.",
+      "access_route": "Go down to the brazier junction. Smash the pottery at the right side and squeeze through its opening. Follow the stairs down, then take the left branch in the trapped chamber. Strike the damaged wall, enter and inspect the tablet.",
+      "vertical_route": "The tight passage and stairs are the route down; the movable rack farther on opens an exit shortcut.",
+      "sources": [
+        {
+          "label": "Gamepressure – Phokis tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-phokis/zdb5db"
+        },
+        {
+          "label": "VULKK – Ancient Stele walkthroughs",
+          "url": "https://vulkk.com/2018/10/27/assassins-creed-odyssey-ancient-stele-locations-guide-to-free-ability-points/"
+        }
+      ],
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-021",
+      "exact_location": "Near Salamis docks. The tablet is at the bottom of the large floor opening beyond the multi-passage chamber.",
+      "access_route": "Break the entry wall, go down and use the left passage. Follow the main corridor to the room with several low openings. Use the central opening opposite the way you entered, then climb the long stairway.",
+      "vertical_route": "Drop through the big hole in the final room to reach the tablet, avoiding snakes. Entrance guards may be present.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
+          "label": "Gamepressure – Attika tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-attika/zab61a"
+        },
+        {
+          "label": "GameSkinny – Ancient Stele walkthroughs",
           "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
         }
       ],
-      "verified_on": "2026-12-30",
-      "exact_location": "Stele below the final pit.",
-      "access_route": "Take the middle crawl passage, then descend through the large opening."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-022",
-      "verified_on": "2026-12-30",
+      "exact_location": "Near the Thasos Temple synchronisation point. The tablet is across the crawlspace at the end of the descending corridor.",
+      "access_route": "Smash the blocked partition near the entrance and follow the path until four large pots obstruct a low opening. Break them, crawl across and inspect the tablet in the small room beyond.",
+      "vertical_route": "Watch the snakes inside; no movable rack is needed.",
       "sources": [
         {
-          "label": "GameSkinny – Ancient Stele walkthrough",
+          "label": "Gamepressure – Hephaistos tomb walkthroughs",
+          "url": "https://www.gamepressure.com/assassins-creed-odyssey/tombs-in-hephaistos-islands/zeb714"
+        },
+        {
+          "label": "GameSkinny – Ancient Stele walkthroughs",
           "url": "https://www.gameskinny.com/tips/assassins-creed-odyssey-ancient-stele-locations/"
         }
       ],
-      "exact_location": "Beyond the crawlspace.",
-      "access_route": "Smash four large pots at corridor end."
+      "verified_on": "2026-12-30"
     },
     {
       "id": "odyssey-035",

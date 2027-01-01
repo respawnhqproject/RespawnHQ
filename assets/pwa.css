@@ -1,0 +1,18 @@
+/* Compact install entry; retain normal responsive site and account layout. */
+.gq-install-app{scroll-margin-top:155px;max-width:36rem;margin:16px 0 0;padding:10px 0 0;color:#ddd}
+.gq-install-app[hidden],.gq-install-app [hidden]{display:none!important}
+.gq-install-app details{margin-top:5px;border:1px solid #39343b;border-radius:8px;padding:0 12px;background:#121216}
+.gq-install-app summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:800;color:#ff93a1;list-style:none}
+.gq-install-app summary::-webkit-details-marker{display:none}
+.gq-install-app summary::before{content:'+';font-size:1.2em;line-height:1}
+.gq-install-app details[open] summary::before{content:'−'}
+.gq-install-app summary:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.gq-install-app details p{font-size:.875rem;line-height:1.5;margin:6px 0 12px}
+.gq-install-app button{min-height:44px;margin-bottom:6px}
+#gq-install-status:empty{display:none}
+#gq-install-status{font-size:.875rem;margin:4px 0 8px}
+@media (display-mode:standalone){.gq-install-app{display:none!important}}
+.gq-install-link{display:inline-flex;align-items:center;min-height:44px;color:#ff93a1;text-decoration:underline;text-underline-offset:.2em}
+@media (display-mode:standalone){.gq-install-link{display:none!important}}
+
+@media (max-width:600px){.gq-install-app{scroll-margin-top:12px}}

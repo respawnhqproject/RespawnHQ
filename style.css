@@ -61,7 +61,9 @@ header nav a{font-family:'Share Tech Mono','Courier New',monospace;font-weight:4
 .ticker>b{flex:none;z-index:1;background:#17191b;padding:8px 12px;color:#fff}
 .live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff4545;margin-right:5px;animation:livepulse 1.4s infinite}
 @keyframes livepulse{50%{opacity:.25}}
-.ticker .track{display:flex;flex:1 1 0%;min-width:0;gap:32px;white-space:nowrap;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;animation:none;transform:none;scroll-behavior:auto;padding:8px 12px;scrollbar-width:thin;scrollbar-color:#79232e #08090b;color:#fff}
+.ticker .track{display:flex;flex:1 1 0%;min-width:0;gap:0;white-space:nowrap;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;animation:none;transform:none;scroll-behavior:auto;padding:8px 0;scrollbar-width:none;color:#fff}
+.ticker .track::-webkit-scrollbar{display:none}
+.ticker-run{display:flex;flex:none;align-items:center;gap:32px;padding-inline:12px 20px;white-space:nowrap}
 .intel-item{display:inline-flex;flex:none;gap:10px;align-items:center}
 .intel-item a{color:#fff}
 .ticker .track:focus-visible{outline:2px solid #fff;outline-offset:-2px}
@@ -73,12 +75,17 @@ header nav a{font-family:'Share Tech Mono','Courier New',monospace;font-weight:4
 
 
 /* A stable, selectable article link also works if clipboard permission is denied. */
-.article-share{margin:16px 0;padding:12px;border:1px solid #38383e;border-radius:8px;background:#101013}
-.article-share label{display:block;font-size:13px;font-weight:700;color:#fff}
-.article-share-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
-.article-share-controls input{flex:1 1 190px;min-width:0;width:100%;margin:0;font:12px system-ui,sans-serif}
-.article-share-controls button{flex:none;min-height:44px;white-space:nowrap}
-.article-share p{margin:4px 0 0;font-size:13px;min-height:1.5em;color:#eee}
+/* Article reading view: body is normal editorial typography, only date uses technical type. */
+.article-published{margin:0 0 12px;color:#a9aab4;font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace}
+.article-lead{color:#caccd4;font-size:1.05rem;line-height:1.6}
+.article-body{font:inherit;color:#e9e9ed;overflow-wrap:anywhere}
+.article-body p{font:inherit;line-height:1.65;color:#dddde4;margin:0 0 16px}
+.article-body h3{font:700 1.05rem/1.4 system-ui,sans-serif;color:#f4f4f6;margin:22px 0 8px;overflow-wrap:anywhere}
+.article-copy-actions{border-top:1px solid #38383e;margin-top:16px;padding-top:14px;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.article-copy-actions button{min-height:44px;padding:10px 15px}
+.article-copy-status{font-size:13px;color:#b8bac5;margin:0}
+.article-copy-fallback{font:16px system-ui,sans-serif;min-width:0;flex-basis:100%;margin:0}
+.article-copy-fallback[hidden]{display:none!important}
 
 /* Keep news browsing deliberate while preserving the full archive. */
 .news-pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin-top:16px}
@@ -273,3 +280,63 @@ header nav .quarry-nav{color:#ff6565!important;font-weight:800}
  header:has(nav a[href="#home"]) nav a{flex:none;font-size:12px}
  main>section{scroll-margin-top:120px}
 }
+
+/* My Quarry: daily player HQ, existing member-only state and brand. */
+#quarry-today{margin:15px 0 20px;min-width:0}
+.q-today-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:clamp(18px,3.5vw,28px);border:1px solid #623342;border-radius:14px;background:linear-gradient(115deg,#291921,#17171e 62%,#321a24)}
+.q-today-hero h3{font-size:clamp(30px,4vw,52px);line-height:1.04;letter-spacing:-1px;margin:8px 0;color:#fff}
+.q-today-hero h3 span{color:#ff4053}.q-today-hero p{margin:8px 0 0;max-width:55ch}
+.q-today-score{flex:0 0 150px;text-align:center;border-left:1px solid #65404c;padding-left:16px}
+.q-today-score strong{font-size:clamp(27px,4vw,37px);display:block;color:#fff}.q-today-score small{font-size:13px;color:#e7d9df}
+.q-today-progress{height:8px;margin:10px 0 0;background:#35323c;border-radius:99px;overflow:hidden}.q-today-progress span{display:block;height:100%;background:#70dfa6;transition:width .2s}
+.q-today-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.q-today-stats>div{padding:14px;background:#18181f;border:1px solid #35353d;border-radius:10px;min-width:0}.q-today-stats strong{display:block;font-size:27px;line-height:1.15}.q-today-stats small{font-size:13px;color:#c2c2cd}
+.q-today-stats>div:nth-child(1) strong{color:#ffc275}.q-today-stats>div:nth-child(2) strong{color:#70dfa6}.q-today-stats>div:nth-child(3) strong{color:#aac8ff}
+.q-today-feed h3{margin:4px 0 0;font-size:22px}.q-today-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.q-today-heading p{margin:6px 0 12px}.q-today-heading a{color:#ff9ba9;text-decoration:underline;font-size:14px;white-space:nowrap}
+.q-today-filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.q-today-filters button{background:#26262f;color:#fff;border:1px solid #43434d;padding:9px 13px;min-height:44px}.q-today-filters button[aria-pressed=true]{background:#e82940;border-color:#e82940}
+#q-today-list{display:grid;gap:9px}.q-today-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:12px;padding:13px;border:1px solid #36363e;background:#1a1a21;border-radius:10px;min-width:0}.q-today-icon{width:44px;height:44px;display:grid;place-items:center;border:1px solid #573641;border-radius:8px;background:#30232c;font-size:26px;color:#ff8598}.q-today-row h4{font-size:17px;margin:4px 0;color:#fff;overflow-wrap:anywhere}.q-today-row p{margin:3px 0;font-size:14px;overflow-wrap:anywhere}.q-today-row .q-today-meta{font-size:13px;color:#bcbcc8}.q-today-tag{font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#70dfa6}.q-today-tag.urgent{color:#ffc275}.q-today-tag.update{color:#aac8ff}.q-today-tag.done{color:#9fe8ae}.q-today-done{border-color:#395344}
+.q-today-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end;max-width:260px}.q-today-actions button,.q-today-actions a{min-height:40px;padding:8px 10px;font-size:13px;display:inline-flex;align-items:center}.q-today-actions a{color:#ff9ba9;text-decoration:underline}.q-today-secondary{background:#2d2932;border:1px solid #57404a}
+#q-today-count{font-size:13px;color:#b6b6c5;margin:10px 0 0}#q-today-more{margin-top:8px}#q-today-more[hidden],#quarry-today[hidden]{display:none!important}
+@media(max-width:650px){.q-today-hero{gap:12px}.q-today-score{flex-basis:94px;padding-left:10px}.q-today-score small{font-size:11px}.q-today-stats>div{padding:12px 9px}.q-today-stats small{font-size:12px}.q-today-row{grid-template-columns:36px minmax(0,1fr);gap:9px;padding:10px}.q-today-icon{width:36px;height:36px;font-size:22px;align-self:start}.q-today-actions{grid-column:2;justify-content:flex-start;max-width:none}.q-today-heading{flex-wrap:wrap;gap:4px}.q-today-filters button{font-size:13px;padding:7px 11px}}
+@media(prefers-reduced-motion:reduce){.q-today-progress span{transition:none}}
+
+/* Favourites on every game card: consistent placement and a visible selected state. */
+.game-actions .q-favourite{width:100%;min-height:44px;background:#27272f;color:#f5f5f8;border:1px solid #5a5a65;border-radius:4px;font-size:14px;letter-spacing:.1px;white-space:normal;line-height:1.25}
+.game-actions .q-favourite:hover:not(:disabled){border-color:#ff6a80;background:#34242d}
+.game-actions .q-favourite[aria-pressed="true"]{border-color:#ff435a;background:#78232f;color:#fff}
+.game-actions .q-favourite:disabled{opacity:.65;cursor:wait}
+@media(max-width:600px){#gamecards .game-actions .q-favourite{min-height:44px;padding:8px 6px;font-size:12px}}
+
+/* Branded star: silver outline when idle, solid scarlet when selected. */
+.game-actions .q-favourite{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.game-actions .q-favourite .q-favourite-label{color:inherit}
+.q-favourite-star{flex:none;width:22px;height:22px;fill:#18181e;stroke:#d5dae2;stroke-width:1.8;stroke-linejoin:miter;filter:drop-shadow(0 1px 2px #0008)}
+.q-favourite:hover .q-favourite-star{stroke:#ff8797}
+.q-favourite[aria-pressed="true"] .q-favourite-star{fill:#ff304c;stroke:#ffb0bb;filter:drop-shadow(0 0 3px #ff304c88)}
+@media(max-width:600px){.q-favourite-star{width:19px;height:19px}.game-actions .q-favourite{gap:5px}}
+
+/* Mobile sign-in: keep the form inside the viewport and prevent input-triggered iOS zoom. */
+#modal:has(#authform){width:min(calc(100vw - 24px),560px);max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);padding:clamp(16px,4vw,28px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+#modal:has(#authform) h2{padding-right:46px;overflow-wrap:anywhere}
+#modal:has(#authform) .close{position:absolute;float:none;top:8px;right:8px;min-width:44px;min-height:44px;padding:8px;line-height:1}
+#authform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#authform label{display:block;grid-column:1/-1;min-width:0}
+#authform input{width:100%;min-width:0;font-size:16px;margin:8px 0}
+#authform button{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+#authform button:disabled{opacity:.7;cursor:wait}
+#modal:has(#authform) #feedback{overflow-wrap:anywhere;margin-bottom:0}
+@media(max-width:360px){#authform{grid-template-columns:1fr}}
+/* Personal game filters, distinct from the manage-favourites switches. */
+.quarry-followed .q-game-filter{background:#20161a;color:#ff8490;border:1px solid #9b3040;border-radius:8px;min-height:44px;padding:9px 14px;font-weight:750;white-space:normal;text-align:left}
+.quarry-followed .q-game-filter[aria-pressed="true"]{background:#e82940;border-color:#e82940;color:#fff}
+.quarry-followed .q-game-filter:hover:not([aria-pressed="true"]){background:#382026}
+.quarry-followed .q-game-shortcut{font-size:13px;min-height:44px;display:inline-flex;align-items:center;color:#ff9ca6;text-decoration:underline;padding:8px 4px}
+
+/* Community entry cards, readable on narrow screens. */
+.q-community-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:12px 0}
+.q-community-card{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--text,#eee);border-color:#542933}
+.q-community-card:hover,.q-community-card:focus-visible{border-color:#ff4562}
+.q-community-card strong{font-size:clamp(22px,3vw,30px);color:#fff}
+.q-community-card span:last-child{font-size:15px;line-height:1.5;color:#c2c2ca}
+.game-community-link{display:block;text-align:center;text-decoration:none;padding:10px;border:1px solid #663741;border-radius:4px;color:#fff;font-weight:700}
+#account{max-width:min(38vw,230px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

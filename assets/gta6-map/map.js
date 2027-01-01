@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-const categories={all:['All','#8c8f9b'],kirk:["Kirk’s Skunk Ape",'#ffab40'],banks:['Banks','#64d9a1'],vehicles:['Cars & vehicles','#61baff'],cards:['Collectible cards','#c7a2ff'],secrets:['Secrets','#ff667e'],collectibles:['Other collectibles','#f1cd55'],safes:['Safes','#8de7e2'],activities:['Activities','#e6a1e2']};
+const categories={all:['All locations','#8c8f9b'],kirk:["Kirk’s Skunk Ape",'#ffab40'],banks:['Banks','#64d9a1'],vehicles:['Cars & vehicles','#61baff'],cards:['Collectible cards','#c7a2ff'],secrets:['Secrets','#ff667e'],collectibles:['Other collectibles','#f1cd55'],safes:['Safes','#8de7e2'],activities:['Activities','#e6a1e2']};
 const root=document.querySelector('[data-gta6-map]');if(!root)return;
 const path=root.dataset.assets||'/assets/gta6-map/';
 const NS='http://www.w3.org/2000/svg', initial={x:148,y:176,w:540,h:642};
@@ -11,12 +11,12 @@ let found=new Set();try{const arr=JSON.parse(localStorage.getItem('gq-gta6-atlas
 let bankCompleted=new Set();try{const arr=JSON.parse(localStorage.getItem('gq-gta6-bank-jobs-v1')||'[]');if(Array.isArray(arr))bankCompleted=new Set(arr.filter(x=>typeof x==='string'&&/^bank-[0-9]+$/.test(x)))}catch{}
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 root.innerHTML=`<div class="map-kicker">GTA 6 • STORY MODE • COMMUNITY ATLAS</div><h2>Explore Leonida</h2><p>Find in-game locations, collectibles and secrets. Zoom, drag the map or search a name. Community game-coordinate grid, not official in-game geometry. Locations may be approximate or mission-dependent.</p><p class="atlas-official-link"><a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Official Rockstar print map &amp; artwork downloads ↗</a> <span>Separate publisher resource; not embedded in this map.</span></p>
-<div class="atlas-controls"><label>Search the map<input id="atlas-search" type="search" placeholder="Try Kirk, Skunk Ape, Fleeca or a card…"></label><label>Area<select id="atlas-area"><option value="">All areas</option></select></label><button id="atlas-reset" type="button">Reset filters</button></div><div class="atlas-cats" id="atlas-cats" aria-label="Map category"></div>
+<div class="atlas-controls"><label>Search the map<input id="atlas-search" type="search" placeholder="Try Kirk, Skunk Ape, Fleeca or a card…"></label><label>Area<select id="atlas-area"><option value="">All areas</option></select></label><button id="atlas-reset" type="button">Reset filters</button></div><div class="atlas-cats" id="atlas-cats" aria-label="Map category"></div><p class="atlas-pin-note">Choose one category for a clearer map. Numbered circles group nearby locations; click to zoom, or choose an individual location from the list.</p>
 <div class="atlas-tip" id="atlas-kirk-tip" hidden><strong>Kirk’s Skunk Ape hunt:</strong> Find a flyer, call Kirk and follow his story-mode markers. After the first encounter, inspect three effigies inside the search area. This filter includes community-reported flyers, sightings and effigy markers; not every pin is required for the quest. <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/" target="_blank" rel="noopener noreferrer">Read the walkthrough</a>.<div class="atlas-cats atlas-kirk-filters"><button type="button" data-kirk-query="flyer">Flyers</button><button type="button" data-kirk-query="effigy">Tree effigies</button><button type="button" data-kirk-query="sighting">Sightings</button><button type="button" data-kirk-query="">All Kirk locations</button></div></div>
 <section id="atlas-card-browser" class="atlas-card-browser" aria-label="Collectible card finder" hidden><div class="card-browser-intro"><strong>Find a particular collectible</strong><small>Choose the set, then the named card or variant. Results are reported individual pickup spots, not a count of unique cards.</small></div><div class="card-browser-fields"><label>Card set<select id="atlas-card-set"><option value="">All card sets</option></select></label><label>Card / variant<select id="atlas-card-choice"><option value="">All cards and variants</option></select></label></div><button id="atlas-card-clear" type="button">Clear card selection</button><p class="map-mini" id="atlas-card-count" aria-live="polite"></p><div class="card-selection-summary" id="atlas-card-selected" aria-live="polite" hidden></div></section>
 <section class="atlas-bank-browser" id="atlas-bank-browser" aria-label="GTA 6 story-mode bank jobs" hidden><div class="bank-browser-intro"><strong>GTA 6 bank jobs · Story mode</strong><small>These are fictional video-game jobs. In-game payout and security figures are estimates only. Story progress and mission conditions can change what is available. The job checklist is separate from found map pins.</small></div><div class="atlas-cats" id="atlas-bank-types" aria-label="Bank job type"></div><p class="map-mini" id="atlas-bank-progress" aria-live="polite"></p><div id="atlas-bank-methods"></div></section>
 <div class="atlas-check"><label><input id="atlas-hide" type="checkbox"> Hide found locations</label><span class="map-mini" id="atlas-found">Found: 0</span></div>
-<div class="atlas-main" id="atlas-main"><div class="atlas-map"><svg id="atlas-svg" tabindex="0" role="group" aria-label="Interactive community location coordinate grid for the fictional Leonida. Use arrow keys to pan and plus or minus to zoom. Locations also appear in the accessible list." viewBox="148 176 540 642"><image href="${esc(path)}atlas.svg" x="0" y="0" width="1024" height="1024"/><g id="atlas-labels"></g><g id="atlas-pins"></g></svg><div class="map-tools"><button type="button" id="atlas-in" aria-label="Zoom in">+</button><button type="button" id="atlas-out" aria-label="Zoom out">−</button><button type="button" id="atlas-home" aria-label="Reset map view">⌂</button></div><div class="map-caption"><span>Community coordinate grid · drag to pan</span><a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map · CC BY 4.0</a></div></div><aside class="atlas-sidebar"><div class="atlas-detail" id="atlas-detail" tabindex="-1" aria-live="polite"><h3>Select a location</h3><p>Click a map pin or pick a location from the list.</p></div><div id="atlas-summary" role="status" aria-live="polite" class="map-summary">Loading map data…</div><ol class="atlas-list" id="atlas-list"></ol><button id="atlas-more" type="button" hidden>Show more locations</button></aside></div>
+<div class="atlas-main" id="atlas-main"><div class="atlas-map"><svg id="atlas-svg" tabindex="0" role="group" aria-label="Interactive community location coordinate grid for the fictional Leonida. Use arrow keys to pan and plus or minus to zoom. Locations also appear in the accessible list." viewBox="148 176 540 642"><rect width="1024" height="1024" fill="#121a24"/><g id="atlas-grid" aria-hidden="true"></g><g id="atlas-labels"></g><g id="atlas-pins"></g></svg><div class="map-tools"><button type="button" id="atlas-in" aria-label="Zoom in">+</button><button type="button" id="atlas-out" aria-label="Zoom out">−</button><button type="button" id="atlas-home" aria-label="Reset map view">⌂</button></div><div class="map-caption"><span>Community coordinate grid · drag to pan</span><a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map · CC BY 4.0</a></div></div><aside class="atlas-sidebar"><div class="atlas-detail" id="atlas-detail" tabindex="-1" aria-live="polite"><h3>Select a location</h3><p>Click a map pin or pick a location from the list.</p></div><div id="atlas-summary" role="status" aria-live="polite" class="map-summary">Loading map data…</div><ol class="atlas-list" id="atlas-list"></ol><button id="atlas-more" type="button" hidden>Show more locations</button></aside></div>
 <div class="atlas-credits">Community location coordinates: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map (fbritoferreira and contributors)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Glitch Quarry groups the reported in-game locations on an original coordinate grid, not a game-map image. For coastline and roads, <a href="https://gta6.fbritoferreira.com/" target="_blank" rel="noopener noreferrer">view the source community atlas</a>. Snapshot 30 December 2026. Card pickup descriptions are selected and reformatted community contributions from the same CC BY 4.0 dataset, not independently verified walkthroughs. Locations, including card pickup spots, are not a count of unique collectibles. No Rockstar screenshots, original map image, real-world addresses or player data are included. GTA and Leonida belong to their respective owners; independent fan tool, not endorsed by Rockstar or Take-Two. Progress is stored on this device only.</div>`;
 const svg=byId('atlas-svg'), pins=byId('atlas-pins'), list=byId('atlas-list');
 function el(tag,attrs={},text=''){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text)e.textContent=text;return e}
@@ -110,18 +110,82 @@ function setView(v){const w=Math.min(initial.w*1.35,Math.max(16,v.w));const h=w*
 function zoom(f,cx=view.x+view.w/2,cy=view.y+view.h/2){setView({x:cx-(cx-view.x)*f,y:cy-(cy-view.y)*f,w:view.w*f})}
 function focusMarker(m){const w=m.group==='cards'?Math.max(72,Math.min(view.w,110)):Math.min(view.w,58),h=w*initial.h/initial.w;setView({x:m.x-w/2,y:m.y-h/2,w})}
 function markerColor(m){return categories[m.group][1]}
+// Keep the same community coordinates. Measure actual SVG screen scale so circles,
+// labels and strokes never balloon when zooming into a tiny world-coordinate window.
+function mapScale(){
+ const rect=svg.getBoundingClientRect();
+ return Math.max(view.w/(rect.width||480),view.h/(rect.height||570));
+}
+function clusterVisible(items,v,scale,spacing,selectedId){
+ const threshold=scale*spacing, buckets=new Map(), groups=[];
+ const ordered=items.filter(m=>m.id!==selectedId&&m.x>=v.x&&m.x<=v.x+v.w&&m.y>=v.y&&m.y<=v.y+v.h)
+  .sort((a,b)=>a.y-b.y||a.x-b.x||a.id.localeCompare(b.id));
+ const key=(x,y)=>x+':'+y;
+ for(const m of ordered){
+  const gx=Math.floor(m.x/threshold),gy=Math.floor(m.y/threshold);
+  let best=null,bestDistance=threshold*threshold;
+  for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){
+   const group=buckets.get(key(gx+dx,gy+dy));
+   if(!group)continue;
+   for(const g of group){const d=(m.x-g.x)**2+(m.y-g.y)**2;if(d<bestDistance){best=g;bestDistance=d}}
+  }
+  if(best){best.members.push(m);continue}
+  // Anchors never move when members join, guaranteeing minimum screen separation.
+  const g={x:m.x,y:m.y,members:[m]};groups.push(g);
+  const cell=key(gx,gy);if(!buckets.has(cell))buckets.set(cell,[]);buckets.get(cell).push(g);
+ }
+ return groups;
+}
+let visibleClusters=[];
+function drawGrid(scale){
+ const grid=byId('atlas-grid');grid.replaceChildren();
+ const step=[1,2,5,10,25,50,100].find(n=>n/scale>=88)||100;
+ const left=Math.max(0,view.x),right=Math.min(1024,view.x+view.w),top=Math.max(0,view.y),bottom=Math.min(1024,view.y+view.h);
+ if(right<left||bottom<top)return;
+ const line=(x1,y1,x2,y2)=>el('line',{x1,y1,x2,y2,stroke:'#334557','stroke-width':'1','vector-effect':'non-scaling-stroke',opacity:'.65'});
+ for(let x=Math.ceil(left/step)*step;x<=right+1e-8;x+=step)grid.append(line(x,top,x,bottom));
+ for(let y=Math.ceil(top/step)*step;y<=bottom+1e-8;y+=step)grid.append(line(left,y,right,y));
+}
 function drawPins(){
  if(!data.length)return;
- const items=filtered(),s=view.w/540,r=Math.max(.16,5.1*s),cell=Math.max(.6,20*s),buckets=new Map();
- byId('atlas-labels').replaceChildren();for(const l of labels){if(l.x>=view.x-10&&l.x<=view.x+view.w+10&&l.y>=view.y-10&&l.y<=view.y+view.h+10){byId('atlas-labels').append(el('text',{x:l.x,y:l.y,'font-size':Math.max(1.2,8.7*s),class:'map-label'},l.name))}}
- pins.replaceChildren();
- for(const m of items){if(m.x<view.x-r*2||m.x>view.x+view.w+r*2||m.y<view.y-r*2||m.y>view.y+view.h+r*2)continue;const key=Math.floor(m.x/cell)+':'+Math.floor(m.y/cell);if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(m)}
- for(const a of buckets.values()){
-  const m=a[0];if(a.length===1){const g=el('g',{class:'map-marker'+(m.id===selected?' selected':'')+(found.has(m.id)?' found':''),transform:`translate(${m.x} ${m.y})`,'data-pin':m.id});
-  g.append(el('circle',{r,fill:markerColor(m),stroke:'#111820','stroke-width':Math.max(.18,.8*s)}),el('title',{},m.name));pins.append(g)
-  }else{const x=a.reduce((n,m)=>n+m.x,0)/a.length,y=a.reduce((n,m)=>n+m.y,0)/a.length;const size=r*(a.length>99?1.9:1.45);const g=el('g',{class:'map-marker cluster',transform:`translate(${x} ${y})`,'data-cluster':x+','+y,'data-first':a[0].id});g.append(el('circle',{r:size,fill:'#a72b45'}),el('text',{'font-size':Math.max(.45,6.8*s),class:'pintext'},String(a.length)));pins.append(g)}
+ const items=filtered(),scale=mapScale(),r=4.6*scale,spacing=group==='all'?43:34;
+ drawGrid(scale);
+ const labelNode=byId('atlas-labels'),placedLabels=[];labelNode.replaceChildren();
+ for(const l of labels){
+  if(l.x<view.x||l.x>view.x+view.w||l.y<view.y||l.y>view.y+view.h)continue;
+  if(placedLabels.some(x=>Math.abs(x.x-l.x)<82*scale&&Math.abs(x.y-l.y)<21*scale))continue;
+  placedLabels.push(l);
+  labelNode.append(el('text',{x:l.x,y:l.y,'font-size':11*scale,'stroke-width':2.2*scale,class:'map-label'},l.name));
  }
- if(selected){const m=data.find(x=>x.id===selected);if(m&&items.some(x=>x.id===m.id)){const g=el('g',{class:'map-marker selected',transform:`translate(${m.x} ${m.y})`,'data-pin':m.id});g.append(el('circle',{r:r*1.5,fill:'none',stroke:'#fff','stroke-width':Math.max(.15,.55*s)}),el('circle',{r:r*.6,fill:markerColor(m),stroke:'#fff','stroke-width':Math.max(.15,.5*s)}));pins.append(g)}}
+ pins.replaceChildren();visibleClusters=[];
+ const groups=clusterVisible(items,view,scale,spacing,selected);
+ for(const groupEntry of groups){
+  const members=groupEntry.members,m=members[0],x=groupEntry.x,y=groupEntry.y;
+  if(members.length===1){
+   const g=el('g',{class:'map-marker'+(found.has(m.id)?' found':''),transform:'translate('+m.x+' '+m.y+')','data-pin':m.id});
+   g.append(el('circle',{r,fill:markerColor(m),stroke:'#0b1018','stroke-width':'1.2','vector-effect':'non-scaling-stroke'}),el('title',{},m.name));pins.append(g);
+  }else{
+   const color=group==='all'?'#a9b6c8':markerColor(m),size=(members.length>=100?13:members.length>=10?11.8:10.5)*scale;
+   const index=visibleClusters.length;visibleClusters.push(members);
+   const g=el('g',{class:'map-marker cluster',transform:'translate('+x+' '+y+')','data-cluster':String(index)});
+   g.append(el('circle',{r:size,fill:'#19232f',stroke:color,'stroke-width':'1.7','vector-effect':'non-scaling-stroke'}),el('text',{'font-size':(members.length>=100?9:10.5)*scale,class:'pintext'},String(members.length)),el('title',{},members.length+' nearby locations — click to zoom'));
+   pins.append(g);
+  }
+ }
+ if(selected){
+  const m=items.find(x=>x.id===selected);
+  if(m){const g=el('g',{class:'map-marker selected',transform:'translate('+m.x+' '+m.y+')','data-pin':m.id});g.append(el('circle',{r:9.2*scale,fill:'#121a24',stroke:'#ff4865','stroke-width':'2','vector-effect':'non-scaling-stroke'}),el('circle',{r:4.4*scale,fill:markerColor(m),stroke:'#f1f3f6','stroke-width':'1','vector-effect':'non-scaling-stroke'}),el('title',{},m.name));pins.append(g)}
+ }
+}
+function openCluster(members){
+ if(!members?.length)return;
+ if(view.w>16.1){
+  const x=members.reduce((n,m)=>n+m.x,0)/members.length,y=members.reduce((n,m)=>n+m.y,0)/members.length,w=Math.max(16,view.w*.45);
+  setView({x:x-w/2,y:y-w*initial.h/initial.w/2,w});return;
+ }
+ // At maximum zoom, coincident locations must remain individually reachable.
+ showDetail(null);
+ byId('atlas-detail').innerHTML='<h3>'+members.length+' locations here</h3><p>Pick the exact location you want to inspect.</p><div class="atlas-cluster-members">'+members.map(m=>'<button data-location="'+esc(m.id)+'" type="button">'+esc(m.name)+'<small>'+esc(categories[m.group][0])+' · '+esc(m.area||'Leonida')+'</small></button>').join('')+'</div>';
 }
 // Load supplemental evidence only for known IDs. Preserve the existing map and progress.
 const guidance=window.GQMapGuidance?.create({path,game:'gta-6',onUpdate:()=>{const marker=data.find(m=>m.id===selected);if(marker){showDetail(marker);drawCardSelectors()}}});
@@ -168,7 +232,8 @@ byId('atlas-hide').addEventListener('change',e=>{hide=e.target.checked;limit=40;
 svg.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('[data-pin],[data-cluster]'))return;drag={x:e.clientX,y:e.clientY,v:{...view}};changed=false;svg.setPointerCapture(e.pointerId)});
 svg.addEventListener('pointermove',e=>{if(!drag)return;const rect=svg.getBoundingClientRect(),scale=Math.max(view.w/rect.width,view.h/rect.height);if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>4){changed=true;svg.classList.add('dragging')}setView({x:drag.v.x-(e.clientX-drag.x)*scale,y:drag.v.y-(e.clientY-drag.y)*scale,w:drag.v.w})});
 for(const k of ['pointerup','pointercancel'])svg.addEventListener(k,()=>{drag=null;svg.classList.remove('dragging')});
-svg.addEventListener('click',e=>{if(changed){changed=false;return}const p=e.target.closest('[data-pin],[data-cluster]');if(!p)return;if(p.dataset.pin)select(data.find(m=>m.id===p.dataset.pin));else if(view.w<=16.1)select(data.find(m=>m.id===p.dataset.first));else{const [x,y]=p.dataset.cluster.split(',').map(Number),w=Math.max(16,view.w*.42);setView({x:x-w/2,y:y-w*initial.h/initial.w/2,w})}});
+svg.addEventListener('click',e=>{if(changed){changed=false;return}const p=e.target.closest('[data-pin],[data-cluster]');if(!p)return;if(p.dataset.pin)select(data.find(m=>m.id===p.dataset.pin));else openCluster(visibleClusters[Number(p.dataset.cluster)])});
+if(typeof ResizeObserver==='function'){new ResizeObserver(()=>drawPins()).observe(svg)}else window.addEventListener('resize',drawPins);
 svg.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();zoom(e.deltaY>0?1.32:.76)},{passive:false});
 svg.addEventListener('keydown',e=>{const d=view.w*.12;if(e.key==='+'||e.key==='=')zoom(.65);else if(e.key==='-')zoom(1.5);else if(e.key==='ArrowLeft')setView({...view,x:view.x-d});else if(e.key==='ArrowRight')setView({...view,x:view.x+d});else if(e.key==='ArrowUp')setView({...view,y:view.y-d});else if(e.key==='ArrowDown')setView({...view,y:view.y+d});else return;e.preventDefault()});
 fetch(path+'locations.json').then(r=>{if(!r.ok)throw Error('map data unavailable');return r.json()}).then(doc=>{if(!Array.isArray(doc.markers))throw Error('bad data');data=doc.markers.filter(m=>categories[m.group]&&m.group!=='all'&&typeof m.id==='string'&&Number.isFinite(m.x)&&Number.isFinite(m.y)).map(m=>({...m,search:norm([m.name,m.type,m.area,categories[m.group][0],m.group==='kirk'?'Kirk skunk ape bigfoot':m.group==='vehicles'?'car cars vehicle':m.group==='cards'?'collectible cards':m.group].join(' '))}));labels=doc.labels||[];const areas=[...new Set(data.map(m=>m.area).filter(Boolean))].sort();byId('atlas-area').innerHTML='<option value="">All areas</option>'+areas.map(a=>`<option value="${esc(a)}">${esc(a)}</option>`).join('');guidance?.load(data.map(m=>m.id));loadCards();loadBanks();catButtons();setView(initial);drawList()}).catch(()=>{byId('atlas-summary').textContent='Map data could not load. Refresh the page to try again.'});

@@ -1,0 +1,34 @@
+.gq-clips main{max-width:1180px}
+.gq-clips .clips-hero{margin:0 0 34px;border-radius:14px}
+.gq-clips .clips-hero h1{font-size:clamp(42px,8vw,82px);margin:18px 0}
+.gq-clips .clips-hero p{max-width:540px;font-size:clamp(16px,2.4vw,20px)}
+.gq-clips .clips-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.gq-clips .clips-heading label{min-width:min(100%,240px);font-size:14px;color:#c5c6cf}
+.gq-clips .clips-heading select{margin:6px 0 0}
+.gq-clips .clips-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.gq-clips .clips-card{display:flex;flex-direction:column;gap:7px;min-width:0}
+.gq-clips .clips-card h3{margin:3px 0;overflow-wrap:anywhere;line-height:1.28}
+.gq-clips .clips-card p{margin:2px 0;overflow-wrap:anywhere}
+.gq-clips .clips-card .clips-watch{align-self:start;margin:5px 0;min-height:44px}
+.gq-clips .clips-art{background:radial-gradient(ellipse at 68% 32%,#673148,#15151a 70%);border:1px solid #63303e;min-height:108px;display:grid;place-items:center;border-radius:10px;overflow:hidden}
+.gq-clips .clips-art span{color:white;font-weight:900;background:#c9213c;padding:10px 15px;border-radius:8px;line-height:1}
+.gq-clips .clips-tag{color:#ff8190;font-family:system-ui,sans-serif;font-weight:750;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.gq-clips .clips-secondary{background:#24252d;border:1px solid #3b3d47;min-height:44px}
+.gq-clips .clips-secondary:hover{background:#353643}
+.gq-clips #clip-more{margin-top:16px}
+.gq-clips #clip-submit{max-width:640px;margin-top:16px}
+.gq-clips input:not([type=checkbox]),.gq-clips select{font-size:16px;min-height:44px}
+.gq-clips .clips-check{display:flex;align-items:flex-start;gap:12px;line-height:1.5;margin:12px 0 18px;font-size:14px;color:#dedee5}
+.gq-clips .clips-check input[type=checkbox]{width:22px;height:22px;flex:0 0 22px;margin:0}
+.gq-clips .clips-row{border-top:1px solid #41414a;padding:14px 0;overflow-wrap:anywhere}
+.gq-clips .clips-row h4{margin:4px 0;font-size:17px}
+.gq-clips .clips-row p{margin:4px 0}
+.gq-clips .clips-row button,.gq-clips .clips-row a.btn{margin:5px 6px 5px 0;min-height:44px}
+.gq-clips .clips-card details{margin-top:auto;border-top:1px solid #373740;padding-top:11px}
+.gq-clips .clips-card summary{cursor:pointer;min-height:30px}
+.gq-clips #clip-account-status,.gq-clips #clip-feed-status,.gq-clips #clip-submit-status,.gq-clips #clip-mod-status{min-height:22px}
+.gq-clips [hidden]{display:none!important}
+.gq-clips button:disabled,.gq-clips select:disabled{opacity:.55;cursor:not-allowed}
+.gq-clips nav a[aria-current=page]{color:#ff5368}
+.gq-clips button,.gq-clips .btn{min-height:44px}
+@media(max-width:600px){.gq-clips .clips-heading label{width:100%}.gq-clips .panel{padding:16px}.gq-clips header nav{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;justify-content:flex-start}.gq-clips .clips-hero{padding:35px 20px}}

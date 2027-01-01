@@ -35,12 +35,24 @@ function articleSnapshotLink(id){
  return typeof p==='string'&&/^(news|guides)\/[a-z0-9-]+\/$/.test(p)?'<a class="snapshot-link" href="/'+esc(p)+'">Full article page ↗</a>':'';
 }
 function articleShareURL(id){const url=new URL('https://glitchquarry.com/');url.searchParams.set('article',id.toLowerCase());url.hash='news';return url.href}
+// Database content is plain text. Preserve paragraphs and short uppercase headings without interpreting HTML.
+function articleBodyMarkup(raw){
+ return String(raw??'').replace(/\\n/g,'\n').replace(/\r\n?/g,'\n').split(/\n\s*\n/).filter(p=>p.trim()).map(block=>{
+  const lines=block.trim().split('\n'),first=lines[0].trim();
+  const headingText=first.replace(/\bx\d+\b/g,m=>m.toUpperCase());
+  const heading=first.length<=100&&/[A-Z]{3}/.test(first)&&headingText===headingText.toUpperCase()&&!/^HTTPS?:/i.test(first);
+  const paragraph=values=>values.length?'<p>'+values.map(esc).join('<br>')+'</p>':'';
+  return heading?'<h3>'+esc(first)+'</h3>'+paragraph(lines.slice(1)):paragraph(lines);
+ }).join('');
+}
 function openArticle(id,request=null){
  if(!validArticleId(id))return false;
  const post=(data.news_posts||[]).find(p=>isPublishedNews(p)&&p.id.toLowerCase()===id.toLowerCase());
  if(!post)return false;
  const url=articleShareURL(post.id);
- modal(`<h2 id="article-dialog-title">${esc(post.title)}</h2>${img(post.image_url)}<p>${esc(post.summary)}</p><div class="article-share"><label for="article-share-url">Share this article</label><div class="article-share-controls"><input type="url" id="article-share-url" readonly value="${esc(url)}"><button type="button" id="article-share-copy">Copy link</button></div><p id="article-share-status" role="status" aria-live="polite"></p></div><pre>${esc(post.body)}</pre>${link(post.source_url)} ${articleSnapshotLink(post.id)}`);
+ const published=new Date(post.published_at);
+ const date=published.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+ modal(`<h2 id="article-dialog-title">${esc(post.title)}</h2><p class="article-published">Published <time datetime="${esc(published.toISOString())}">${esc(date)}</time></p>${img(post.image_url)}<p class="article-lead">${esc(post.summary)}</p><div class="article-body">${articleBodyMarkup(post.body)}</div>${link(post.source_url)} ${articleSnapshotLink(post.id)}<div class="article-copy-actions"><button type="button" id="article-share-copy" aria-label="Copy article link">Copy link</button><span id="article-share-status" class="article-copy-status" role="status" aria-live="polite"></span><input class="article-copy-fallback" type="url" id="article-share-url" aria-label="Article link for manual copy" readonly hidden value="${esc(url)}"></div>`);
  const dialog=$('modal'),state={request};
  activeArticle=state;dialog.setAttribute('aria-labelledby','article-dialog-title');
  const field=$('article-share-url'),status=$('article-share-status');
@@ -52,7 +64,7 @@ function openArticle(id,request=null){
    if(activeArticle===state&&dialog.open)status.textContent='Article link copied.';
   }catch{
    if(activeArticle!==state||!dialog.open)return;
-   field.focus();field.select();
+   field.hidden=false;field.focus();field.select();
    status.textContent='Link selected. Copy it manually.';
   }
  };
@@ -236,6 +248,7 @@ function quarryAccountChanged(){
  const uid=user?.id||null;
  if(uid===quarry.owner)return;
  if(quarry.owner&&quarry.owner!==uid)clearQuarryIntent();
+ qTodayReset();qTodayLandingPending=false;
  quarry.owner=uid;quarry.epoch++;quarry.read++;quarry.loaded=false;quarry.busy=false;quarry.followed=[];quarry.tracking=[];quarry.events=[];quarry.bookmarks=[];quarry.prefs={...Q_DEFAULT_PREFS};quarry.limit=8;quarry.notice='';
  for(const id of ['quarry-followed','quarry-games','quarry-rewards','quarry-intel','quarry-meta','quarry-bookmarks','quarry-alerts','quarry-alert-feed','bookmarks'])$(id).innerHTML='';
  $('quarry-games').hidden=true;$('quarry-manage').setAttribute('aria-expanded','false');
@@ -259,6 +272,7 @@ async function quarryRefresh(){
   quarry.tracking=result[1].data||[];quarry.events=result[2].data||[];
   const prefs=result[3].data?.[0]||{};quarry.prefs=Object.fromEntries(Object.keys(Q_DEFAULT_PREFS).map(k=>[k,prefs[k]===true]));
   quarry.loaded=true;quarry.notice='';quarryRender();
+  if(qTodayLandingPending){qTodayLandingPending=false;if(!location.hash&&!location.search&&window.scrollY<100&&!$('modal').open)qTodayLand();}
  }catch{if(quarryCurrent(uid,epoch)&&request===quarry.read){quarry.loaded=false;quarry.notice='Could not load your dashboard. Please refresh and try again.';quarryRender()}}
 }
 function quarryRewardRows(){
@@ -289,20 +303,108 @@ function quarryBookmarkMarkup(){
   return qRow('Saved item','Not currently available in the public feed.',`<button data-remove="${esc(b.id)}">Remove</button>`);
  }).join('')||empty('Save guides or META lists as you explore the site.');
 }
+// Today's Intel is derived from published content and the existing, owner-only My Quarry data.
+const Q_TODAY_PAGE=8,Q_TODAY_RECENT=7*86400000,Q_TODAY_SOON=48*3600000;
+let qTodayFilter='all',qTodayLimit=Q_TODAY_PAGE,qTodayLandingPending=false,qTodayGame='';
+function qTodayDate(value){const time=Date.parse(value);return Number.isFinite(time)?new Date(time).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZoneName:'short'}):''}
+function qTodayModel(now=Date.now()){
+ const followed=new Set(quarry.followed.filter(slug=>!qTodayGame||slug===qTodayGame)),rewards=quarryRewardRows().filter(r=>followed.has(r.game)&&!r.closed);
+ const active=rewards.filter(r=>!r.upcoming),claimed=active.filter(r=>r.state==='claimed');
+ const urgent=r=>!r.upcoming&&r.state!=='claimed'&&Number.isFinite(Date.parse(r.deadline))&&Date.parse(r.deadline)>now&&Date.parse(r.deadline)-now<=Q_TODAY_SOON;
+ const eventIds=new Set(rewards.filter(r=>r.kind==='event').map(r=>r.id));
+ const rows=rewards.map(r=>{
+  const badge=r.state==='claimed'?'Claimed':r.upcoming?'Upcoming':urgent(r)?'Ending soon':r.kind==='code'?'Redeem code':'Reward event';
+  const date=qTodayDate(r.deadline),start=r.upcoming?qTodayDate(quarry.events.find(e=>e.news_post_id===r.id)?.starts_at):'',details=r.verification+(start?' · Starts '+start:'')+(date?' · Ends '+date:' · End time not confirmed');
+  return {...r,type:r.kind==='event'?'event':'reward',badge,details,urgent:urgent(r),priority:r.state==='claimed'?5:urgent(r)?0:r.state==='saved'?1:r.upcoming?2:r.kind==='event'?2:4,sortDate:Date.parse(r.deadline)||Infinity};
+ });
+ for(const p of qNews()){
+  const published=Date.parse(p.published_at);
+  if(!followed.has(p.game_slug)||eventIds.has(p.id)||!Number.isFinite(published)||published>now||now-published>Q_TODAY_RECENT)continue;
+  rows.push({id:p.id,key:'post:'+p.id,kind:'post',type:'update',title:p.title,info:p.summary,game:p.game_slug,badge:p.category==='guide'?'Guide':p.category==='patch'?'Patch update':'News',details:'Published '+qTodayDate(p.published_at),priority:3,sortDate:-published});
+ }
+ for(const t of qTiers()){
+  const reviewed=Date.parse(t.updated_at||t.published_at);
+  if(!followed.has(t.game_slug)||!hasGameMeta(t.game_slug)||!Number.isFinite(reviewed)||reviewed>now||now-reviewed>Q_TODAY_RECENT)continue;
+  rows.push({id:t.id,key:'tier:'+t.id,kind:'tier',type:'update',title:t.title,info:'Review the current ranked picks and build recommendations.',game:t.game_slug,badge:'META review',details:'Updated '+qTodayDate(t.updated_at||t.published_at),priority:3,sortDate:-reviewed});
+ }
+ rows.sort((a,b)=>a.priority-b.priority||a.sortDate-b.sortDate||String(a.title).localeCompare(String(b.title)));
+ return {rows,urgent:rewards.filter(urgent).length,rewards:active.length-claimed.length,claimed:claimed.length,total:active.length,followed:followed.size};
+}
+function qTodayCard(r){
+ const status=r.state==='claimed',meta=esc(qGameName(r.game))+' · '+esc(r.details||'');
+ const saved=quarry.bookmarks.some(b=>r.kind==='post'?b.news_post_id===r.id:r.kind==='tier'&&b.tier_list_id===r.id);
+ const saveButton=kind=>saved?'<button type="button" disabled>Saved</button>':'<button data-save="'+kind+':'+esc(r.id)+'">Save</button>';
+ const actions=r.kind==='post'?'<button data-post="'+esc(r.id)+'">Read update</button> '+saveButton('news_post_id'):r.kind==='tier'?'<button data-game="'+esc(r.game)+'">Open META</button> '+saveButton('tier_list_id'):
+ (r.kind==='event'?'<button data-post="'+esc(r.id)+'">Details</button>':link(r.source)+' <button data-copy="'+esc(r.title)+'">Copy code</button>')+
+ (!r.upcoming?(status?'':' <button class="q-today-secondary" type="button" data-q-track="'+esc(r.key)+'" data-q-state="'+(r.state==='saved'?'clear':'saved')+'" '+(quarry.busy?'disabled':'')+'>'+ (r.state==='saved'?'Unsave':'Save')+'</button>')+' <button type="button" data-q-track="'+esc(r.key)+'" data-q-state="'+(status?'clear':'claimed')+'" '+(quarry.busy?'disabled':'')+'>'+(status?'Undo claimed':'Mark claimed')+'</button>':'');
+ const icon=r.kind==='code'?'◇':r.kind==='event'?'◷':r.kind==='tier'?'≋':'▤';
+ return '<article class="q-today-row '+(status?'q-today-done':'')+'"><span class="q-today-icon" aria-hidden="true">'+icon+'</span><div><div class="q-today-tag '+(r.urgent?'urgent':status?'done':r.type==='update'?'update':'reward')+'">'+esc(r.badge)+'</div><h4>'+esc(r.title)+'</h4><p class="q-today-meta">'+meta+'</p><p>'+esc(r.info||'')+'</p></div><div class="q-today-actions">'+actions+'</div></article>';
+}
+function qTodayReset(){
+ qTodayFilter='all';qTodayLimit=Q_TODAY_PAGE;qTodayGame='';
+ $('quarry-today').hidden=true;
+ $('q-today-list').innerHTML='';$('q-today-score').textContent='';$('q-today-urgent').textContent='';$('q-today-rewards').textContent='';$('q-today-followed').textContent='';$('q-today-count').textContent='';$('q-today-date').textContent='';$('q-today-bar').style.width='0%';$('q-today-progress').setAttribute('aria-valuenow','0');
+ $('q-today-more').hidden=true;
+}
+function qTodayRender(){
+ if(!quarry.owner||!quarry.loaded){qTodayReset();return}
+ const model=qTodayModel();
+ $('quarry-today').hidden=false;
+ $('q-today-date').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+ $('q-today-score').textContent=model.claimed+'/'+model.total;
+ const progress=model.total?Math.round(model.claimed*100/model.total):0;
+ $('q-today-bar').style.width=progress+'%';$('q-today-progress').setAttribute('aria-valuenow',String(progress));
+ $('q-today-urgent').textContent=model.urgent;$('q-today-rewards').textContent=model.rewards;$('q-today-followed').textContent=model.followed;
+ const filtered=model.rows.filter(r=>qTodayFilter==='done'?r.state==='claimed':r.state!=='claimed'&&(qTodayFilter==='all'||(qTodayFilter==='reward'&&(r.type==='reward'||r.type==='event'))||r.type===qTodayFilter));
+ $('q-today-list').innerHTML=filtered.slice(0,qTodayLimit).map(qTodayCard).join('')||empty(model.followed?'No matching intel right now. Check another tab or return for the next update.':'Choose your games using Manage my games to build your personal feed.');
+ $('q-today-count').textContent=filtered.length?'Showing '+Math.min(qTodayLimit,filtered.length)+' of '+filtered.length+' items':'';
+ $('q-today-more').hidden=filtered.length<=qTodayLimit;
+ for(const b of $('quarry-today').querySelectorAll('[data-q-today-filter]'))b.setAttribute('aria-pressed',String(b.dataset.qTodayFilter===qTodayFilter));
+}
+$('q-today-more').onclick=()=>{qTodayLimit+=Q_TODAY_PAGE;qTodayRender()};
+$('quarry-today').addEventListener('click',event=>{const b=event.target.closest('[data-q-today-filter]');if(!b)return;const k=b.dataset.qTodayFilter;if(!['all','reward','event','update','done'].includes(k))return;qTodayFilter=k;qTodayLimit=Q_TODAY_PAGE;qTodayRender();});
+function qTodayLand(){requestAnimationFrame(()=>{if(user&&quarry.owner===user.id&&!$('quarry-member').hidden)$('my-quarry').scrollIntoView({block:'start'})})}
+
+// Favourites share the existing signed-in My Quarry follow records and guest resume flow.
+function qFavouriteState(slug){
+ const signed=!!user,owned=signed&&quarry.owner===user.id,ready=owned&&quarry.loaded;
+ return {pressed:!!(ready&&quarry.followed.includes(slug)),disabled:signed&&(!ready||quarry.busy),title:!signed?'Sign in to add to favourites':!ready?'Loading your favourites':quarry.busy?'Saving your favourites':''};
+}
+function qFavouriteButton(g){
+ const s=qFavouriteState(g.slug);
+ return '<button type="button" class="q-favourite" data-q-card-favourite data-q-follow="'+esc(g.slug)+'" aria-pressed="'+s.pressed+'" aria-label="Favourite '+esc(g.name)+'" title="'+esc(s.title||(s.pressed?'Remove favourite':'Add to favourites'))+'" '+(s.disabled?'disabled':'')+'>'+'<svg class="q-favourite-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2 15.05 8.35 21.85 9.34 16.93 14.13 18.09 20.9 12 17.7 5.91 20.9 7.07 14.13 2.15 9.34 8.95 8.35Z"/></svg><span class="q-favourite-label">'+(s.pressed?'Remove favourite':'Add to favourites')+'</span></button>';
+}
+function qSyncFavouriteButtons(){
+ const cards=$('gamecards');if(!cards?.querySelectorAll)return;
+ for(const b of cards.querySelectorAll('[data-q-card-favourite]')){
+  const s=qFavouriteState(b.dataset.qFollow);
+  b.setAttribute('aria-pressed',String(s.pressed));
+  const label=b.querySelector?.('.q-favourite-label');if(label)label.textContent=s.pressed?'Remove favourite':'Add to favourites';
+  b.disabled=s.disabled;
+  b.title=s.title||(s.pressed?'Remove favourite':'Add to favourites');
+ }
+}
+
 function quarryRender(){
+ qSyncFavouriteButtons();
  const uid=quarry.owner;
  $('quarry-guest').hidden=!!uid;$('quarry-member').hidden=!uid;
  $('quarry-guest-games').innerHTML='';
  renderQuarryIntent();
- if(!uid)return;
+ if(!uid){qTodayReset();return;}
+ if(qTodayGame&&!quarry.followed.includes(qTodayGame))qTodayGame='';
+ qTodayRender();
  $('quarry-status').textContent=quarry.notice||(!quarry.loaded?'Loading your personal dashboard…':'');
  $('quarry-bookmarks').innerHTML=quarryBookmarkMarkup();
  $('quarry-manage').disabled=!quarry.loaded||quarry.busy;
  if(!quarry.loaded){for(const id of ['quarry-followed','quarry-games','quarry-rewards','quarry-intel','quarry-meta','quarry-alerts','quarry-alert-feed'])$(id).innerHTML='';$('quarry-more').hidden=true;return;}
  const followed=new Set(quarry.followed),games=qGames();
- $('quarry-followed').innerHTML=games.filter(g=>followed.has(g.slug)).map(g=>`<span>${esc(g.name)}</span>`).join('')||'<p>Choose your favourite games to get started.</p>';
+ const followedGames=games.filter(g=>followed.has(g.slug));
+ const gameFilter=(slug,label)=>`<button class="q-game-filter" type="button" data-q-feed-game="${esc(slug)}" aria-pressed="${qTodayGame===slug}">${esc(label)}</button>`;
+ $('quarry-followed').innerHTML=followedGames.length?gameFilter('','All my games')+followedGames.map(g=>gameFilter(g.slug,g.name)).join('')+(qTodayGame&&/^[a-z0-9-]+$/.test(qTodayGame)&&window.GQ_SEO_GAMES?.includes(qTodayGame)?`<a class="q-game-shortcut" href="/games/${esc(qTodayGame)}/">Open ${esc(qGameName(qTodayGame))} hub ↗</a>`:''):'<p>Choose your favourite games to get started.</p>';
+ const inFeed=slug=>!qTodayGame||slug===qTodayGame;
  $('quarry-games').innerHTML=games.map(g=>`<button type="button" data-q-follow="${esc(g.slug)}" aria-pressed="${followed.has(g.slug)}" ${quarry.busy?'disabled':''}>${esc(g.name)}</button>`).join('');
- const rows=quarryRewardRows();
+ const rows=quarryRewardRows().filter(r=>inFeed(r.game));
  $('quarry-rewards').innerHTML=rows.slice(0,quarry.limit).map(r=>{
   const status=r.closed?(r.state==='claimed'?'Claimed · offer ended':'Offer ended'):r.state==='claimed'?'Claimed':r.upcoming?'Upcoming':r.state==='saved'?'Saved':'To check';
   const deadline=r.deadline&&Number.isFinite(Date.parse(r.deadline))?'Ends '+new Date(r.deadline).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZoneName:'short'}):'End time not confirmed';
@@ -311,9 +413,9 @@ function quarryRender(){
   return qRow(r.title,qGameName(r.game)+' · '+status+' · '+deadline+' · '+r.verification+' · '+r.info,open+' '+buttons);
  }).join('')||empty('Follow games to see relevant reward opportunities. Nothing is marked claimed until you do it yourself.');
  $('quarry-more').hidden=rows.length<=quarry.limit;
- const news=qNews().filter(p=>followed.has(p.game_slug)).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at));
+ const news=qNews().filter(p=>followed.has(p.game_slug)&&inFeed(p.game_slug)).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at));
  $('quarry-intel').innerHTML=news.slice(0,6).map(p=>qRow(p.title,qGameName(p.game_slug),`<button data-post="${esc(p.id)}">Read more</button>`)).join('')||empty('Follow games to personalise your news.');
- $('quarry-meta').innerHTML=qTiers().filter(t=>followed.has(t.game_slug)&&hasGameMeta(t.game_slug)).sort((a,b)=>Date.parse(b.updated_at||b.published_at)-Date.parse(a.updated_at||a.published_at)).slice(0,4).map(t=>qRow(t.title,qGameName(t.game_slug),`<button data-game="${esc(t.game_slug)}">Open META</button>`)).join('')||empty('META lists for followed games will appear here.');
+ $('quarry-meta').innerHTML=qTiers().filter(t=>followed.has(t.game_slug)&&inFeed(t.game_slug)&&hasGameMeta(t.game_slug)).sort((a,b)=>Date.parse(b.updated_at||b.published_at)-Date.parse(a.updated_at||a.published_at)).slice(0,4).map(t=>qRow(t.title,qGameName(t.game_slug),`<button data-game="${esc(t.game_slug)}">Open META</button>`)).join('')||empty('META lists for followed games will appear here.');
  $('quarry-alerts').innerHTML=[['rewards','Reward reminders'],['patches','Patch updates'],['major_news','Game news']].map(([key,label])=>`<label class="quarry-alert-option"><input type="checkbox" data-q-pref="${key}" ${quarry.prefs[key]?'checked':''} ${quarry.busy?'disabled':''}>${label}</label>`).join('');
  const alerts=[];
  if(quarry.prefs.rewards)for(const r of rows.filter(r=>!r.closed&&!r.upcoming&&r.state!=='claimed').slice(0,3))alerts.push(qRow(r.title,'Reward to check'));
@@ -335,6 +437,12 @@ async function quarryMutate(action){
 $('quarry-signin').onclick=()=>auth();
 $('quarry-manage').onclick=()=>{const panel=$('quarry-games');panel.hidden=!panel.hidden;$('quarry-manage').setAttribute('aria-expanded',String(!panel.hidden));};
 $('quarry-more').onclick=()=>{quarry.limit+=8;quarryRender()};
+$('quarry-followed').addEventListener('click',e=>{
+ const b=e.target.closest('[data-q-feed-game]');if(!b||!quarry.owner||!quarry.loaded)return;
+ const slug=b.dataset.qFeedGame;if(slug&&!quarry.followed.includes(slug))return;
+ qTodayGame=slug;qTodayFilter='all';qTodayLimit=Q_TODAY_PAGE;quarry.limit=8;quarryRender();
+ const next=[...$('quarry-followed').querySelectorAll('[data-q-feed-game]')].find(el=>el.dataset.qFeedGame===slug);next?.focus({preventScroll:true});
+});
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-q-follow],[data-q-track]');
  if(!b)return;
@@ -358,7 +466,7 @@ document.addEventListener('change',e=>{
 async function load(){if(!db){$('status').textContent='Database client unavailable. Please reload.';return}const tables=['games','game_modes','news_posts','redeem_codes','tier_lists','tier_entries','ticker_items','discoveries'];const results=await Promise.all(tables.map(t=>db.from(t).select('*')));tables.forEach((t,i)=>data[t]=results[i].data||[]);data.news_posts=data.news_posts.filter(isPublishedNews);let landedGame='';if(requestedGame&&!results[0].error){if((data.games||[]).some(g=>g.slug===requestedGame)){if(requestedHash==='#hints'){guideGame=landedGame=requestedGame;}else if(!game){game=landedGame=requestedGame;}}requestedGame=null;}$('status').textContent=results.some(r=>r.error)?'Some feeds could not be loaded. Please retry later.':'Connected to Glitch Quarry • Published content only';render();quarryRender();const openedArticle=openPendingArticle(!results[2].error);if(!openedArticle&&landedGame&&['#news','#meta','#community','#codes','#hints'].includes(requestedHash)){requestAnimationFrame(()=>{if((requestedHash==='#hints'?guideGame:game)===landedGame&&location.hash===requestedHash)$(requestedHash.slice(1))?.scrollIntoView({block:'start'});});}}function filtered(t){return (data[t]||[]).filter(x=>(!game||x.game_slug===game)&&(!mode||!x.mode_slug||x.mode_slug===mode))}function gameCard(g){
  const meta=hasGameMeta(g.slug),name=g.slug==='marvel-contest-of-champions'?'Marvel COC':g.name;
  const page=/^[a-z0-9-]+$/.test(g.slug)&&g.published!==false&&window.GQ_SEO_GAMES?.includes(g.slug)?'<a class="snapshot-link" href="/games/'+esc(g.slug)+'/">Game page ↗</a>':'';
- return `<article class="panel game ${meta?'game-has-meta':'game-guide-only'}" data-game-card="${esc(g.slug)}">${img(g.image_url)}<div class="tag">GAME INTELLIGENCE</div><div class="game-card-title"><h3 title="${esc(g.name)}" aria-label="${esc(g.name)}">${esc(name)}</h3><p>${esc(g.tagline)}</p></div>${meta?preview(g.slug):'<p class="hint-preview">'+guideGameCount(g.slug)+' published gameplay guides</p>'}<div class="game-actions"><div class="game-action-main">${page}${meta?`<button data-game="${esc(g.slug)}">VIEW META →</button>`:''}</div><button type="button" class="hint-secondary" data-guide-game="${esc(g.slug)}">HINTS &amp; TIPS →</button></div></article>`
+ return `<article class="panel game ${meta?'game-has-meta':'game-guide-only'}" data-game-card="${esc(g.slug)}">${img(g.image_url)}<div class="tag">GAME INTELLIGENCE</div><div class="game-card-title"><h3 title="${esc(g.name)}" aria-label="${esc(g.name)}">${esc(name)}</h3><p>${esc(g.tagline)}</p></div>${meta?preview(g.slug):'<p class="hint-preview">'+guideGameCount(g.slug)+' published gameplay guides</p>'}<div class="game-actions">${qFavouriteButton(g)}<div class="game-action-main">${page}${meta?`<button data-game="${esc(g.slug)}">VIEW META →</button>`:''}</div><button type="button" class="hint-secondary" data-guide-game="${esc(g.slug)}">HINTS &amp; TIPS →</button><a class="hint-secondary game-community-link" href="/team-up/?game=${esc(g.slug)}&amp;view=discuss">COMMUNITY →</a></div></article>`
 }
 function renderGameCards(){
  const games=(data.games||[]).filter(g=>g.published!==false).slice().sort((a,b)=>a.sort_order-b.sort_order);
@@ -366,7 +474,23 @@ function renderGameCards(){
  return (meta.length?'<div class="game-directory-group"><h3 class="game-directory-label">META &amp; tiers</h3><div class="game-directory-grid">'+meta.map(gameCard).join('')+'</div></div>':'')+(other.length?'<div class="game-directory-group"><h3 class="game-directory-label">More games · Hints &amp; Tips</h3><div class="game-directory-grid">'+other.map(gameCard).join('')+'</div></div>':'')||empty('Game hubs unavailable.');
 }
 function render(){ $('gamecards').innerHTML=renderGameCards();$('hub').hidden=!game;$('hubtitle').textContent=(data.games||[]).find(g=>g.slug===game)?.name||'';$('modes').innerHTML=game?`<button data-mode="" class="${!mode?'active':''}">All modes</button>`+(data.game_modes||[]).filter(m=>m.game_slug===game).sort((a,b)=>a.sort_order-b.sort_order).map(m=>`<button data-mode="${esc(m.slug)}" class="${mode===m.slug?'active':''}">${esc(m.name)}</button>`).join('')+'<button data-game="">All games</button>':''; renderNews();renderHints();renderMeta();$('codecards').innerHTML=filtered('redeem_codes').map(c=>{let expired=c.expires_at&&Date.parse(c.expires_at)<=Date.now();return card(c.code,c.reward,expired?'expired':c.status,link(c.source_url)+(!expired&&['verified','reported'].includes(c.status)?` <button data-copy="${esc(c.code)}">Copy code</button>`:''))}).join('')||empty('No codes published yet.');$('discoveries').innerHTML=filtered('discoveries').map(d=>card(d.title,d.description,d.status,link(d.source_url)+` <button data-vote="${esc(d.id)}">Vote (${Number(d.vote_count)})</button>`)).join('')||empty('No discoveries published yet.')}
-function auth(){modal(`<h2>${user?'Your account':'Player account'}</h2>${user?'<p>Signed in</p><button id="logout">Sign out</button>':'<form id="authform"><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" minlength="8" required></label><button name="action" value="login">Sign in</button> <button name="action" value="signup">Create account</button></form>'}<p id="feedback" role="status"></p>`);if(user)$('logout').onclick=async()=>{await db.auth.signOut();$('modal').close()};else $('authform').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),credentials={email:f.get('email'),password:f.get('password')};let r=e.submitter.value==='signup'?await db.auth.signUp({...credentials,options:{emailRedirectTo:'https://glitchquarry.com/'}}):await db.auth.signInWithPassword(credentials);const feedback=$('feedback');if(feedback)feedback.textContent=r.error?.message||(r.data.session?'Signed in successfully.':'If the confirmation email arrives, use its link to finish signing in. Check spam; email delivery is still being verified.');if(!r.error&&r.data.session&&getQuarryIntent()&&$('modal').open&&$('authform')){$('modal').close();$('my-quarry').scrollIntoView({block:'start'})}}}$('account').onclick=auth;async function saved(){
+// The sign-in promise is authoritative; never leave a successful credential form over the dashboard.
+async function qSubmitAccountForm(e){
+ e.preventDefault();const form=e.currentTarget||e.target,dialog=$('modal');
+ if(form.dataset.pending==='true')return;
+ const f=new FormData(form),credentials={email:f.get('email'),password:f.get('password')},signup=e.submitter?.value==='signup';
+ const buttons=[...form.querySelectorAll('button')];form.dataset.pending='true';buttons.forEach(b=>b.disabled=true);
+ const stillHere=()=>dialog.open&&$('authform')===form;
+ if(stillHere())$('feedback').textContent=signup?'Creating account…':'Signing in…';
+ try{
+  const r=signup?await db.auth.signUp({...credentials,options:{emailRedirectTo:'https://glitchquarry.com/'}}):await db.auth.signInWithPassword(credentials);
+  if(!stillHere())return;
+  if(!r.error&&r.data?.session){form.reset();dialog.close();qTodayLand();return;}
+  $('feedback').textContent=r.error?.message||(signup?'If the confirmation email arrives, use its link to finish signing in. Check spam; email delivery is still being verified.':'Sign-in did not return a session. Please try again.');
+ }catch{if(stillHere())$('feedback').textContent='Could not sign in. Please check your connection and try again.';}
+ finally{delete form.dataset.pending;buttons.forEach(b=>b.disabled=false)}
+}
+function auth(){modal(`<h2>${user?'Your account':'Player account'}</h2>${user?'<p>Signed in</p><p><a href="/team-up/?view=discuss">Manage public username and community</a></p><button id="logout">Sign out</button>':'<form id="authform"><label>Email<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" minlength="8" required></label><button name="action" value="login">Sign in</button> <button name="action" value="signup">Create account</button></form>'}<p id="feedback" role="status"></p>`);if(user)$('logout').onclick=async()=>{await db.auth.signOut();$('modal').close()};else $('authform').onsubmit=qSubmitAccountForm}$('account').onclick=auth;async function saved(){
  const uid=user?.id,epoch=quarry.epoch;
  $('saved').hidden=!uid;if(!uid){$('bookmarks').innerHTML='';return}
  try{
@@ -375,7 +499,21 @@ function auth(){modal(`<h2>${user?'Your account':'Player account'}</h2>${user?'<
   if(r.error){$('bookmarks').textContent='Could not load bookmarks.';return;}
   quarry.bookmarks=r.data||[];$('bookmarks').innerHTML=quarryBookmarkMarkup();quarryRender();
  }catch{if(quarryCurrent(uid,epoch))$('bookmarks').textContent='Could not load bookmarks.'}
-};if(db){db.auth.onAuthStateChange((event,session)=>{user=session?.user||null;$('account').textContent=user?'My account':'Sign in';quarryAccountChanged();setTimeout(()=>{saved();if(user&&!quarry.loaded)quarryRefresh()},0)});load()}
+};
+let qUsernameRead=0;
+async function qReadUsername(){
+ const uid=user?.id,epoch=++qUsernameRead;
+ if(!uid)return;
+ try{
+  const result=await db.from('quarry_usernames').select('username').eq('user_id',uid);
+  if(epoch!==qUsernameRead||user?.id!==uid)return;
+  const name=result.data?.[0]?.username;
+  if(!result.error&&typeof name==='string'&&/^[A-Za-z][A-Za-z0-9_]{2,19}$/.test(name)){
+   $('account').textContent='Hello '+name;$('account').setAttribute('title','Hello '+name);
+  }
+ }catch{}
+}
+if(db){db.auth.onAuthStateChange((event,session)=>{user=session?.user||null;qUsernameRead++;$('account').removeAttribute('title');$('account').textContent=user?'My account':'Sign in';quarryAccountChanged();if(event==='INITIAL_SESSION'&&user&&!initialHomepageURL.search&&!initialHomepageURL.hash&&!getQuarryIntent())qTodayLandingPending=true;else if(user&&event==='SIGNED_IN'&&hasAuthCallback(initialHomepageURL)&&!getQuarryIntent()&&!quarry.loaded)qTodayLandingPending=true;setTimeout(()=>{saved();if(user){qReadUsername();if(!quarry.loaded)quarryRefresh()}},0)});load()}
 $('submit').onclick=()=>{if(!user)return auth();modal(`<h2>Submit a discovery</h2><form id="discoveryform"><label>Game<select name="game">${(data.games||[]).map(g=>`<option value="${esc(g.slug)}">${esc(g.name)}</option>`).join('')}</select></label><label>Type<select name="type"><option>glitch</option><option>tip</option><option>code</option><option>guide</option></select></label><label>Title<input name="title" required maxlength="120"></label><label>Description<textarea name="description" required maxlength="3000"></textarea></label><label>Source URL<input name="source" type="url"></label><button>Submit for review</button></form><p id="feedback"></p>`);$('discoveryform').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target);let r=await db.from('discoveries').insert({author_id:user.id,game_slug:f.get('game'),discovery_type:f.get('type'),title:f.get('title'),description:f.get('description'),source_url:f.get('source')||null});$('feedback').textContent=r.error?.message||'Submitted for review.';if(!r.error)load()}};document.addEventListener('click',async e=>{let b=e.target.closest('[data-game],[data-mode],[data-post],[data-entry],[data-copy],[data-save],[data-vote],[data-remove]');if(!b)return;let d=b.dataset;if('game'in d){requestedGame=null;game=d.game;const url=new URL(location.href);if(url.searchParams.has('game')){if(game)url.searchParams.set('game',game);else url.searchParams.delete('game');history.replaceState(history.state,'',url)}codeGame=game;codeFilter='active';mode='';role='';render();if(['news','community'].includes(d.gameReturn))$(d.gameReturn).scrollIntoView({block:'start'});else $('hub').hidden?$('games').scrollIntoView():$('meta').scrollIntoView()}else if('mode'in d){mode=d.mode;role='';render()}else if(d.post){openArticle(d.post)}else if(d.entry){const x=(data.tier_entries||[]).find(x=>x.id===d.entry);if(x)openEntityDetail(x)}else if(d.copy){try{await navigator.clipboard.writeText(d.copy);b.textContent='Copied'}catch{modal(`<p>${esc(d.copy)}</p>`)}}else{if(!user){if(d.save){const [kind,target]=d.save.split(':');if(findQuarryIntentTarget({kind,target}))rememberQuarryIntent(kind,target);}return auth();}let r;if(d.save){let [key,id]=d.save.split(':');r=await db.from('bookmarks').insert({user_id:user.id,[key]:id})}else if(d.vote)r=await db.from('discovery_votes').insert({discovery_id:d.vote,voter_id:user.id});else if(d.remove)r=await db.from('bookmarks').delete().eq('user_id',user.id).eq('id',d.remove);if(r?.error)alert(r.error.message);else{b.textContent='Done';await load();await saved()}}});
 
 // A compact, entity-only dialog: keep the original homepage/list card art untouched.
@@ -485,47 +623,61 @@ function renderGameContext(){const name=(data.games||[]).find(g=>g.slug===game)?
 const priorPublicRender=render;
 let tickerMarkup='';
 render=function(){priorPublicRender();renderGameContext();const ticker=$('ticker');const nextTickerMarkup=(data.ticker_items||[]).slice().sort((a,b)=>a.priority-b.priority).map(t=>{const p=(data.news_posts||[]).find(x=>x.id===t.news_post_id);const raw=String(t.category||t.kind||p?.category||'news').toLowerCase();const type=/glitch|spot/.test(raw)?'GLITCH':/patch|update/.test(raw)?'PATCH NOTE':'NEWS';const color=type==='GLITCH'?'#ffb45d':type==='PATCH NOTE'?'#a9baff':'#a6ed86';const headline=esc(t.headline);const body=t.news_post_id?'<a data-post="'+esc(t.news_post_id)+'" href="#news">'+headline+'</a>':safe(t.url)?'<a href="'+esc(safe(t.url))+'" target="_blank" rel="noopener">'+headline+'</a>':headline;return '<span class="intel-item"><strong style="color:'+color+'">'+type+'</strong> '+body+'</span>'}).join('')||'<span class="intel-item">Welcome to Glitch Quarry</span>';if(tickerMarkup!==nextTickerMarkup){tickerMarkup=nextTickerMarkup;ticker.innerHTML=nextTickerMarkup;resetTickerMotion();}const section=$('community');section.querySelector('h2').textContent='GLITCHES & SPOTS';const nav=document.querySelector('nav a[href="#community"]');if(nav)nav.textContent='Glitches & Spots';const items=filtered('discoveries').filter(d=>['glitch','tip','spot','guide'].includes(d.discovery_type));$('discoveries').innerHTML=items.map(d=>card(d.title,d.description,(d.discovery_type||'tip')+' · '+(d.status||'reported'),link(d.source_url)+' <button data-vote="'+esc(d.id)+'">Vote ('+Number(d.vote_count||0)+')</button>')).join('')||empty('No published glitches or spots for this selection yet.');};
-// Use the real scroll range, not a percentage transform. Native overflow makes every
-// headline directly reachable by touch and keyboard, even when autoplay is paused.
+// Repeat a full headline sequence, so the wrap is visually identical at either end.
 const tickerTrack=$('ticker'),tickerToggle=$('ticker-toggle');
 const tickerMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-let tickerPaused=false,tickerCursor=null,tickerLastTick=null,tickerEndHold=0;
-function resetTickerMotion(){tickerCursor=null;tickerEndHold=0;tickerTrack.scrollLeft=0}
-function setTickerPaused(paused){tickerPaused=paused;tickerCursor=null;tickerEndHold=0;tickerToggle.textContent=paused?'Resume':'Pause';}
+let tickerPaused=false,tickerCursor=null,tickerLastTick=null,tickerCycle=0;
+function resetTickerMotion(){
+ tickerCursor=null;tickerLastTick=null;tickerCycle=0;
+ const run=document.createElement('div');run.className='ticker-run';
+ run.append(...tickerTrack.childNodes);tickerTrack.replaceChildren(run);
+ tickerTrack.scrollLeft=0;
+}
+function setTickerPaused(paused){tickerPaused=paused;tickerCursor=null;tickerToggle.textContent=paused?'Resume':'Pause';}
+function layoutTicker(){
+ const run=tickerTrack.firstElementChild;if(!run)return 0;
+ const width=run.getBoundingClientRect().width;
+ const animate=!tickerMotion.matches&&width>tickerTrack.clientWidth+1;
+ const copy=tickerTrack.querySelector('.ticker-copy');
+ if(animate&&!copy){
+  const next=run.cloneNode(true);next.classList.add('ticker-copy');next.setAttribute('aria-hidden','true');
+  next.querySelectorAll('a').forEach(link=>link.tabIndex=-1);
+  tickerTrack.append(next);
+ }else if(!animate&&copy){copy.remove();tickerCursor=null}
+ // The two identical runs have the same width (including seam spacing).
+ // With reduced motion or a short feed, show just the original headlines.
+ const cycle=animate?width:0;
+ if(cycle!==tickerCycle){tickerCycle=cycle;tickerCursor=null;}
+ return cycle;
+}
 tickerToggle.onclick=()=>setTickerPaused(!tickerPaused);
-tickerTrack.addEventListener('pointerdown',()=>setTickerPaused(true),{passive:true});
-tickerTrack.addEventListener('wheel',()=>setTickerPaused(true),{passive:true});
 tickerTrack.addEventListener('keydown',event=>{
  const key=event.key;
  if(!['ArrowLeft','ArrowRight','Home','End','PageUp','PageDown'].includes(key))return;
  setTickerPaused(true);
- if(event.target!==tickerTrack)return; // Keep native link navigation and focus behavior.
+ if(event.target!==tickerTrack)return;
  event.preventDefault();
  const max=Math.max(0,tickerTrack.scrollWidth-tickerTrack.clientWidth);
  const step=Math.max(40,tickerTrack.clientWidth*.8);
  tickerTrack.scrollLeft=key==='Home'?0:key==='End'?max:tickerTrack.scrollLeft+(['ArrowRight','PageDown'].includes(key)?step:-step);
 });
 function tickerTick(now){
- const max=Math.max(0,tickerTrack.scrollWidth-tickerTrack.clientWidth);
- const stopped=tickerMotion.matches||max<=1;
+ const cycle=layoutTicker();
+ const stopped=!cycle;
  if(tickerToggle.hidden!==stopped)tickerToggle.hidden=stopped;
  const dt=tickerLastTick===null?0:Math.min(100,Math.max(0,now-tickerLastTick));
  tickerLastTick=now;
  if(stopped||tickerPaused||document.hidden||tickerTrack.matches(':hover,:focus-within')){
-  tickerCursor=null;tickerEndHold=0;
+  tickerCursor=null;
  }else{
-  // Keep a fractional cursor to avoid integer scrollLeft rounding losing small steps.
-  if(tickerCursor===null)tickerCursor=tickerTrack.scrollLeft;
-  if(tickerCursor>=max){
-   tickerCursor=max;tickerEndHold+=dt;
-   if(tickerEndHold>=1200){tickerCursor=0;tickerEndHold=0;}
-  }else{
-   tickerCursor=Math.min(max,tickerCursor+dt*0.055);
-  }
+  // Keep fractional position; wrap directly into the identical next sequence.
+  if(tickerCursor===null)tickerCursor=tickerTrack.scrollLeft%cycle;
+  tickerCursor=(tickerCursor+dt*0.055)%cycle;
   tickerTrack.scrollLeft=tickerCursor;
  }
  requestAnimationFrame(tickerTick);
 }
+resetTickerMotion();
 requestAnimationFrame(tickerTick);
 
 function hasThreePicks(slug){const ids=new Set((data.tier_lists||[]).filter(t=>t.game_slug===slug).map(t=>t.id));return new Set((data.tier_entries||[]).filter(e=>ids.has(e.tier_list_id)&&e.name).map(e=>e.name.toLowerCase())).size>=3;}
@@ -542,13 +694,18 @@ function initSectionNav(){
  const update=()=>{
   frame=false;
   const headerBottom=Math.max(0,header.getBoundingClientRect().bottom);
-  const visibleLine=Math.max(headerBottom+26,Math.min(200,window.innerHeight*.28));
-  const ordered=links.map(x=>({...x,top:x.section.getBoundingClientRect().top})).sort((a,b)=>a.top-b.top);
-  // At the very end the final section can be shorter than the viewport.
+  // Read from just below the sticky header, not 200px into the next section.
+  // An explicit anchor gets its own scroll-margin landing position.
+  const visibleLine=headerBottom+12;
+  const ordered=links.filter(x=>!x.section.hidden&&x.section.getClientRects().length).map(x=>({...x,top:x.section.getBoundingClientRect().top})).sort((a,b)=>a.top-b.top);
   const root=document.scrollingElement||document.documentElement;
   const atEnd=root.scrollHeight-window.innerHeight<=root.scrollTop+4;
-  const anchored=ordered.find(x=>x.link.getAttribute('href')===anchorTarget&&x.top>=headerBottom-2&&x.top<window.innerHeight);
-  let next=(atEnd?(anchored||ordered.at(-1)):ordered.filter(x=>x.top<=visibleLine).at(-1)||ordered[0])?.link;
+  const anchored=ordered.find(x=>{
+   if(x.link.getAttribute('href')!==anchorTarget||x.top<headerBottom-2||x.top>=window.innerHeight)return false;
+   const margin=parseFloat(getComputedStyle(x.section).scrollMarginTop)||0;
+   return Math.abs(x.top-margin)<=6||atEnd;
+  });
+  let next=(root.scrollTop<=4?ordered[0]:anchored||(atEnd?ordered.at(-1):ordered.filter(x=>x.top<=visibleLine).at(-1)||ordered[0]))?.link;
   if(next===active)return;
   active=next;
   for(const {link} of links){if(link===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')}

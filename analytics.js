@@ -40,7 +40,7 @@
   ],
   [
     "/games/assassins-creed-odyssey/",
-    "Assassin’s Creed Odyssey hints and tips: map, tombs and legendary gear | Glitch Quarry"
+    "Assassin’s Creed Odyssey hints and tips: locations, tombs and legendary gear | Glitch Quarry"
   ],
   [
     "/games/monopoly-go/",
@@ -57,6 +57,46 @@
   [
     "/guides/monopoly-go-dice-odds/",
     "Monopoly GO dice odds and the 6, 7, 8 strategy | Glitch Quarry"
+  ],
+  [
+    "/guides/blox-fruits-final-free-fruit-event-how-to-find-the-gift-drop-every-four-hours-0c90c286-faf5-4950-95ea-535946f29da8/",
+    "Blox Fruits final free fruit event: how to find the gift drop every four hours | Glitch Quarry"
+  ],
+  [
+    "/guides/ea-fc-27-streamlined-sbcs-what-item-score-means-and-how-to-avoid-wasting-players-2109f39d-e855-415f-aaaf-2d67b74539cc/",
+    "EA FC 27 Streamlined SBCs: what Item Score means and how to avoid wasting players | Glitch Quarry"
+  ],
+  [
+    "/guides/assassin-s-creed-odyssey-kephallonia-riddles-ashes-to-ashes-bottomless-lake-and-fata-26e9ec08-48a9-4ac8-ad6c-7abb5d7bc323/",
+    "Assassin’s Creed Odyssey Kephallonia riddles: Ashes to Ashes, Bottomless Lake and Fatal Attraction | Glitch Quarry"
+  ],
+  [
+    "/news/fortnite-infinite-hours-returns-2-3-january-uk-session-times-and-frozen-sprite-bonus-5fc733fd-1f9c-42cd-bebb-c067161fa185/",
+    "Fortnite Infinite Hours returns 2–3 January: UK session times and Frozen Sprite bonus | Glitch Quarry"
+  ],
+  [
+    "/news/playstation-plus-january-2027-games-claim-december-titles-by-4-january-aa8114bc-f1c5-412e-9c58-8e38c7049a41/",
+    "PlayStation Plus January 2027 games: claim December titles by 4 January | Glitch Quarry"
+  ],
+  [
+    "/guides/clash-of-clans-crafted-defences-season-5-which-defence-should-you-choose-d14d6a2d-186f-451e-8935-1b3897c2a2d7/",
+    "Clash of Clans Crafted Defences Season 5: which defence should you choose? | Glitch Quarry"
+  ],
+  [
+    "/guides/monopoly-go-spidey-friends-racers-how-to-win-with-the-best-multipliers-and-boosts-9691ca93-1b44-4006-9d15-7bb4edad4d81/",
+    "Monopoly GO Spidey & Friends Racers: how to win with the best multipliers and boosts | Glitch Quarry"
+  ],
+  [
+    "/news/stranger-than-heaven-launches-15-january-free-xbox-prologue-demo-and-save-carryover-29f212d7-0160-4899-a477-a00dc088663a/",
+    "Stranger Than Heaven launches 15 January: free Xbox prologue demo and save carryover | Glitch Quarry"
+  ],
+  [
+    "/guides/marvel-rivals-new-year-2027-title-how-to-claim-the-free-times-square-reward-3aab490a-caec-4fe0-8dac-73d68d0fa588/",
+    "Marvel Rivals New Year 2027 title: how to claim the free Times Square reward | Glitch Quarry"
+  ],
+  [
+    "/news/war-thunder-free-festive-loading-screen-one-battle-to-unlock-before-8-january-ced7db82-3912-4203-8a5e-22a2d229e536/",
+    "War Thunder free festive loading screen: one battle to unlock before 8 January | Glitch Quarry"
   ],
   [
     "/guides/gta-6-bank-jobs-unlock-teller-robberies-complete-cash-drawers-and-safes-59b61449-e7e2-452c-92d0-5ca56d95c80e/",
@@ -393,6 +433,14 @@
   [
     "/news/marvel-rivals-december-17-update-b9f697ee-1189-4d35-821f-747d6bcbdb78/",
     "Marvel Rivals: December 17 update | Glitch Quarry"
+  ],
+  [
+    "/games/",
+    "All games: gaming guides, news and META | Glitch Quarry"
+  ],
+  [
+    "/codes/",
+    "Gaming redeem codes: live Code Vault | Glitch Quarry"
   ],
   [
     "/news/",

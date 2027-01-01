@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Funny Gaming Moments | Glitch Quarry</title>
+<meta name="description" content="Find community-submitted gaming highlights, funny moments and fails. Share an original public gaming clip for moderation.">
+<link rel="canonical" href="https://glitchquarry.com/funny-moments/">
+<meta property="og:url" content="https://glitchquarry.com/funny-moments/"><meta property="og:title" content="Funny Gaming Moments | Glitch Quarry">
+<meta property="og:description" content="Discover funny clips, fails and brilliant gaming moments from the community.">
+<meta property="og:image" content="https://glitchquarry.com/assets/brand/gq-official.webp">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/favicon-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/funny-moments.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+<script defer src="/assets/funny-moments.js"></script><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#101013"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Glitch Quarry"><link rel="stylesheet" href="/assets/pwa.css"><script defer src="/assets/pwa.js"></script></head>
+<body class="gq-clips">
+<header><a class="logo" href="/"><img src="/assets/brand/gq-monogram.webp" width="58" height="26" alt="">GLITCH <span>QUARRY</span></a><nav aria-label="Main navigation"><a href="/games/">Games</a><a href="/guides/">Hints &amp; Tips</a><a href="/#community">Community</a><a aria-current="page" href="/funny-moments/">Funny Moments</a><a class="quarry-nav" href="/#my-quarry">My Quarry</a></nav></header>
+<main>
+<section class="hero clips-hero"><div class="eyebrow">THE COMMUNITY CLIP VAULT</div><h1>FUNNY<br><span>MOMENTS.</span></h1><p>Unexpected fails. Brilliant timing. The things that make gaming unforgettable.</p><a class="btn" href="#clips-submit-area">CLIP SUBMISSIONS →</a></section>
+<section aria-labelledby="latest-clips-title">
+<div class="clips-heading"><div><div class="eyebrow">CURATED BY GLITCH QUARRY</div><h2 id="latest-clips-title">LATEST MOMENTS</h2></div><label for="clip-filter">Filter by game<select id="clip-filter" disabled><option value="">All games</option></select></label></div>
+<p>Watch clips on their original YouTube or Twitch page. Credit stays with the creator. Glitch Quarry does not host or download the videos.</p>
+<p id="clip-feed-status" role="status" aria-live="polite">Loading approved moments…</p>
+<div id="clip-feed" class="clips-grid"></div><button id="clip-more" type="button" class="clips-secondary" hidden>Show more moments</button>
+</section>
+<section id="clips-submit-area" class="panel" aria-labelledby="clips-submit-title"><div class="eyebrow">YOUR COMMUNITY</div><h2 id="clips-submit-title">SHARE A FUNNY MOMENT</h2>
+<p>When submissions are open, eligible members can submit a public YouTube video/Short or Twitch Clip. No file uploads. Every link is reviewed before it appears. Member submissions may be paused during rollout.</p>
+<p id="clip-account-status" role="status">Sign in to check submission availability, report concerns or track an earlier clip.</p><p id="clip-signin"><a class="btn" href="/#my-quarry">Sign in to My Quarry</a> <span>Then return to Funny Moments.</span></p>
+<form id="clip-submit" hidden>
+<label for="clip-game">Game</label><select required id="clip-game" name="game"><option value="">Choose a game…</option></select>
+<label for="clip-url">Original public video link</label><input id="clip-url" name="url" required type="url" maxlength="512" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off">
+<label for="clip-title">Short title</label><input id="clip-title" name="title" required minlength="3" maxlength="100" placeholder="One funny moment, in a few words">
+<label for="clip-creator">Original creator's public channel name</label><input id="clip-creator" name="creator" required maxlength="80" placeholder="Public channel handle, not a real name or email">
+<label for="clip-rights">Why is this link shareable?</label><select id="clip-rights" name="rights" required><option value="">Choose one…</option><option value="own">My own clip</option><option value="permission">I have permission from its creator</option><option value="public_share">Official public sharing link to the original creator's page</option></select>
+<label class="clips-check"><input type="checkbox" id="clip-ack" required> I am providing the creator’s original public link, not an unauthorized copy. I won't submit harassment, hate, private information, explicit content or material I know is infringing. Credit alone does not grant permission to upload a copy.</label>
+<button id="clip-submit-button" type="submit">Submit for review</button>
+</form>
+<p id="clip-submit-status" role="status" aria-live="polite"></p>
+</section>
+<section id="clip-mine-section" class="panel" hidden><h2>MY SUBMISSIONS</h2><p>Pending clips are private. Withdraw a clip whenever you no longer want it shared.</p><div id="clip-mine"></div></section>
+<section id="clip-mod-section" class="panel" hidden><div class="eyebrow">OWNER REVIEW · PRIVATE</div><h2>MODERATION QUEUE</h2><p>Open the original clip before approval. Confirm the correct game, original creator credit, public link, suitability and no obvious rights or privacy issues. Reject unsuitable clips, remove problematic published clips and check reports. Approval does not grant permission to copy a video.</p><button id="clip-mod-refresh" class="clips-secondary" type="button">Refresh queue</button><p id="clip-mod-status" role="status" aria-live="polite"></p><h3>Pending submissions</h3><div id="clip-queue"></div><h3>Reported moments</h3><div id="clip-reports"></div></section>
+<section class="clips-safety panel"><h2>RESPECT THE CREATORS</h2><p>All moments link to original creator pages, not copied footage. Keep other players’ private information out of titles and clips. If there is a rights, privacy, safety or broken-link issue, sign in and use Report on the moment, or use the reporting tools on the video platform. Moderators can remove links without a website deployment.</p></section>
+<p><a class="gq-install-link" href="/#gq-install-app">Install the Glitch Quarry app</a></p></main><footer>GLITCH <span>QUARRY</span> · Independent gaming intelligence. Not affiliated with game publishers. · <a href="/community-rules/">Community rules &amp; safety</a></footer>
+</body></html>
