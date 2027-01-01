@@ -15,7 +15,7 @@
     {"src": "/assets/brand/app-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ],
   "shortcuts": [
-    {"name": "My Quarry", "short_name": "My Quarry", "url": "/#my-quarry"},
+    {"name": "My Quarry", "short_name": "My Quarry", "url": "/my-quarry/"},
     {"name": "Hints & Tips", "short_name": "Guides", "url": "/guides/"},
     {"name": "Live Code Vault", "short_name": "Codes", "url": "/codes/"}
   ]

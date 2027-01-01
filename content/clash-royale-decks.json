@@ -1,0 +1,256 @@
+{
+  "reviewedAt": "2027-01-01",
+  "scope": "RoyaleAPI Top Ranked (Ultimate Champion), previous 7 days, 1v1 PvP, 2,333,315 matches in selected list. Sorted by RoyaleAPI rating, not raw win rate. Counts, win and usage are from this same cohort. Distinct deck detail pages confirm card variants and mean elixir and have different sample totals. Not pro tournament or all-ladder rankings; strategies and counters are editorial guidance, not measured matchup rates.",
+  "source": "https://royaleapi.com/decks/popular?lang=en&max_elixir=9&max_trophies=10000&min_elixir=1&mode=digest&players=PvP&size=20&sort=rating&time=7d&type=TopRanked",
+  "disclaimer": "This material is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy.",
+  "decks": [
+    {
+      "id": "battle-ram-bridge-pressure",
+      "name": "Battle Ram bridge pressure",
+      "rank": 1,
+      "games": 19278,
+      "winRate": 52.8,
+      "usagePct": 0.8,
+      "rating": 55,
+      "avgElixir": 3.8,
+      "cards": [
+        {
+          "name": "Archer Queen",
+          "key": "archer-queen-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "Arrows",
+          "key": "arrows",
+          "form": "base"
+        },
+        {
+          "name": "Bandit",
+          "key": "bandit",
+          "form": "base"
+        },
+        {
+          "name": "Barbarians",
+          "key": "barbarians",
+          "form": "base"
+        },
+        {
+          "name": "Battle Ram",
+          "key": "battle-ram-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "Elixir Collector",
+          "key": "elixir-collector",
+          "form": "base"
+        },
+        {
+          "name": "Heal Spirit",
+          "key": "heal-spirit",
+          "form": "base"
+        },
+        {
+          "name": "Royal Ghost",
+          "key": "royal-ghost",
+          "form": "base"
+        }
+      ],
+      "playPlan": [
+        "Defend using Barbarians, Ghost, and Archer Queen; build a small elixir advantage before committing a ram.",
+        "Place Collector only when they cannot immediately punish or gain spell value.",
+        "Send Bandit or Royal Ghost in the opposite lane when your opponent spends heavily defending the ram."
+      ],
+      "counters": [
+        "Buildings that pull Battle Ram, splash defenders and opponents who punish the Collector; preserve elixir to defend air threats."
+      ],
+      "bestFor": "Players who like pressure in both lanes and tracking opponents’ elixir.",
+      "sourceUrl": "https://royaleapi.com/decks/stats/archer-queen-ev1,arrows,bandit,barbarians,battle-ram-ev1,elixir-collector,heal-spirit,royal-ghost"
+    },
+    {
+      "id": "xbow-33-siege",
+      "name": "X-Bow 3.3 siege cycle",
+      "rank": 2,
+      "games": 20199,
+      "winRate": 52.7,
+      "usagePct": 0.9,
+      "rating": 55,
+      "avgElixir": 3.3,
+      "cards": [
+        {
+          "name": "Archer Queen",
+          "key": "archer-queen-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "Electro Spirit",
+          "key": "electro-spirit",
+          "form": "base"
+        },
+        {
+          "name": "Fireball",
+          "key": "fireball",
+          "form": "base"
+        },
+        {
+          "name": "Knight",
+          "key": "knight",
+          "form": "base"
+        },
+        {
+          "name": "Skeletons",
+          "key": "skeletons",
+          "form": "base"
+        },
+        {
+          "name": "Tesla",
+          "key": "tesla-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "The Log",
+          "key": "the-log",
+          "form": "base"
+        },
+        {
+          "name": "X-Bow",
+          "key": "x-bow",
+          "form": "base"
+        }
+      ],
+      "playPlan": [
+        "Scout with cheap cycle cards; defend with Knight and Tesla.",
+        "Place X-Bow offensively when their tank or building counter is out of cycle or they are low on elixir.",
+        "Protect the X-Bow with Knight, Tesla or Queen; if you lead in tower damage, defend and use spells carefully."
+      ],
+      "counters": [
+        "Heavy tanks, long-range spells and decks that can block repeated locks. Do not force offensive X-Bow into a tank in hand."
+      ],
+      "bestFor": "Patient cycle players who prefer defending and finding a tower lock.",
+      "sourceUrl": "https://royaleapi.com/decks/stats/archer-queen-ev1,electro-spirit,fireball,knight,skeletons,tesla-ev1,the-log,x-bow"
+    },
+    {
+      "id": "minion-giant-counterpush",
+      "name": "Minion Giant 3.0 counterpush",
+      "rank": 4,
+      "games": 31255,
+      "winRate": 52.0,
+      "usagePct": 1.3,
+      "rating": 53,
+      "avgElixir": 3.0,
+      "cards": [
+        {
+          "name": "Barbarian Barrel",
+          "key": "barbarian-barrel",
+          "form": "base"
+        },
+        {
+          "name": "Bats",
+          "key": "bats-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "Cannon",
+          "key": "cannon-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "Ice Wizard",
+          "key": "ice-wizard-hero",
+          "form": "hero"
+        },
+        {
+          "name": "Knight",
+          "key": "knight",
+          "form": "base"
+        },
+        {
+          "name": "Lightning",
+          "key": "lightning",
+          "form": "base"
+        },
+        {
+          "name": "Minion Giant",
+          "key": "minion-giant",
+          "form": "base"
+        },
+        {
+          "name": "Skeletons",
+          "key": "skeletons",
+          "form": "base"
+        }
+      ],
+      "playPlan": [
+        "Defend efficiently using Cannon, Ice Wizard, Knight and Skeletons.",
+        "Use Minion Giant on the counterpush; layer Bats when your opponent’s small spell is out of cycle.",
+        "Save Lightning for meaningful defensive targets or tower-plus-defender value, rather than spending it just for chip."
+      ],
+      "counters": [
+        "Splash and air-targeting defenders; small spells against Bats. Avoid giving an opponent multiple valuable Lightning-type spell targets."
+      ],
+      "bestFor": "Players who want a quick defensive cycle into controlled counterattacks.",
+      "sourceUrl": "https://royaleapi.com/decks/stats/barbarian-barrel,bats-ev1,cannon-ev1,ice-wizard-hero,knight,lightning,minion-giant,skeletons"
+    },
+    {
+      "id": "royal-hogs-earthquake",
+      "name": "Royal Hogs Earthquake 2.9 cycle",
+      "rank": 12,
+      "games": 70705,
+      "winRate": 50.8,
+      "usagePct": 3.0,
+      "rating": 51,
+      "avgElixir": 2.9,
+      "cards": [
+        {
+          "name": "Archer Queen",
+          "key": "archer-queen-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "Cannon",
+          "key": "cannon",
+          "form": "base"
+        },
+        {
+          "name": "Earthquake",
+          "key": "earthquake",
+          "form": "base"
+        },
+        {
+          "name": "Ice Spirit",
+          "key": "ice-spirit",
+          "form": "base"
+        },
+        {
+          "name": "Royal Delivery",
+          "key": "royal-delivery",
+          "form": "base"
+        },
+        {
+          "name": "Royal Hogs",
+          "key": "royal-hogs-ev1",
+          "form": "evolution"
+        },
+        {
+          "name": "Skeletons",
+          "key": "skeletons",
+          "form": "base"
+        },
+        {
+          "name": "The Log",
+          "key": "the-log",
+          "form": "base"
+        }
+      ],
+      "playPlan": [
+        "Use cheap cycle cards to defend and find their building or splash counter.",
+        "Send Royal Hogs when that counter is unavailable. Use Earthquake if their building blocks them and the tower is in range.",
+        "Split Hogs if the opponent has single-lane splash coverage; defend repeat pressure with Cannon, Delivery and Queen."
+      ],
+      "counters": [
+        "Strong splash defenders and opponents who repeatedly pressure air. Avoid clustering hogs into ready splash counters."
+      ],
+      "bestFor": "Players who enjoy fast cycling, split-lane pressure and efficient trades.",
+      "sourceUrl": "https://royaleapi.com/decks/stats/archer-queen-ev1,cannon,earthquake,ice-spirit,royal-delivery,royal-hogs-ev1,skeletons,the-log"
+    }
+  ]
+}

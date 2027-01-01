@@ -497,11 +497,224 @@
   [
     "/games/apex-legends/",
     "Apex Legends news, guides and gaming intelligence | Glitch Quarry"
+  ],
+  [
+    "/meta/",
+    "Gaming META rankings and tier lists | Glitch Quarry"
+  ],
+  [
+    "/glitches-spots/",
+    "Gaming discoveries, spots and community | Glitch Quarry"
+  ],
+  [
+    "/games/call-of-duty/meta/",
+    "Call of Duty Loadout intelligence | Glitch Quarry"
+  ],
+  [
+    "/games/call-of-duty/guides/",
+    "Call of Duty Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/call-of-duty/news/",
+    "Call of Duty News and updates | Glitch Quarry"
+  ],
+  [
+    "/games/call-of-duty/codes/",
+    "Call of Duty Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/marvel-rivals/meta/",
+    "Marvel Rivals Hero rankings | Glitch Quarry"
+  ],
+  [
+    "/games/marvel-rivals/guides/",
+    "Marvel Rivals Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/marvel-rivals/news/",
+    "Marvel Rivals News and updates | Glitch Quarry"
+  ],
+  [
+    "/games/marvel-rivals/codes/",
+    "Marvel Rivals Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/gta-online/guides/",
+    "GTA Online Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/gta-online/news/",
+    "GTA Online News and updates | Glitch Quarry"
+  ],
+  [
+    "/games/fortnite/meta/",
+    "Fortnite Mode-specific picks | Glitch Quarry"
+  ],
+  [
+    "/games/fortnite/guides/",
+    "Fortnite Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/fortnite/news/",
+    "Fortnite News and updates | Glitch Quarry"
+  ],
+  [
+    "/games/fortnite/codes/",
+    "Fortnite Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/counter-strike-2/meta/",
+    "Counter-Strike 2 Competitive picks | Glitch Quarry"
+  ],
+  [
+    "/games/counter-strike-2/guides/",
+    "Counter-Strike 2 Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/valorant/meta/",
+    "Valorant Agent rankings | Glitch Quarry"
+  ],
+  [
+    "/games/valorant/guides/",
+    "Valorant Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/valorant/news/",
+    "Valorant News and updates | Glitch Quarry"
+  ],
+  [
+    "/games/valorant/codes/",
+    "Valorant Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/league-of-legends/meta/",
+    "League of Legends Champion rankings | Glitch Quarry"
+  ],
+  [
+    "/games/league-of-legends/guides/",
+    "League of Legends Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/minecraft/guides/",
+    "Minecraft Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/roblox/guides/",
+    "Roblox Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/roblox/codes/",
+    "Roblox Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/ea-sports-fc/meta/",
+    "EA Sports FC Formations & tactics | Glitch Quarry"
+  ],
+  [
+    "/games/ea-sports-fc/guides/",
+    "EA Sports FC Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/ea-sports-fc/codes/",
+    "EA Sports FC Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/ea-sports-fc/ultimate-team/",
+    "EA Sports FC Ultimate Team | Glitch Quarry"
+  ],
+  [
+    "/games/ea-sports-fc/upcoming/",
+    "EA Sports FC Upcoming cards | Glitch Quarry"
+  ],
+  [
+    "/games/war-thunder/meta/",
+    "War Thunder Vehicle intelligence | Glitch Quarry"
+  ],
+  [
+    "/games/war-thunder/guides/",
+    "War Thunder Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/war-thunder/news/",
+    "War Thunder News and updates | Glitch Quarry"
+  ],
+  [
+    "/games/war-thunder/codes/",
+    "War Thunder Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/marvel-contest-of-champions/meta/",
+    "Marvel Contest of Champions Champion intelligence | Glitch Quarry"
+  ],
+  [
+    "/games/marvel-contest-of-champions/guides/",
+    "Marvel Contest of Champions Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/marvel-contest-of-champions/codes/",
+    "Marvel Contest of Champions Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/monopoly-go/guides/",
+    "Monopoly GO Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/monopoly-go/dice-calculator/",
+    "Monopoly GO Dice calculator | Glitch Quarry"
+  ],
+  [
+    "/games/clash-royale/meta/",
+    "Clash Royale Deck rankings | Glitch Quarry"
+  ],
+  [
+    "/games/clash-royale/guides/",
+    "Clash Royale Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/clash-royale/news/",
+    "Clash Royale News and updates | Glitch Quarry"
+  ],
+  [
+    "/games/clash-royale/codes/",
+    "Clash Royale Codes and rewards | Glitch Quarry"
+  ],
+  [
+    "/games/clash-of-clans/meta/",
+    "Clash of Clans Army recommendations | Glitch Quarry"
+  ],
+  [
+    "/games/clash-of-clans/guides/",
+    "Clash of Clans Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/apex-legends/meta/",
+    "Apex Legends Legend & weapon picks | Glitch Quarry"
+  ],
+  [
+    "/games/apex-legends/guides/",
+    "Apex Legends Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/gta-6/guides/",
+    "GTA 6 Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/gta-6/map/",
+    "GTA 6 Interactive map | Glitch Quarry"
+  ],
+  [
+    "/games/assassins-creed-odyssey/guides/",
+    "Assassin’s Creed Odyssey Hints and tips | Glitch Quarry"
+  ],
+  [
+    "/games/assassins-creed-odyssey/locations/",
+    "Assassin’s Creed Odyssey Location finder | Glitch Quarry"
   ]
 ]/* GQ_PUBLIC_ROUTES_END */);
   const anchors = new Set(['', '#home', '#games', '#news', '#meta', '#codes', '#community', '#featured-tools', '#hints']);
+  const movedRootAnchors=new Set(['#games','#news','#meta','#codes','#community','#hints']);
   const safe = () => location.origin === origin && paths.has(location.pathname) &&
-    !location.search && anchors.has(location.hash);
+    !location.search && anchors.has(location.hash) && !(location.pathname==='/'&&movedRootAnchors.has(location.hash));
   // This script is deferred before Supabase/app.js, so an auth callback stays untracked
   // even if another script subsequently strips the private parameters from its URL.
   const cleanEntry = safe();

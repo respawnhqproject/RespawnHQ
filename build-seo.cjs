@@ -22,7 +22,7 @@ const pages = [
   {path:hub, title:'Monopoly GO dice calculator and multiplier planner',
    description:'Compare target squares and plan a roll budget with a fair-dice calculator. See what the 6, 7, 8 strategy can and cannot tell you.',
    body:`<p>Count forward from your token, starting with the next square as one. Select every distance that would earn a reward on your next roll.</p>
-<form class="panel"><fieldset><legend>Reward distances</legend>
+<form class="panel" id="monopoly-calculator"><fieldset><legend>Reward distances</legend>
 ${Array.from({length:11},(_,i)=>'<label><input type="checkbox" value="'+(i+2)+'" '+(i===5?'checked':'')+'>'+(i+2)+'</label>').join('')}
 </fieldset><p><label>Roll budget <input type="number" min="1" max="1000000" required value="100" id="budget"></label>
 <label>Cost per roll <input type="number" min="1" max="1000000" required value="5" id="cost"></label></p>
@@ -71,13 +71,15 @@ ${Array.from({length:11},(_,i)=>{const n=6-Math.abs(i-5);return '<tr><td>'+(i+2)
 <h2>What happens after a miss?</h2>
 <p>Say you roll 4. The same three squares are now 2, 3 and 4 away. Together they cover just 1 + 2 + 3 = 6 pairs, or 16.67%. Count any newly reachable rewards before deciding how many dice to spend.</p>
 <p>Even the original cluster misses more than half the time. A miss does not make a 7 due. This is a mathematical illustration, not evidence of the game's randomisation or a guarantee of profit.</p>
-<a href="/${hub}">Try your own distances in the calculator →</a>`}
+<a href="/${hub}dice-calculator/">Try your own distances in the calculator →</a>`}
 ];
 const {expandSEO}=require('./seo-content.cjs');
 const snapshot=JSON.parse(fs.readFileSync('public-content-snapshot.json','utf8'));
 let priorRoutes={};
 try{const m=fs.readFileSync('assets/seo-routes.js','utf8').match(/^window\.GQ_SEO_ROUTES=(\{[^\n]*\});/);if(m)priorRoutes=JSON.parse(m[1])}catch(e){if(e.code!=='ENOENT')throw e}
 const expanded=expandSEO(pages,snapshot,priorRoutes);
+const {routePages,routeShell,nav,writeLiveRenderer}=require("./hub-pages.cjs");
+const routeViews=routePages(pages,expanded);writeLiveRenderer();
 // Remove retired snapshot article HTML on rebuilding; never delete handwritten tools or other assets.
 for(const [id,path] of Object.entries(priorRoutes)){
  if(!expanded.routeMap[id]&&typeof path==='string'&&/^(news|guides)\/[a-z0-9-]+-[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}\/$/.test(path)&&path.endsWith('-'+id+'/')){
@@ -87,8 +89,8 @@ for(const [id,path] of Object.entries(priorRoutes)){
 // Static route map contains only public UUIDs and canonical paths (no article contents or account data).
 fs.writeFileSync('assets/seo-routes.js','window.GQ_SEO_ROUTES='+JSON.stringify(expanded.routeMap)+';\nwindow.GQ_SEO_GAMES='+JSON.stringify(expanded.games.map(g=>g.slug))+';\n');
 const home=fs.readFileSync('index.html','utf8');
-const featured = '<section class="featured-tools" id="featured-tools" aria-labelledby="featured-tools-title"><h2 id="featured-tools-title">Featured tools and guides</h2><p><a href="/'+hub+'">Monopoly GO dice calculator</a><a href="/'+guide+'">Monopoly GO dice odds guide</a><a href="/'+minecraft+'">Minecraft guides and updates</a><a href="/'+warThunder+'">War Thunder guides and events</a><a href="/guides/">Hints and tips directory</a><a href="/games/gta-6/">GTA 6 story-mode tips</a><a href="/games/assassins-creed-odyssey/">Assassin’s Creed Odyssey location finder</a></p></section>';
-const expandedFeatured = featured.replace('</section>', '<nav aria-label="All public game hubs">'+expanded.homeLinks+'</nav></section>');
+const featured = '<section class="featured-tools" id="featured-tools" aria-labelledby="featured-tools-title"><h2 id="featured-tools-title">Featured tools and guides</h2><p><a href="/'+hub+'dice-calculator/">Monopoly GO dice calculator</a><a href="/'+guide+'">Monopoly GO dice odds guide</a><a href="/'+minecraft+'">Minecraft guides and updates</a><a href="/'+warThunder+'">War Thunder guides and events</a><a href="/guides/">Hints and tips directory</a><a href="/games/gta-6/">GTA 6 story-mode tips</a><a href="/games/assassins-creed-odyssey/">Assassin’s Creed Odyssey location finder</a></p></section>';
+const expandedFeatured=featured.replace('</section>', '<nav class="gq-home-destinations" aria-label="Explore Glitch Quarry"><a href="/games/">All games →</a><a href="/meta/">META &amp; tiers →</a><a href="/guides/">Hints &amp; Tips →</a><a href="/codes/">Code Vault →</a><a href="/news/">News →</a><a href="/glitches-spots/">Glitches &amp; Spots →</a><a href="/team-up/">Find players →</a><a href="/funny-moments/">Funny Moments →</a></nav></section>');
 if (home.includes('<!-- FEATURED_TOOLS -->')) fs.writeFileSync('index.html', home.replace('<!-- FEATURED_TOOLS -->', expandedFeatured));
 else {
   const prior = /<section class="featured-tools" id="featured-tools"[\s\S]*?<\/section>/;
@@ -99,7 +101,10 @@ else {
 const expandedHome=fs.readFileSync('index.html','utf8');
 if(!expandedHome.includes('/assets/seo-routes.js'))fs.writeFileSync('index.html',expandedHome.replace(/<script([^>]*?)src="(?:\/)?app\.js"/,'<script defer src="/assets/seo-routes.js"></script><script$1src="/app.js"'));
 if(!fs.readFileSync('index.html','utf8').includes('/assets/seo-routes.js'))throw Error('Missing app bootstrap for public route links');
-for(const {path,title,description,body,article,publishedAt,crumbs:pageCrumbs} of pages){
+for(const page of [...pages,routeViews.privatePage]){
+ const {path,title,description,body,article,publishedAt,crumbs:pageCrumbs}=page;
+ const view=routeViews.spec(page);
+ if(view){fs.mkdirSync(path,{recursive:true});fs.writeFileSync(path+"index.html",routeShell(fs.readFileSync("index.html","utf8"),page,view));continue;}
   const url=base+path;
   const gtaArticle = guidePages.some(p=>p.path===path&&path.startsWith('guides/gta-6-'));
   const gameName = path===odysseyPath?'Assassin’s Creed Odyssey':path===minecraft?'Minecraft':path===warThunder?'War Thunder':path==='games/gta-6/'?'GTA 6':path==='guides/'?'Hints & Tips':'Monopoly GO';
@@ -115,15 +120,15 @@ for(const {path,title,description,body,article,publishedAt,crumbs:pageCrumbs} of
 <meta property="og:type" content="${article||path===guide||gtaArticle?'article':'website'}">${publishedAt?'<meta property="article:published_time" content="'+escapeHTML(publishedAt)+'">':''}
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g,'\\u003c')}</script>
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/favicon-96.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png"><meta property="og:image" content="https://glitchquarry.com/assets/brand/gq-official.webp"><link rel="stylesheet" href="/style.css">${path==='games/gta-6/'?'<link rel="stylesheet" href="/assets/map-guidance.css"><script defer src="/assets/map-guidance.js"></script><link rel="stylesheet" href="/assets/gta6-map/map.css"><script defer src="/assets/gta6-map/map.js"></script>':path===odysseyPath?'<link rel="stylesheet" href="/assets/map-guidance.css"><script defer src="/assets/map-guidance.js"></script><link rel="stylesheet" href="/assets/odyssey-map/odyssey.css"><script defer src="/assets/odyssey-map/odyssey.js"></script>':''}<style>main{max-width:${(path==='games/gta-6/'||path===odysseyPath)?'1180px':'800px'};line-height:1.65}main a{text-decoration:underline}label{display:inline-block;padding:8px}input[type=number]{width:9em}fieldset{min-width:0}td,th{padding:3px 12px;text-align:right}output{font-weight:bold}h1{font-size:clamp(32px,5vw,54px);line-height:1.1}</style><script defer src="/analytics.js"></script><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#101013"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Glitch Quarry"><link rel="stylesheet" href="/assets/pwa.css"><script defer src="/assets/pwa.js"></script></head>
-<body><header><a class="logo" href="/"><img src="/assets/brand/gq-monogram.webp" width="58" height="26" alt="">GLITCH <span>QUARRY</span></a><nav aria-label="Main navigation"><a href="/games/">All games</a><a href="/guides/">Hints &amp; Tips</a><a href="/news/">News</a><a href="/codes/">Codes</a><a href="/team-up/">Community</a><a href="/funny-moments/">Funny Moments</a></nav></header>
+<body><header><a class="logo" href="/"><img src="/assets/brand/gq-monogram.webp" width="58" height="26" alt="">GLITCH <span>QUARRY</span></a>${nav()}</header>
 <main><nav aria-label="Breadcrumb">${crumbs.map(([name,p])=>p===path?escapeHTML(name):'<a href="/'+p+'">'+escapeHTML(name)+'</a>').join(' / ')}</nav>
 <article><h1>${escapeHTML(title)}</h1>${body}</article><p><a class="gq-install-link" href="/#gq-install-app">Install the Glitch Quarry app</a></p></main></body></html>`);
 }
-fs.writeFileSync('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['',...pages.map(p=>p.path),'funny-moments/'].map(p=>'<url><loc>'+base+p+'</loc></url>').join('')+'</urlset>');
+fs.writeFileSync('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['',...pages.filter(p=>!p.noindex).map(p=>p.path),'funny-moments/'].map(p=>'<url><loc>'+base+p+'</loc></url>').join('')+'</urlset>');
 
 // Regenerate the fixed, public-only GA4 allowlist from the exact canonical routes generated above.
 // Titles/paths come from published content only, never from mutable browser URLs or account data.
-const safeAnalyticsPages=[['/','Glitch Quarry | Dig deeper. Play smarter.'],...pages.map(({path,title})=>['/'+path,title+' | Glitch Quarry'])];
+const safeAnalyticsPages=[['/','Glitch Quarry | Dig deeper. Play smarter.'],...pages.filter(p=>!p.noindex).map(({path,title})=>['/'+path,title+' | Glitch Quarry'])];
 if(new Set(safeAnalyticsPages.map(([path])=>path)).size!==safeAnalyticsPages.length)throw Error('Duplicate analytics route');
 const analyticsFile='analytics.js';
 const analytics=fs.readFileSync(analyticsFile,'utf8');

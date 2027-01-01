@@ -73,7 +73,7 @@ function expandSEO(pages, snapshot, previousRoutes={}){
   const append='<h2>Hints &amp; Tips</h2>'+(gameTips.length?list(gameTips):'<p>No published guides in this snapshot yet.</p>')+'<h2>Gaming news and updates</h2>'+(gameNews.length?list(gameNews):'<p>No published news in this snapshot yet.</p>')+
    '<h2>Live game intelligence</h2><p><a href="/?game='+g.slug+'#hints">Latest hints and tips</a> · <a href="/?game='+g.slug+'#news">Latest news</a>'+(!guideOnly?' · <a href="/?game='+g.slug+'#meta">Featured picks and META</a>':'')+(!isStory?' · <a href="/?game='+g.slug+'#codes">Redeem codes</a>':'')+'</p><h2>Player community</h2><p><a href="/team-up/?game='+g.slug+'&amp;view=discuss">Discuss '+escape(g.name)+'</a>'+(!isStory?' · <a href="/team-up/?game='+g.slug+'">Find players for '+escape(g.name)+'</a>':'')+' · <a href="/funny-moments/?game='+g.slug+'">Funny Moments</a></p>';
   const old=pages.find(p=>p.path===path);
-  if(old){old.body+=append;old.crumbs=[['Home',''],['Hints & Tips','guides/'],[g.name,path]]}
+  if(old){old.hubBaseBody=old.body;old.body+=append;old.crumbs=[['Home',''],['Hints & Tips','guides/'],[g.name,path]]}
   else pages.push({path,title:g.name+' news, guides and gaming intelligence',description:'Explore '+g.name+' gameplay guides, news, updates, featured picks and current Glitch Quarry intelligence.',body:'<p>'+escape(g.tagline||g.name)+'</p>'+append,crumbs:[['Home',''],['Hints & Tips','guides/'],[g.name,path]]});
  }
  return {games,posts,routeMap,homeLinks:'<a href="/games/">All game hubs</a><a href="/codes/">Live Code Vault</a><a href="/guides/">All game guides and hubs</a><a href="/news/">Search gaming news archive</a>'+games.map(g=>'<a href="/games/'+g.slug+'/">'+escape(g.name)+'</a>').join('')};

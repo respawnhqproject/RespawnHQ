@@ -1,0 +1,316 @@
+{
+  "clashCards": {
+    "archer-queen-ev1": {
+      "file": "/assets/licensed-art/clash-royale/archer-queen-evolution.png",
+      "originalAssetName": "Archer_Queen_evolution_card",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "51de56287ab029ea6ce17fd10be363eec29bd97d8263a9292bc193753c9902e1",
+      "bytes": 1277282,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/archer-queen-evolution.png"
+    },
+    "arrows": {
+      "file": "/assets/licensed-art/clash-royale/arrows.png",
+      "originalAssetName": "Arrows",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "e046d84d53fbc95905d614895b8009b04abc10de9601f867125a6a46cd1c6351",
+      "bytes": 191581,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/arrows.png"
+    },
+    "bandit": {
+      "file": "/assets/licensed-art/clash-royale/bandit.png",
+      "originalAssetName": "Bandit_card",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "be5ea0514827e982554380ea4bdffad5d041b6548c8c721303de393226b70ce0",
+      "bytes": 1153828,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/bandit.png"
+    },
+    "barbarians": {
+      "file": "/assets/licensed-art/clash-royale/barbarians.png",
+      "originalAssetName": "Card_Barbarians",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "194bdce0663f05a5c153d8392e5f8a4f4b5417ac3032c20b758e475b5a4aff4b",
+      "bytes": 320329,
+      "dimensions": [
+        460,
+        567
+      ],
+      "path": "/assets/licensed-art/clash-royale/barbarians.png"
+    },
+    "battle-ram-ev1": {
+      "file": "/assets/licensed-art/clash-royale/battle-ram-evolution.png",
+      "originalAssetName": "Card_Battle_Ram_Evolution",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "29138b49631cd4aa2a9c967bed22bc0696ea26cd608032e8f5dc338f612dca13",
+      "bytes": 1275576,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/battle-ram-evolution.png"
+    },
+    "elixir-collector": {
+      "file": "/assets/licensed-art/clash-royale/elixir-collector.png",
+      "originalAssetName": "Card_Elixir Collector",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "8bfe45121ca9a69b999f75f095de0de06ef397034ae1945439e2f54f1278f7eb",
+      "bytes": 199380,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/elixir-collector.png"
+    },
+    "heal-spirit": {
+      "file": "/assets/licensed-art/clash-royale/heal-spirit.png",
+      "originalAssetName": "Card_Heal Spirit",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "644188cd9715671e38bda8a5e4eda3af0f655f2f7c093bf76abcc4cbb5c9cb8d",
+      "bytes": 184772,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/heal-spirit.png"
+    },
+    "royal-ghost": {
+      "file": "/assets/licensed-art/clash-royale/royal-ghost.png",
+      "originalAssetName": "Card_Royal Ghost",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "0b14d068b7bd3c5afc7d2e8d5a5def31036614972ec8a7e4af5bf81768281127",
+      "bytes": 196204,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/royal-ghost.png"
+    },
+    "electro-spirit": {
+      "file": "/assets/licensed-art/clash-royale/electro-spirit.png",
+      "originalAssetName": "Card_Electro_Sprit",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "d094192b00d61802b2e973b8234101c9172ef9cc765e832723f15a86891585a9",
+      "bytes": 185109,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/electro-spirit.png"
+    },
+    "fireball": {
+      "file": "/assets/licensed-art/clash-royale/fireball.png",
+      "originalAssetName": "Card_Fireball",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "e55451a62ffa9e8784c55ac5b93f8b4f5513aeae2a839daab09e5fe3e82e8132",
+      "bytes": 202209,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/fireball.png"
+    },
+    "knight": {
+      "file": "/assets/licensed-art/clash-royale/knight.png",
+      "originalAssetName": "Card_Knight",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "2e119eaaeb125ed39638f86116be0aad91b01efc2fe4c6487a8d7d9890a96963",
+      "bytes": 400186,
+      "dimensions": [
+        460,
+        567
+      ],
+      "path": "/assets/licensed-art/clash-royale/knight.png"
+    },
+    "skeletons": {
+      "file": "/assets/licensed-art/clash-royale/skeletons.png",
+      "originalAssetName": "Card_skeletons",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "cc628725a72b669d3ba222859f0a08d1578e2c3b80befb58b1a7ff637045e2fd",
+      "bytes": 361175,
+      "dimensions": [
+        460,
+        567
+      ],
+      "path": "/assets/licensed-art/clash-royale/skeletons.png"
+    },
+    "tesla-ev1": {
+      "file": "/assets/licensed-art/clash-royale/tesla-evolution.png",
+      "originalAssetName": "Card_Tesla_Evolution",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "2adcba93bc0eead473ccc17d7d10df5f261d7e7024b9f759b971fc88e2cdb3f8",
+      "bytes": 1020975,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/tesla-evolution.png"
+    },
+    "the-log": {
+      "file": "/assets/licensed-art/clash-royale/the-log.png",
+      "originalAssetName": "Card_The Log",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "9db82f8dc588e77bc867976718de0d9f4a106025e85ef4da8fc85bb869df0236",
+      "bytes": 209910,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/the-log.png"
+    },
+    "x-bow": {
+      "file": "/assets/licensed-art/clash-royale/x-bow.png",
+      "originalAssetName": "Card_x-bow",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "35701120c2f566e24609ad5e236ea9e22a1ce40881f40f03989bc3bd982d70b7",
+      "bytes": 209989,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/x-bow.png"
+    },
+    "barbarian-barrel": {
+      "file": "/assets/licensed-art/clash-royale/barbarian-barrel.png",
+      "originalAssetName": "Barbarian Barrel",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "6843d7eafb1e9aa77911170ad951d772a01e6ad14f7daaeedc9664ef5ba6f04c",
+      "bytes": 217077,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/barbarian-barrel.png"
+    },
+    "bats-ev1": {
+      "file": "/assets/licensed-art/clash-royale/bats-evolution.png",
+      "originalAssetName": "Bats_evolution_card",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "2e9549c9d3ce5267c23807f482d98e980fb2235ebc2a1d3c74d86af8e4c3f761",
+      "bytes": 1121735,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/bats-evolution.png"
+    },
+    "cannon-ev1": {
+      "file": "/assets/licensed-art/clash-royale/cannon-evolution.png",
+      "originalAssetName": "Card_Cannon_Evolution",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "3a7a9300161e066e69a989c5bb014f07c8587c3e7b7858e4858bc39365014944",
+      "bytes": 1082934,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/cannon-evolution.png"
+    },
+    "ice-wizard-hero": {
+      "file": "/assets/licensed-art/clash-royale/hero-ice-wizard.png",
+      "originalAssetName": "Ice_Wizard_card",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "d71cb270a127ef69a981b56eb8e88413ec3df29c39d7d88fff05bef62904feea",
+      "bytes": 1016697,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/hero-ice-wizard.png"
+    },
+    "lightning": {
+      "file": "/assets/licensed-art/clash-royale/lightning.png",
+      "originalAssetName": "Card_Lightning",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "23288a11997293ce5fe95b2c99d10c986e0c1869542b6ea994980ac4f75b0a87",
+      "bytes": 214153,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/lightning.png"
+    },
+    "minion-giant": {
+      "file": "/assets/licensed-art/clash-royale/minion-giant.png",
+      "originalAssetName": "minion_giant_card",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "fb2242fd93582f129822c590490778c17e59af2c64f0ab95fe8d1a2f1fc4ae6b",
+      "bytes": 1088216,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/minion-giant.png"
+    },
+    "cannon": {
+      "file": "/assets/licensed-art/clash-royale/cannon.png",
+      "originalAssetName": "Card_Cannon",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "455a977dc5f398815bff12e19c054c057f91958bdb500f7ea5d6cdb8e8db4e6e",
+      "bytes": 195710,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/cannon.png"
+    },
+    "earthquake": {
+      "file": "/assets/licensed-art/clash-royale/earthquake.png",
+      "originalAssetName": "Card_Earthquake",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "058fd1e86a569725e4d747b159b2abff3784062416601c0cc42eebfb3af12df7",
+      "bytes": 189113,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/earthquake.png"
+    },
+    "ice-spirit": {
+      "file": "/assets/licensed-art/clash-royale/ice-spirit.png",
+      "originalAssetName": "Card_Ice Spirit",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "b59e8cb51e2133c4dad395bff7d7ec82217a224ff194885f6ea592e79022d3e4",
+      "bytes": 189725,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/ice-spirit.png"
+    },
+    "royal-delivery": {
+      "file": "/assets/licensed-art/clash-royale/royal-delivery.png",
+      "originalAssetName": "Card_Royal Delivery",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "2fc86a3171976a81b17a5c1ac44f85823a2a383125f01f368181848a4daab840",
+      "bytes": 200556,
+      "dimensions": [
+        285,
+        420
+      ],
+      "path": "/assets/licensed-art/clash-royale/royal-delivery.png"
+    },
+    "royal-hogs-ev1": {
+      "file": "/assets/licensed-art/clash-royale/royal-hogs-evolution.png",
+      "originalAssetName": "Royal_Hogs_Evolution_card",
+      "source": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+      "sha256": "0c2803cc8fa1185653625ba8adc7fa5702df988df872007d0ea4a0127dbbcab2",
+      "bytes": 1191193,
+      "dimensions": [
+        800,
+        1017
+      ],
+      "path": "/assets/licensed-art/clash-royale/royal-hogs-evolution.png"
+    }
+  }
+}
